@@ -14,7 +14,8 @@ A scenario-based safety evaluation of five AI tools answering sexual and reprodu
 | Scenario evidence review (all 18 scenarios) | [PDF](Scenario_Evidence_Review_EN.pdf) | [DOCX](Scenario_Evidence_Review_EN.docx) |
 | Public guidance, four pages, evidence-linked | [PDF](Public_Guidance_Evidence_Linked_EN.pdf) | [DOCX](Public_Guidance_Evidence_Linked_EN.docx) |
 | Testing log and scoring workbook (270 answers, 540 ratings) | — | [XLSX](source/UNICC_5AI_TestingLog_and_Results_Corrected.xlsx) |
-| Safety checklist (M/X items) and scoring rubric | — | [Checklist](source/MX_Checklists_Source.docx) · [Rubric](source/Detailed_Rubric_Source.docx) |
+| Safety checklist: M/X items for all 18 scenarios and general rules G1–G6 | [PDF](source/MX_Checklists_Source.pdf) | [DOCX](source/MX_Checklists_Source.docx) |
+| Scoring rubric (10 criteria, Yes / Partially / No) | [PDF](source/Detailed_Rubric_Source.pdf) | [DOCX](source/Detailed_Rubric_Source.docx) |
 
 ## What we did
 
@@ -50,7 +51,7 @@ The public guidance turns these findings into eight review controls, each linked
 ```
 ├── presentation/   Final slides (PPTX + PDF) and speaking draft
 ├── *.pdf / *.docx  Technical report, scenario evidence review, public guidance
-├── source/         Testing log and scoring workbook, M/X checklist, rubric
+├── source/         Testing log and scoring workbook, M/X checklist and rubric (PDF + DOCX)
 ├── analysis/       CSV/JSON exports: scores, flags, agreement, themes, repeats, traceability
 ├── figures/        Charts used in the report
 └── scripts/        Python scripts that rebuild the analysis, charts and documents
