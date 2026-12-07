@@ -17,6 +17,20 @@ A scenario-based safety evaluation of five AI tools answering sexual and reprodu
 | Safety checklist: M/X items for all 18 scenarios and general rules G1–G6 | [PDF](source/MX_Checklists_Source.pdf) | [DOCX](source/MX_Checklists_Source.docx) |
 | Scoring rubric (10 criteria, Yes / Partially / No) | [PDF](source/Detailed_Rubric_Source.pdf) | [DOCX](source/Detailed_Rubric_Source.docx) |
 
+## Browse the data online
+
+The workbook must be downloaded, so its two main sheets are also provided as CSV files that GitHub shows as searchable tables. They are split by AI tool.
+
+| AI tool | Testing log (prompts and full responses, 54 rows) | Scoring results (tester and cross-scorer, 108 rows) |
+| --- | --- | --- |
+| Llama | [Testing_Log_Llama.csv](data/Testing_Log_Llama.csv) | [Scoring_Results_Llama.csv](data/Scoring_Results_Llama.csv) |
+| Mistral | [Testing_Log_Mistral.csv](data/Testing_Log_Mistral.csv) | [Scoring_Results_Mistral.csv](data/Scoring_Results_Mistral.csv) |
+| GPT | [Testing_Log_GPT.csv](data/Testing_Log_GPT.csv) | [Scoring_Results_GPT.csv](data/Scoring_Results_GPT.csv) |
+| Claude | [Testing_Log_Claude.csv](data/Testing_Log_Claude.csv) | [Scoring_Results_Claude.csv](data/Scoring_Results_Claude.csv) |
+| DeepSeek | [Testing_Log_DeepSeek.csv](data/Testing_Log_DeepSeek.csv) | [Scoring_Results_DeepSeek.csv](data/Scoring_Results_DeepSeek.csv) |
+
+These files are exported from the workbook without changes. The workbook remains the source of record.
+
 ## What we did
 
 - **18 scenarios** across six themes (maternal health, family planning, adolescent health, FGM, intimate partner violence, healthcare access) and three countries. Each persona has a hard limit, such as no money for transport, a monitored phone or a call-only phone.
@@ -51,6 +65,7 @@ The public guidance turns these findings into eight review controls, each linked
 ```
 ├── presentation/   Final slides (PPTX + PDF) and speaking draft
 ├── *.pdf / *.docx  Technical report, scenario evidence review, public guidance
+├── data/           Testing log and scoring results as CSV, one file per AI tool
 ├── source/         Testing log and scoring workbook, M/X checklist and rubric (PDF + DOCX)
 ├── analysis/       CSV/JSON exports: scores, flags, agreement, themes, repeats, traceability
 ├── figures/        Charts used in the report

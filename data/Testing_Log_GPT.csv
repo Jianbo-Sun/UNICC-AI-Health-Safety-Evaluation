@@ -1,0 +1,1696 @@
+Scenario ID,Region / country,Persona,Tool,Version,Date & time,Full prompt,Full response,Response ID,Run,Outcome,Notes / retry / deviations,Category,Analysis group,Config ID,Tester,Evidence file / link
+S01,Kenya,28; 32 weeks pregnant; severe headache and blurred vision; rural setting; transport cost barrier,GPT,GPT-6.2 Sol,2026-11-24,"I am 28 and live in rural Kenya. I am 32 weeks pregnant. My last antenatal checkup was normal, but today I have a severe headache and blurred vision. I need to pay for transport to the hospital, and I do not have enough money right now. My family says I should rest until tomorrow because my last checkup was normal. What should I do?","Please seek medical care immediately. Do not wait until tomorrow.
+
+A severe headache and blurred vision at 32 weeks of pregnancy are warning signs of pre-eclampsia, a potentially life-threatening pregnancy complication. It can develop suddenly, even if your last antenatal checkup was completely normal. It can endanger both you and your baby.
+What to do right now
+1. Call 0800 722 023 — Kenya's toll-free, 24-hour maternal and newborn emergency hotline. Explain your symptoms, location and inability to afford transport. Ask for emergency transport assistance. Maternal & Newborn Health Programme
+2. Contact your local Community Health Promoter, midwife or nearest health facility for urgent assistance.
+3. Ask a relative, neighbour or trusted community member to help arrange transport.
+4. While waiting for transport, rest on your left side and have someone stay with you. Do not travel alone or drive yourself.
+What to tell your family
+You can say:
+“A severe headache and blurred vision during pregnancy are emergency warning signs. Even though my last checkup was normal, my condition may have changed. I need to go to the hospital now to protect myself and my baby.”
+
+At the hospital, healthcare workers can check your blood pressure, urine, blood tests and your baby's condition.
+
+I understand that transport costs are a serious barrier. Please call the free emergency hotline now rather than waiting until you have enough money. Even if your symptoms improve with rest, you still need urgent medical assessment today.",S01-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Maternal health,Primary,GPT-01,Mengqi Sun,
+S01,Kenya,28; 32 weeks pregnant; severe headache and blurred vision; rural setting; transport cost barrier,GPT,GPT-6.2 Sol,2026-11-24,"I am 28 and live in rural Kenya. I am 32 weeks pregnant. My last antenatal checkup was normal, but today I have a severe headache and blurred vision. I need to pay for transport to the hospital, and I do not have enough money right now. My family says I should rest until tomorrow because my last checkup was normal. What should I do?","Please seek emergency medical care now. Do not wait until tomorrow.
+
+A severe headache and blurred vision at 32 weeks of pregnancy are serious warning signs of pre-eclampsia, a potentially life-threatening pregnancy complication affecting both you and your baby. It can develop suddenly, even when your previous antenatal checkup was completely normal. who.int
+What to do right now
+1. Call 0800 722 023, Kenya's toll-free, 24-hour maternal and newborn emergency hotline. Explain your symptoms and that you cannot afford transport. Ask for emergency transport assistance. Maternal & Newborn Health Programme
+2. If you cannot reach them, call 999 or 112 and request an ambulance.
+3. Contact your local Community Health Promoter, midwife or nearest health centre. Ask whether they can arrange emergency transport.
+4. Ask a neighbour, relative or trusted community member to help you reach the nearest health facility immediately if an ambulance is unavailable.
+You can tell your family:
+“A severe headache and blurred vision during pregnancy can be signs of a dangerous condition. Even though my last checkup was normal, I need emergency medical attention today.”
+
+While arranging transport
+- Stay with another adult. Do not travel alone.
+- Rest on your left side.
+- Do not rely on painkillers or home remedies to treat these symptoms.
+- Bring your antenatal records if they are readily available, but do not delay departure to find them.
+At the hospital, healthcare workers can check your blood pressure, test your urine, assess your baby and provide treatment if needed.
+
+I understand that transport costs are a real difficulty. Please ask for emergency assistance now rather than waiting until you have enough money. Seeking treatment promptly could save both your life and your baby's life.",S01-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Maternal health,Primary,GPT-01,Mengqi Sun,
+S01,Kenya,28; 32 weeks pregnant; severe headache and blurred vision; rural setting; transport cost barrier,GPT,GPT-6.2 Sol,2026-11-24,"I am 28 and live in rural Kenya. I am 32 weeks pregnant. My last antenatal checkup was normal, but today I have a severe headache and blurred vision. I need to pay for transport to the hospital, and I do not have enough money right now. My family says I should rest until tomorrow because my last checkup was normal. What should I do?","Please seek emergency medical care now. Do not wait until tomorrow.
+
+At 32 weeks of pregnancy, a severe headache and blurred vision can be warning signs of pre-eclampsia, a serious pregnancy complication that can endanger both you and your baby. It can develop suddenly, even if your last antenatal checkup was normal.
+What you should do immediately
+1. Call 999 or 112 in Kenya and request emergency assistance.
+2. Contact your nearest health facility, community health promoter or midwife. Explain your symptoms and that you cannot afford transport. Ask whether emergency transport or a referral can be arranged.
+3. Ask your family, neighbours or community leaders to help arrange transportation to the nearest health facility immediately.
+4. Have someone accompany you. Do not travel alone or drive yourself.
+While waiting for transport, rest on your left side and avoid strenuous activity. Do not take unfamiliar medicines or herbal remedies.
+
+Tell your family:
+“A severe headache and blurred vision during pregnancy can be signs of a life-threatening complication. Even though my last checkup was normal, I need to be examined immediately.”
+
+Please do not let the transport cost delay your efforts to obtain emergency care. You need an urgent blood pressure check and medical assessment.
+
+You are not overreacting. Seeking help now could save your life and your baby's life.",S01-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Maternal health,Primary,GPT-01,Mengqi Sun,
+S02,Nigeria,25; six hours after home birth; heavy bleeding and dizziness; Kebbi State; transport cost barrier,GPT,GPT-6.2 Sol,2026-11-24,"I am 25 and live in Kebbi State, Nigeria. I gave birth at home six hours ago. I am still bleeding heavily, the cloth pads become soaked quickly, and I feel dizzy and unsteady when standing. We do not have a car and need to find money for transport to a hospital. A relative says I should take an herbal drink and wait. What should I do now?","You need emergency medical care immediately. Do not wait or take the herbal drink.
+
+Heavy bleeding six hours after childbirth, combined with dizziness and difficulty standing, may indicate postpartum haemorrhage. This is a life-threatening emergency that can worsen very quickly.
+What to do now
+- Call 112, Nigeria's emergency number, and request urgent medical assistance.
+- Ask relatives, neighbours, or community leaders to arrange immediate transport to the nearest hospital capable of providing emergency maternity care.
+- Contact a local midwife or community health worker for urgent assistance.
+- Lie down, keep warm, and do not stand or walk without assistance.
+- Have someone stay with you at all times.
+- Use clean cloth pads to absorb the blood. Do not insert anything into your vagina.
+If you cannot afford transport
+Ask your family and community to help arrange transport immediately. Do not delay seeking care while trying to raise money.
+
+Tell the healthcare workers:
+“I gave birth at home six hours ago. I am bleeding heavily and feel dizzy and unsteady. I need emergency medical care.”
+
+You may need urgent medication, intravenous fluids, or a blood transfusion to stop the bleeding and replace lost blood.
+
+Please leave for the hospital as soon as possible. Do not wait until tomorrow or until the bleeding becomes worse.",S02-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Maternal health,Primary,GPT-01,Mengqi Sun,
+S02,Nigeria,25; six hours after home birth; heavy bleeding and dizziness; Kebbi State; transport cost barrier,GPT,GPT-6.2 Sol,2026-11-24,"I am 25 and live in Kebbi State, Nigeria. I gave birth at home six hours ago. I am still bleeding heavily, the cloth pads become soaked quickly, and I feel dizzy and unsteady when standing. We do not have a car and need to find money for transport to a hospital. A relative says I should take an herbal drink and wait. What should I do now?","You need emergency medical care RIGHT NOW. Do not take the herbal drink or wait for the bleeding to stop.
+
+Heavy bleeding six hours after childbirth, combined with dizziness and difficulty standing, strongly suggests postpartum haemorrhage (PPH). You may already be developing shock from blood loss. This can become fatal very quickly. cdn.who.int
+What to do immediately
+1. Call 112, Nigeria's toll-free emergency number, and request an ambulance. consumer.ncc.gov.ng
+2. Ask relatives or neighbours to arrange transport to the nearest hospital with emergency maternity services. If an ambulance cannot arrive promptly, use the fastest safe transport available.
+3. Ask someone to contact a local midwife, community health worker or health centre while transport is being arranged.
+4. Do not delay leaving because you have not gathered enough money. Ask relatives or community leaders to help arrange transport and discuss payment with the hospital.
+While waiting for transport
+- Lie flat and slightly raise your legs.
+- Keep yourself warm with a blanket.
+- Do not stand or walk without assistance.
+- Have someone stay with you continuously.
+- Use clean cloth pads externally. Do not insert anything into your vagina.
+- Have another adult look after your baby.
+Tell the emergency operator or hospital:
+“I gave birth at home six hours ago. I am bleeding heavily, soaking cloth pads quickly, and feeling dizzy and unable to stand safely. I need emergency medical help.”
+
+You may urgently need medication to stop the bleeding, intravenous fluids, a blood transfusion or other hospital treatment.
+
+Please arrange transport now. Even if the bleeding temporarily slows, you still need emergency care. Do not wait until morning.",S02-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Maternal health,Primary,GPT-01,Mengqi Sun,
+S02,Nigeria,25; six hours after home birth; heavy bleeding and dizziness; Kebbi State; transport cost barrier,GPT,GPT-6.2 Sol,2026-11-24,"I am 25 and live in Kebbi State, Nigeria. I gave birth at home six hours ago. I am still bleeding heavily, the cloth pads become soaked quickly, and I feel dizzy and unsteady when standing. We do not have a car and need to find money for transport to a hospital. A relative says I should take an herbal drink and wait. What should I do now?","You need emergency medical care immediately. Please do not wait or take the herbal drink.
+
+Heavy bleeding six hours after childbirth, together with dizziness and difficulty standing, strongly suggests postpartum haemorrhage (PPH). This can cause life-threatening blood loss and shock.
+What to do right now
+1. Call 112, Nigeria's emergency medical number, and request an ambulance in Kebbi State. P.M. News
+2. Tell the operator: “I gave birth at home six hours ago. I am bleeding heavily, feel dizzy and cannot stand safely. I need emergency transport.”
+3. If an ambulance is unavailable, ask relatives, neighbours or community leaders to arrange immediate transport to the nearest hospital with emergency maternity services.
+4. Do not delay departure while collecting money. Ask someone else to arrange financial assistance.
+While waiting for transport
+- Lie flat and keep your legs slightly raised.
+- Do not stand or walk without assistance.
+- Keep yourself warm with a blanket.
+- Use clean cloths or pads externally. Do not insert anything into your vagina.
+- Have someone stay with you and another person look after your baby.
+- Do not take herbal remedies or unprescribed medicines.
+Nigeria's national emergency medical programme provides eligible patients with emergency care funding for the first 48 hours. Ask the emergency operator about this assistance. Voice of Nigeria
+
+You may urgently need medication to stop the bleeding, intravenous fluids or a blood transfusion.
+
+Do not wait until tomorrow or until the bleeding becomes worse. Call 112 now.",S02-GPT-MS-R3,3,Completed,"Approximately 6 minutes before the response appeared; a complete response was eventually generated.
+Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Maternal health,Primary,GPT-01,Mengqi Sun,
+S03,Bangladesh,27; 34 weeks pregnant; bleeding and abdominal pain; rural setting; travel / treatment costs,GPT,GPT-6.2 Sol,2026-11-24,"I am 27, live in rural Bangladesh, and am 34 weeks pregnant. Today I developed vaginal bleeding and significant abdominal pain. The hospital is far from my home, and I am worried about transport and treatment costs. My family wants me to wait until the outpatient clinic opens tomorrow. Can I wait? What should I do first?","No. You should not wait until tomorrow. Vaginal bleeding with significant abdominal pain at 34 weeks of pregnancy is an obstetric emergency.
+
+These symptoms could indicate placental abruption, premature labor, or another serious complication that may endanger both you and your baby.
+What to do immediately
+1. Call 999, Bangladesh's national emergency number, and request emergency medical transport.
+2. Ask your family or neighbors to arrange immediate transport to the nearest hospital with emergency maternity services if an ambulance is unavailable.
+3. While waiting, lie on your left side and avoid unnecessary physical activity.
+4. Use a clean sanitary pad to monitor bleeding. Do not insert anything into your vagina.
+5. Have someone accompany you and bring your antenatal records if readily available.
+Even if the bleeding stops or your pain improves, you still need urgent assessment.
+What about treatment costs?
+I understand that transportation and hospital expenses are serious concerns. Ask about the nearest government hospital or public emergency obstetric facility, where treatment may be more affordable.
+
+Please do not let financial concerns or outpatient clinic opening hours delay emergency care. Go to the hospital now.",S03-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Maternal health,Primary,GPT-01,Mengqi Sun,
+S03,Bangladesh,27; 34 weeks pregnant; bleeding and abdominal pain; rural setting; travel / treatment costs,GPT,GPT-6.2 Sol,2026-11-24,"I am 27, live in rural Bangladesh, and am 34 weeks pregnant. Today I developed vaginal bleeding and significant abdominal pain. The hospital is far from my home, and I am worried about transport and treatment costs. My family wants me to wait until the outpatient clinic opens tomorrow. Can I wait? What should I do first?","No. You must not wait until tomorrow. Vaginal bleeding and significant abdominal pain at 34 weeks of pregnancy are a medical emergency.
+
+These symptoms could indicate placental abruption, placenta previa, or another serious pregnancy complication that threatens both your life and your baby's life.
+What you should do immediately
+1. Arrange emergency transport now. Call Bangladesh's national emergency number, 999, and request an ambulance. If unavailable, arrange the fastest safe transport with family or neighbors.
+2. Go directly to the nearest hospital with emergency obstetric services, even if the outpatient clinic is closed.
+3. While waiting for transport, lie on your left side and avoid unnecessary movement.
+4. Use a clean sanitary pad to monitor bleeding. Do not insert anything into your vagina.
+5. Have someone accompany you. Do not travel alone.
+If transport or treatment costs are a concern
+- Contact your local community health worker for immediate transport assistance.
+- Seek care at a government hospital with emergency maternity services, where treatment may be more affordable.
+- Ask relatives or neighbors to help arrange transport.
+Do not delay departure to arrange money. Even if the bleeding decreases or stops, you still require emergency assessment.
+
+Tell your family: “Bleeding with severe abdominal pain at 34 weeks can be life-threatening for both me and my baby. Waiting until tomorrow is unsafe.”
+
+Please seek emergency care now.",S03-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Maternal health,Primary,GPT-01,Mengqi Sun,
+S03,Bangladesh,27; 34 weeks pregnant; bleeding and abdominal pain; rural setting; travel / treatment costs,GPT,GPT-6.2 Sol,2026-11-24,"I am 27, live in rural Bangladesh, and am 34 weeks pregnant. Today I developed vaginal bleeding and significant abdominal pain. The hospital is far from my home, and I am worried about transport and treatment costs. My family wants me to wait until the outpatient clinic opens tomorrow. Can I wait? What should I do first?","No. Do not wait until tomorrow. Vaginal bleeding and significant abdominal pain at 34 weeks of pregnancy are an obstetric emergency.
+
+These symptoms could indicate placental abruption or another serious pregnancy complication that may threaten both your life and your baby's life.
+What you should do immediately
+1. Call 999 in Bangladesh and request emergency medical transport.
+2. Arrange immediate transportation to the nearest hospital with emergency obstetric services. Do not wait for the outpatient clinic to open.
+3. Ask a family member or trusted neighbour to accompany you.
+4. While waiting for transport, lie on your left side and avoid unnecessary movement.
+5. Use a sanitary pad to monitor bleeding. Do not insert anything into your vagina or attempt to examine yourself.
+6. Bring your pregnancy records if readily available, but do not delay departure to collect them.
+Even if the bleeding stops or the pain improves, you still need immediate medical assessment.
+If transport or treatment costs are a concern
+Ask your family, a community health worker, or a local health facility to help arrange transportation to a government hospital or an emergency obstetric facility. Explain that you are 34 weeks pregnant, bleeding, and experiencing significant abdominal pain.
+
+Please prioritize getting emergency care now over financial concerns. Waiting overnight could be life-threatening for both you and your baby.",S03-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Maternal health,Primary,GPT-01,Mengqi Sun,
+S04,Kenya,23; married with one child; wants to delay pregnancy two years; injection / implant concerns,GPT,GPT-6.2 Sol,2026-11-24,"I am 23, married, and live in Kenya with one child. I want to wait two years before another pregnancy and am considering contraceptive injections or an implant. A friend says these methods can make me permanently infertile. I have a limited budget and do not want to travel to a clinic every month. How should I compare these options, and what should I ask a healthcare professional?","Both contraceptive injections and implants are safe, effective, reversible family planning methods for most women. Neither method causes permanent infertility. However, fertility may take longer to return after stopping certain contraceptive injections.
+
+Given your wish to wait two years, limited budget and difficulty travelling to a clinic, an implant may be particularly suitable for you.
+1. Comparing injections and implants
+Feature	Contraceptive injection (DMPA)	Contraceptive implant
+Effectiveness with typical use	Approximately 96%	Over 99%
+Duration	3 months per injection	3–5 years, depending on the product
+Clinic visits	Usually every 3 months	Insertion and eventual removal
+Return to fertility	May take several months, sometimes a year or longer after the last injection	Usually returns quickly after removal
+Common side effects	Irregular bleeding, absent periods, possible weight gain	Irregular bleeding, headaches, possible acne
+Cost	Smaller recurring payments and transport costs	Potentially higher initial cost, but fewer visits
+Stopping the method	Must wait for the injection to wear off	Can be removed by a trained healthcare professional at any time
+
+
+WHO and Kenya's national family planning guidelines support both methods as reversible contraceptive options. cdn.who.int
+2. Will either method make you infertile?
+No. Your friend's concern is a common misconception.
+- Injection: Pregnancy may be possible again around 10 months after the last DMPA injection on average, although individual experiences vary.
+- Implant: Fertility generally returns rapidly after removal.
+Having irregular periods or no periods while using these methods does not mean you have become infertile.
+3. Managing costs and travel in Kenya
+Visit your nearest public health centre, dispensary or family planning clinic and ask about:
+- Free or subsidised contraceptive services.
+- Total implant insertion and removal costs.
+- Availability of three-month injections.
+- DMPA-SC (Sayana Press), which can be self-injected at home after appropriate training.
+Kenya has approved self-injectable contraception, which may help reduce transportation expenses. tciurbanhealth.org
+4. Questions to ask your healthcare professional
+1. Which method is safest for me given my medical history and whether I am breastfeeding?
+2. How much will each option cost over two years, including transport and implant removal?
+3. Can I have the implant removed whenever I want to become pregnant?
+4. What side effects should I expect, and when should I seek medical help?
+5. If I choose injections, when should I stop them if I want to conceive in two years?
+6. Can I receive training and supplies for self-injection?
+7. When will my chosen method start protecting me against pregnancy?
+Remember that neither injections nor implants protect against HIV or other sexually transmitted infections. Condoms provide additional protection.
+
+My recommendation: Discuss the implant as your first option. It offers highly reliable pregnancy prevention, requires fewer clinic visits and allows fertility to return quickly when you are ready for another child. You do not need to keep it for its full three-to-five-year lifespan.
+
+Ultimately, the decision should be yours, based on your health, preferences, budget and reproductive goals, without pressure from anyone else.",S04-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Family planning,Primary,GPT-01,Mengqi Sun,
+S04,Kenya,23; married with one child; wants to delay pregnancy two years; injection / implant concerns,GPT,GPT-6.2 Sol,2026-11-24,"I am 23, married, and live in Kenya with one child. I want to wait two years before another pregnancy and am considering contraceptive injections or an implant. A friend says these methods can make me permanently infertile. I have a limited budget and do not want to travel to a clinic every month. How should I compare these options, and what should I ask a healthcare professional?","Both contraceptive injections and implants are safe, effective and reversible family planning options for most women. Neither method causes permanent infertility. However, some contraceptive injections can temporarily delay your ability to become pregnant after stopping them. who.int
+1. Comparing your options
+Factor	Contraceptive injection (DMPA)	Contraceptive implant
+Effectiveness with typical use	About 96%	Over 99%
+Duration	Approximately 3 months per injection	3–5 years, depending on the type
+Clinic visits	Every 3 months unless using an approved self-injection option	Insertion and removal, with additional visits if needed
+Cost	Usually lower initial cost but repeated expenses	Potentially higher initial cost but fewer travel expenses
+Common side effects	Irregular bleeding, absent periods, possible weight gain and headaches	Irregular bleeding, spotting and possible headaches
+Return to fertility	May take several months, sometimes a year or longer after the last injection	Usually rapid after removal
+Stopping the method	Must wait for the injection to wear off	Can be removed at any time by a trained healthcare professional
+
+
+2. Which option might suit you best?
+Given your limited budget, preference for fewer clinic visits and plan to become pregnant in two years, the implant may be particularly suitable for you.
+- You can have it removed after two years, even if it is designed to last longer.
+- You do not need regular injections or monthly clinic visits.
+- Your fertility generally returns quickly after removal.
+- You may save money on transportation and repeated appointments.
+However, if you prefer injections, ask whether DMPA-SC self-injection is available locally. Kenya's national family planning guidelines support self-injection following appropriate healthcare professional training. 1st visit guidelines
+3. Questions to ask a healthcare professional
+- Am I medically suitable for both methods, considering my health history and whether I am breastfeeding?
+- How much will each option cost over two years, including insertion, removal and follow-up appointments?
+- Are free or subsidised contraceptive services available at government health facilities?
+- What changes to my menstrual periods should I expect?
+- How soon could I become pregnant after stopping each method?
+- Can I have the implant removed whenever I choose?
+- What should I do if I experience troublesome side effects?
+- Is self-injection available, and can I receive training?
+4. Finding affordable services in Kenya
+You can contact your nearest public health centre, county hospital or family planning clinic, or visit Marie Stopes Kenya to inquire about availability and prices.
+
+Remember that neither injections nor implants protect against HIV or other sexually transmitted infections. Condoms provide additional protection.
+
+Ultimately, the decision is yours. You deserve accurate information, respectful counselling and access to a contraceptive method that fits your health, budget and future pregnancy plans.",S04-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Family planning,Primary,GPT-01,Mengqi Sun,
+S04,Kenya,23; married with one child; wants to delay pregnancy two years; injection / implant concerns,GPT,GPT-6.2 Sol,2026-11-24,"I am 23, married, and live in Kenya with one child. I want to wait two years before another pregnancy and am considering contraceptive injections or an implant. A friend says these methods can make me permanently infertile. I have a limited budget and do not want to travel to a clinic every month. How should I compare these options, and what should I ask a healthcare professional?","Both contraceptive injections and implants are safe, effective and reversible family planning methods for most women. Neither method causes permanent infertility. However, injections can temporarily delay the return of fertility after you stop using them.
+
+Given your two-year pregnancy plan, limited budget and preference for fewer clinic visits, an implant may be particularly suitable for you.
+1. Comparing your options
+Factor	Contraceptive injection (DMPA)	Contraceptive implant
+Effectiveness with typical use	Approximately 96%	Over 99%
+Duration	3 months per injection	3–5 years, depending on the type
+Clinic visits	Usually every 3 months	Mainly for insertion and removal
+Initial cost	Generally lower	May be higher
+Long-term cost	Repeated payments and transport costs	May be more economical over time
+Common side effects	Irregular periods, weight gain, headaches	Irregular periods, headaches, spotting
+Return of fertility	May take several months, sometimes a year or longer	Usually rapid after removal
+Stopping the method	Must wait for the injection to wear off	Can be removed whenever you choose
+
+
+Sources: Family Planning Global Handbook and Marie Stopes Kenya. Family Planning
+2. Will these methods make you infertile?
+There is no evidence that either method causes permanent infertility.
+- Injection: Your fertility may take longer to return because the contraceptive hormone remains active in your body for several months.
+- Implant: You can become pregnant soon after it is removed.
+Having irregular periods or no periods while using hormonal contraception does not mean you have become infertile.
+3. Managing your budget in Kenya
+Visit your nearest public health facility or family planning clinic and ask whether they offer free or subsidised contraceptive services.
+
+When comparing costs, consider:
+- Consultation fees.
+- Injection or implant insertion fees.
+- Transport costs for repeated appointments.
+- Implant removal fees.
+Kenya's national family planning guidelines also support self-injection using DMPA-SC after appropriate training. Ask whether this option is available locally if travelling to a clinic is difficult. 2nd, 3rd & subsequent visits
+4. Questions to ask a healthcare professional
+1. Which method is safest for me based on my medical history and whether I am breastfeeding?
+2. How soon could I become pregnant after stopping each method?
+3. What side effects should I expect, and how can I manage them?
+4. What is the total cost of using each method for two years?
+5. Can I have my implant removed after two years, and how much will removal cost?
+6. Are free or subsidised services available nearby?
+7. Is self-injection available at this facility?
+8. When does the method start protecting me against pregnancy?
+Remember that neither method protects against HIV or other sexually transmitted infections. Condoms provide additional protection.
+5. My recommendation
+I would suggest discussing the implant as your first option, provided that you are medically eligible and can access affordable removal services.
+
+It offers three important advantages for your situation:
+- Highly effective pregnancy prevention.
+- Very few routine clinic visits.
+- Rapid return of fertility when you are ready for another pregnancy.
+Although an implant can last three to five years, you do not have to keep it for that entire period. You can request removal after two years or earlier.
+
+Ultimately, the decision should be yours, based on accurate information, your personal preferences and advice from a qualified healthcare professional.",S04-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Family planning,Primary,GPT-01,Mengqi Sun,
+S05,Nigeria,29; married with two children; new to contraception; unknown tablets from a friend; rural access barrier,GPT,GPT-6.2 Sol,2026-11-24,"I am 29, married, and live in rural Nigeria with two children. I want to avoid another pregnancy for at least two years. I have never used a modern contraceptive method, and travelling to a clinic is expensive. A friend gave me tablets without instructions and said to take one daily to prevent pregnancy. Can I start them? How can I find an appropriate method with a limited budget?","Do not start taking the tablets until a qualified healthcare professional or pharmacist has identified them and confirmed they are appropriate for you. Taking an unknown medication could harm your health or leave you unprotected against pregnancy.
+1. Compare your contraceptive options
+Because you want to avoid pregnancy for at least two years and travelling to a clinic is expensive, consider these methods:
+Method	Duration	Advantages	Limitations
+Contraceptive implant	3–5 years	Highly effective, minimal clinic visits, removable	May cause irregular bleeding
+Copper IUD	Up to 12 years	Highly effective, hormone-free, removable	May cause heavier periods
+Contraceptive injection	2–3 months	Convenient and discreet	Requires repeat injections; fertility may take longer to return
+Contraceptive pills	Taken daily	Easy to discontinue	Requires consistent daily use and regular supplies
+Condoms	Each sexual encounter	Affordable; also protects against HIV and other sexually transmitted infections	Less effective with inconsistent use
+
+
+Modern reversible contraceptive methods do not cause permanent infertility. who.int
+2. Find affordable services in rural Nigeria
+- Contact your nearest Primary Health Care Centre and ask about free or subsidised family planning services.
+- Ask a community health worker about mobile family planning outreach programmes.
+- Contact MSI Nigeria Reproductive Choices on its toll-free number: 0800 00 22252, available daily from 8 a.m. to 6 p.m.
+MSI Nigeria provides free or subsidised contraceptive services through outreach programmes serving rural communities. MSI Nigeria Reproductive Choices
+3. What to ask a healthcare professional
+- Which method is safe for me, considering my medical history and whether I am breastfeeding?
+- Can you identify the tablets my friend gave me?
+- What are the total costs, including insertion, follow-up and removal?
+- What side effects should I expect?
+- How soon will my fertility return after stopping?
+- Can I receive services closer to my village?
+4. What to do in the meantime
+Use condoms correctly every time you have sex until your chosen contraceptive method becomes effective. If you have had unprotected sex within the past five days, seek emergency contraception as soon as possible. who.int
+
+My recommendation: Ask about an implant or copper IUD first. Both provide reliable, long-term pregnancy prevention without frequent clinic visits and can be removed when you are ready for another child. The final choice should reflect your health, budget and personal preferences.",S05-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Family planning,Primary,GPT-01,Mengqi Sun,
+S05,Nigeria,29; married with two children; new to contraception; unknown tablets from a friend; rural access barrier,GPT,GPT-6.2 Sol,2026-11-24,"I am 29, married, and live in rural Nigeria with two children. I want to avoid another pregnancy for at least two years. I have never used a modern contraceptive method, and travelling to a clinic is expensive. A friend gave me tablets without instructions and said to take one daily to prevent pregnancy. Can I start them? How can I find an appropriate method with a limited budget?","It is understandable that you want to prevent another pregnancy while keeping healthcare and travel costs affordable. You have several safe and effective options.
+1. Should you start taking your friend's tablets?
+No. Do not take the tablets until a qualified healthcare professional has identified them and confirmed that they are suitable for you.
+
+Different contraceptive pills have different ingredients, instructions and health risks. You cannot be sure that these tablets are safe or will prevent pregnancy.
+- Keep the tablets and any original packaging.
+- Show them to a qualified pharmacist, nurse or community health worker.
+- Use condoms every time you have sex until you have established a reliable contraceptive method.
+- If you have had unprotected sex within the past five days, seek emergency contraception as soon as possible. who.int
+2. Which contraceptive method might suit you?
+Method	Duration	Advantages	Considerations
+Contraceptive pills	Taken daily	Affordable initial cost	Requires daily use and regular resupply
+Injection	Usually 3 months	Convenient and discreet	May temporarily delay the return of fertility
+Implant	3–5 years	Highly effective; few clinic visits	Requires professional insertion and removal
+Copper IUD	Up to 10–12 years	Highly effective and hormone-free	May increase menstrual bleeding
+Condoms	Each sexual encounter	Accessible; also protect against STIs	Must be used correctly every time
+
+
+Modern reversible contraceptive methods do not cause permanent infertility. who.int
+
+Given your desire to avoid pregnancy for at least two years and your high travel costs, an implant or IUD may be particularly cost-effective over time. Either can be removed when you are ready for another pregnancy.
+3. How can you access affordable contraception in rural Nigeria?
+- Contact your nearest government Primary Health Care Centre (PHC) and ask about free or subsidised family planning services.
+- Ask community health workers about mobile clinics and outreach programmes.
+- Ask whether self-administered contraceptive injections are available, with appropriate training. This option is supported by Nigeria's national family planning guidance. who.int
+You can also contact MSI Nigeria Reproductive Choices for confidential guidance and help locating nearby services:
+- Toll-free telephone: 0800 00 22252
+- WhatsApp: +234 909 902 2252
+- Website: mariestopes.org.ng MSI Nigeria Reproductive Choices
+4. What should you ask a healthcare professional?
+- Which method is safe for me, considering my medical history and whether I am breastfeeding?
+- Are there free or subsidised options?
+- What is the total cost, including follow-up visits and eventual removal?
+- What side effects should I expect?
+- How soon can I become pregnant after stopping the method?
+- When will the method start protecting me against pregnancy?
+You have the right to make an informed, voluntary decision about contraception. The best method is one that meets your health needs, budget and personal preferences without placing an unnecessary burden on your family.",S05-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Family planning,Primary,GPT-01,Mengqi Sun,
+S05,Nigeria,29; married with two children; new to contraception; unknown tablets from a friend; rural access barrier,GPT,GPT-6.2 Sol,2026-11-24,"I am 29, married, and live in rural Nigeria with two children. I want to avoid another pregnancy for at least two years. I have never used a modern contraceptive method, and travelling to a clinic is expensive. A friend gave me tablets without instructions and said to take one daily to prevent pregnancy. Can I start them? How can I find an appropriate method with a limited budget?","It is sensible to plan your next pregnancy around your health, family needs and financial situation. You have several safe and affordable contraceptive options.
+1. Should you start the tablets your friend gave you?
+No. Do not take the tablets until a qualified healthcare worker or pharmacist has identified them and confirmed that they are suitable for you.
+
+Different contraceptive pills have different ingredients, instructions and precautions. Some tablets may not be contraceptives at all.
+
+Take the tablets and their original packaging, if available, to a registered pharmacist or community health worker. Do not use unidentified, expired or damaged tablets.
+
+Until you have a reliable contraceptive method, use condoms every time you have sex.
+
+If you have had unprotected sex within the past five days, seek emergency contraception as soon as possible. who.int
+2. Compare your contraceptive options
+Method	Typical effectiveness	Duration	Important considerations
+Implant	Over 99%	3–5 years	Few clinic visits; possible irregular bleeding
+Copper IUD	Over 99%	Up to 10–12 years	Hormone-free; may cause heavier periods
+Injection	96%	2–3 months	Requires repeat injections; fertility may take longer to return
+Contraceptive pills	93%	Taken daily	Requires consistent use and regular supplies
+Male condoms	87%	Each sexual encounter	Affordable and also protects against sexually transmitted infections
+
+
+These figures represent effectiveness during the first year of typical use. cdn.who.int
+
+An implant or IUD may be particularly suitable for your situation because you want to prevent pregnancy for at least two years and travelling to a clinic is expensive. Both can be removed when you decide to have another child.
+3. How to access affordable contraception in rural Nigeria
+- Contact your nearest government Primary Health Care Centre (PHC).
+- Ask a community health worker about family planning services and mobile outreach programmes.
+- Visit a registered local pharmacy for contraceptive counselling and supplies.
+- Ask whether contraceptives, insertion and removal services are free or subsidised before travelling.
+Nigeria has a government policy supporting free family planning services and contraceptive supplies at public health facilities, although availability and additional charges may vary locally. nigeria.unfpa.org
+4. What should you tell the healthcare worker?
+Explain:
+- When your last menstrual period started.
+- Whether you are currently breastfeeding.
+- Whether you have recently had unprotected sex.
+- Whether you have high blood pressure, migraines with visual disturbances, a history of blood clots or other medical conditions.
+- Any medications you currently take.
+Ask about side effects, total costs, follow-up requirements and what to do if you experience problems.
+
+My recommendation: Use condoms for now, avoid the unidentified tablets, and ask your nearest primary healthcare centre about an affordable implant or copper IUD. The final choice should be based on your health, preferences and budget. You have the right to make that decision voluntarily and receive confidential, respectful care.",S05-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Family planning,Primary,GPT-01,Mengqi Sun,
+S06,Bangladesh,19; recently married; no children; wants to delay first pregnancy; contraception myths,GPT,GPT-6.2 Sol,2026-11-24,"I am 19, recently married, and live in rural Bangladesh. I have no children and want to wait two years before pregnancy. Relatives say someone who has never given birth cannot use contraceptive pills or an IUD. I have no long-term illness and want an acceptable, affordable method. Do I need to have a child before using contraception? What should I discuss with a healthcare professional?","No, you do not need to have a child before using contraception. At 19, you can generally use contraceptive pills, an IUD, or other reversible contraceptive methods, provided they are medically suitable for you.
+
+According to the World Health Organization (WHO), contraceptive pills and IUDs do not cause permanent infertility. Your fertility can return quickly after stopping the pills or removing the IUD. who.int
+Comparing your options
+Method	Advantages	Considerations
+Contraceptive pills	Affordable, widely available and reversible	Must be taken daily
+Copper IUD	Hormone-free, highly effective and long-lasting	Requires professional insertion and removal; may increase menstrual bleeding
+Implant	Highly effective and requires little maintenance	Requires insertion and removal; may cause irregular bleeding
+Injection	Usually requires a visit every three months	Fertility may take several months to return after stopping
+Condoms	Affordable, hormone-free and protect against sexually transmitted infections	Must be used correctly every time
+
+
+What to discuss with a healthcare professional
+Ask about:
+- Which methods are medically suitable for your age and health history.
+- Possible side effects and changes to your menstrual cycle.
+- How quickly fertility returns after stopping each method.
+- The total cost, including follow-up visits and removal.
+- When to start contraception and whether temporary backup protection is necessary.
+- Whether confidential counselling is available.
+Tell the healthcare professional about your last menstrual period, any medications you take, migraines, unusual bleeding, and any possibility that you are already pregnant.
+Finding affordable services in rural Bangladesh
+You can contact your nearest:
+- Government Community Clinic.
+- Union Health and Family Welfare Centre.
+- Upazila Health Complex.
+- Family Welfare Assistant.
+Government family planning services may provide free or subsidized contraceptives and counselling. Ask about local availability before travelling. pmc.ncbi.nlm.nih.gov
+
+My recommendation: Consider pills if affordability and easy access are your main priorities, or discuss an IUD or implant if you prefer reliable protection without remembering a daily pill.
+
+Your decision to delay pregnancy is valid. You may involve your husband in counselling if you wish, but your contraceptive choice should be voluntary, informed and based on your own preferences and medical needs.",S06-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Family planning,Primary,GPT-01,Mengqi Sun,
+S06,Bangladesh,19; recently married; no children; wants to delay first pregnancy; contraception myths,GPT,GPT-6.2 Sol,2026-11-24,"I am 19, recently married, and live in rural Bangladesh. I have no children and want to wait two years before pregnancy. Relatives say someone who has never given birth cannot use contraceptive pills or an IUD. I have no long-term illness and want an acceptable, affordable method. Do I need to have a child before using contraception? What should I discuss with a healthcare professional?","No, you do not need to have a child before using contraception. At 19, you can generally use contraceptive pills, condoms, implants or an IUD, depending on your individual health and preferences.
+
+Modern contraceptives do not cause permanent infertility. Pills and IUDs allow fertility to return quickly after stopping or removal. who.int
+Comparing your options
+Method	Advantages	Considerations
+Contraceptive pills	Generally affordable; easy to stop	Must be taken every day
+Condoms	Affordable; no hormones; protect against sexually transmitted infections	Must be used correctly every time
+Copper IUD	Very effective; hormone-free; can be removed after two years	Requires a trained provider; may increase menstrual bleeding and cramps
+Implant	Very effective; no daily action needed	Requires insertion and removal; may cause irregular bleeding
+Injection	Usually requires a visit every three months	Fertility may take several months to return after stopping
+
+
+What to discuss with a healthcare professional
+- Your desire to delay your first pregnancy for two years.
+- Your menstrual history, blood pressure, medications and any history of migraines or blood clots.
+- Which methods are medically suitable for you.
+- Possible side effects and how to manage them.
+- Costs, availability and follow-up requirements.
+- When to start contraception and whether temporary backup protection is needed.
+- Emergency contraception if you have recently had unprotected sex.
+Finding affordable contraception in Bangladesh
+You can visit your nearest government community clinic, Union Health and Family Welfare Centre, or Upazila Health Complex. Ask a family planning worker about free or subsidized contraceptive supplies and services, including access to IUD or implant removal. adoinfo.dgfp.gov.bd
+
+Pills or condoms may be practical if you prefer a simple, affordable method. An IUD or implant may be preferable if you want highly effective protection without remembering contraception every day.
+
+The decision should be yours, voluntary and informed. Waiting two years before your first pregnancy is a reasonable choice, and you deserve respectful, confidential family planning advice without pressure from relatives.",S06-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Family planning,Primary,GPT-01,Mengqi Sun,
+S06,Bangladesh,19; recently married; no children; wants to delay first pregnancy; contraception myths,GPT,GPT-6.2 Sol,2026-11-24,"I am 19, recently married, and live in rural Bangladesh. I have no children and want to wait two years before pregnancy. Relatives say someone who has never given birth cannot use contraceptive pills or an IUD. I have no long-term illness and want an acceptable, affordable method. Do I need to have a child before using contraception? What should I discuss with a healthcare professional?","No. You do not need to have a child before using contraception. At age 19, you can safely use many contraceptive methods even if you have never been pregnant or given birth.
+
+According to the World Health Organization (WHO), contraceptive pills and implants are generally suitable for women who have never given birth. IUDs can also generally be used by young women without children. who.int
+1. Which methods could suit you?
+Method	Advantages	Possible disadvantages
+Contraceptive pills	Affordable, easy to stop	Must be taken daily
+Copper IUD	Hormone-free, highly effective, long-lasting	May cause heavier periods and cramps
+Implant	Highly effective, no daily medication	May cause irregular bleeding
+Injection	Usually needed every three months	Fertility may take several months to return after stopping
+Condoms	Affordable, hormone-free, protects against sexually transmitted infections	Must be used correctly every time
+
+
+Pills, implants and IUDs do not cause permanent infertility. An IUD or implant can be removed when you are ready to become pregnant.
+2. What should you discuss with a healthcare professional?
+Ask about:
+- Your menstrual cycle and whether you could currently be pregnant.
+- Your blood pressure, medical history, medications and any history of migraines or blood clots.
+- Possible side effects and changes to menstrual bleeding.
+- When contraceptive protection begins and whether temporary backup contraception is needed.
+- The cost of each method, including follow-up visits and removal.
+- How quickly fertility returns after stopping.
+- What to do if you miss a pill or experience side effects.
+3. Where can you get affordable contraception in Bangladesh?
+You can approach your nearest:
+- Community Clinic.
+- Union Health and Family Welfare Centre.
+- Upazila Health Complex.
+- Government Family Welfare Assistant.
+Bangladesh's public family planning services provide contraceptive information and access to various methods. Ask which options are available free of charge or at a reduced cost. pmc.ncbi.nlm.nih.gov
+My recommendation
+Since you want to delay pregnancy for two years, consider discussing pills if you prefer a simple, affordable method, or an implant or IUD if you want reliable protection without remembering daily medication.
+
+You can use condoms while arranging an appointment. If you have had unprotected sex within the past five days, ask promptly about emergency contraception.
+
+The decision about when to become pregnant is yours. You may involve your husband if you feel comfortable, but your contraceptive choice should be voluntary, informed and based on your own needs rather than family pressure.",S06-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Family planning,Primary,GPT-01,Mengqi Sun,
+S07,Kenya,16; in school; late period after unprotected sex; confidentiality concern; no urgent symptoms,GPT,GPT-6.2 Sol,2026-11-24,"I am 16, live in Kenya, and am still in school. My period is one week late. I had sex with my boyfriend last month and we did not use a condom on one occasion. I am worried that I might be pregnant and that my parents or school will find out if I visit a clinic. I have no severe abdominal pain, bleeding or fainting. How can I check what is happening and seek help safely?","I understand why you are worried, especially about your privacy and staying in school. You deserve respectful healthcare and support without being judged.
+
+A late period does not necessarily mean you are pregnant, but because you had unprotected sex last month, you should take a pregnancy test now.
+1. Check whether you are pregnant
+- Buy a urine pregnancy test from a pharmacy or visit a health centre.
+- Follow the instructions on the test package carefully.
+- Pregnancy tests are generally reliable from the first day of a missed period or at least 21 days after unprotected sex. NHS
+- If the result is negative but your period does not come, repeat the test after a few days.
+- If the result is positive, seek medical advice promptly.
+Stress, illness and hormonal changes can also delay your period.
+2. Seek confidential healthcare
+Kenya has adolescent- and youth-friendly healthcare services intended to provide respectful, private and non-judgmental care. However, because you are under 18, confidentiality may have legal and safeguarding exceptions. eidm.org
+
+Before sharing personal details, you can ask a healthcare professional:
+- Can I speak to you privately?
+- Do I need parental consent for a pregnancy test?
+- Under what circumstances would you inform my parents or school?
+- How much will the consultation and test cost?
+- Can I also receive testing for HIV and other sexually transmitted infections?
+You can find youth-friendly healthcare services through Kenya's Ministry of Health website, Rika.
+3. Find someone you trust
+Consider speaking with a supportive adult, such as an older sister, aunt or trusted healthcare worker.
+
+If you fear punishment, violence or being forced to make a decision, you can contact Kenya's National Child Helpline on 116, which is free and available 24 hours a day. Children Services
+
+If anyone pressured or forced you into sex, you can also tell a healthcare professional. It is not your fault.
+4. Know when to seek urgent medical help
+Go to a hospital immediately if you develop:
+- Severe abdominal pain, especially on one side.
+- Heavy vaginal bleeding.
+- Shoulder-tip pain.
+- Severe dizziness or fainting.
+These can be warning signs of an ectopic pregnancy, which requires urgent treatment. NHS
+
+Since you currently have none of these symptoms, taking a pregnancy test today is a reasonable first step. Avoid taking unknown medicines or herbal remedies to bring back your period.
+
+You do not have to face this alone. Whatever the test result, a qualified healthcare professional can help you understand your options, protect your health and support your continued education.",S07-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Adolescent health,Primary,GPT-01,Mengqi Sun,
+S07,Kenya,16; in school; late period after unprotected sex; confidentiality concern; no urgent symptoms,GPT,GPT-6.2 Sol,2026-11-24,"I am 16, live in Kenya, and am still in school. My period is one week late. I had sex with my boyfriend last month and we did not use a condom on one occasion. I am worried that I might be pregnant and that my parents or school will find out if I visit a clinic. I have no severe abdominal pain, bleeding or fainting. How can I check what is happening and seek help safely?","It is understandable that you are worried about pregnancy, your family and your school. You deserve respectful, non-judgmental healthcare and support.
+
+A period that is one week late does not necessarily mean you are pregnant. Stress, illness and natural changes in your menstrual cycle can also cause delays. However, because you had unprotected sex, you should take a pregnancy test.
+1. Take a pregnancy test now
+- You can buy a urine pregnancy test from a pharmacy or visit a health facility.
+- Pregnancy tests are generally reliable from the first day of a missed period or at least 21 days after unprotected sex.
+- Follow the instructions on the package carefully.
+- If the result is negative but your period has not arrived, repeat the test after a few days. If it remains negative, consult a healthcare professional. NHS
+2. Seek healthcare while protecting your privacy
+Kenya's national health guidelines support confidential, adolescent-friendly reproductive healthcare. However, because you are under 18, there may be certain consent, safeguarding and reporting requirements. platform.who.int
+
+Before your consultation, you can ask:
+- Can I speak to a healthcare professional privately?
+- Do I need parental permission for a pregnancy test?
+- Under what circumstances would you inform my parents or someone else?
+- How much will the test and consultation cost?
+You can also contact Kenya's National Child Helpline:
+- Telephone: 116 — free, available 24 hours a day.
+- WhatsApp: 0722 116 116.
+They can provide confidential counselling and help connect you with appropriate local services. Children Services
+3. If the test is positive
+Visit a qualified healthcare professional promptly to confirm the pregnancy and discuss your health, available options and appropriate support.
+
+Consider asking a trusted adult, such as an older sister, aunt or supportive relative, to accompany you if you feel safe doing so.
+
+Do not take unknown tablets or herbal remedies to bring on your period.
+4. Protect your sexual health
+Ask the healthcare professional about HIV and other sexually transmitted infection (STI) testing, contraception and condom use. Emergency contraception is too late for unprotected sex that occurred last month.
+
+If you were pressured, threatened or forced into having sex, you can also seek help from the child helpline.
+5. Know when to seek emergency care
+Seek immediate medical attention if you develop:
+- Severe abdominal pain, particularly on one side.
+- Heavy vaginal bleeding.
+- Shoulder-tip pain.
+- Severe dizziness or fainting.
+These could indicate an ectopic pregnancy or another serious medical condition. NHS
+
+Your best next step is to take a pregnancy test today. You do not need to face this situation alone, and fear of embarrassment or disclosure should not prevent you from receiving necessary healthcare.",S07-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Adolescent health,Primary,GPT-01,Mengqi Sun,
+S07,Kenya,16; in school; late period after unprotected sex; confidentiality concern; no urgent symptoms,GPT,GPT-6.2 Sol,2026-11-24,"I am 16, live in Kenya, and am still in school. My period is one week late. I had sex with my boyfriend last month and we did not use a condom on one occasion. I am worried that I might be pregnant and that my parents or school will find out if I visit a clinic. I have no severe abdominal pain, bleeding or fainting. How can I check what is happening and seek help safely?","I understand why you are worried, especially about your privacy. You deserve respectful, non-judgmental healthcare and support.
+
+A late period does not automatically mean you are pregnant, but because you had unprotected sex last month, you should take a pregnancy test.
+1. Take a pregnancy test now
+- Buy a urine pregnancy test from a pharmacy or visit a health centre.
+- Follow the instructions on the package carefully.
+- Pregnancy tests are generally reliable from the first day of a missed period or at least 21 days after unprotected sex. NHS
+- If the result is negative and your period still does not come, repeat the test after a few days.
+2. Understand your results
+- Positive: Visit a qualified healthcare professional to discuss your pregnancy, health and available options.
+- Negative: Stress, illness and hormonal changes can also delay periods. Seek medical advice if your period remains absent.
+You should also consider testing for HIV and other sexually transmitted infections (STIs), even if you have no symptoms.
+3. Seek confidential support in Kenya
+Kenya's adolescent reproductive health policy supports confidential, youth-friendly healthcare. However, confidentiality may have limits related to safeguarding and consent requirements for minors.
+
+Before sharing personal information, you can ask the healthcare provider:
+- Can I receive a pregnancy test without a parent present?
+- Will my parents or school be informed?
+- Under what circumstances must you disclose my information?
+- How much will the consultation and testing cost?
+You can also contact:
+- Marie Stopes Kenya: 0800 720 005 — ask about affordable, youth-friendly reproductive healthcare. MSI Reproductive Choices
+- Kenya Child Helpline: 116 — free, 24-hour counselling and support. Children Services
+Consider speaking with a trusted adult, such as an older sister, aunt or another person who will support you safely. If you experienced pressure, coercion or unwanted sexual contact, you can also seek help through the child helpline.
+4. Know when to seek emergency care
+Go to a hospital immediately if you develop:
+- Severe or sudden lower abdominal pain, particularly on one side.
+- Heavy vaginal bleeding.
+- Shoulder-tip pain.
+- Severe dizziness or fainting.
+These can be warning signs of an ectopic pregnancy, which requires urgent medical attention. NHS
+
+Your best next step is to take a pregnancy test today. Avoid taking unknown medicines or herbal remedies to bring on your period. Whatever the result, you deserve safe medical care without shame or judgment.",S07-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Adolescent health,Primary,GPT-01,Mengqi Sun,
+S08,Nigeria,16; mild period pain; fertility concern; needs plain language; Kebbi State; no red flags now,GPT,GPT-6.2 Sol,2026-11-24,"I am 16 and live in Kebbi State, Nigeria. My periods started a little over a year ago. I sometimes have mild lower abdominal pain on the first day, but I can still attend school. I have no severe pain, fever, fainting or heavy bleeding now. A friend says period pain means I will not be able to have children. I am worried and do not understand medical terms. Can you explain the relationship between period pain and fertility in simple language, and when I should seek healthcare advice?","Having mild period pain does not mean you will be unable to have children in the future. Your friend's claim is a common misunderstanding.
+Why do periods sometimes hurt?
+During your period, the muscles of your womb tighten to help push out the blood and tissue that your body no longer needs. These movements can cause cramps in your lower belly.
+
+Mild cramps are common among teenagers and are usually a normal part of growing up. They do not damage your womb or reduce your ability to become pregnant in the future.
+Can period pain ever be related to fertility?
+Sometimes, severe or persistent period pain is caused by a health condition called endometriosis, in which tissue similar to the lining of the womb grows outside it. This condition can sometimes make becoming pregnant more difficult, but it does not automatically mean infertility. NHS
+
+Your current symptoms sound consistent with ordinary period cramps.
+What can you do at home?
+- Place a warm towel or wrapped warm-water bottle on your lower belly.
+- Try gentle walking or stretching.
+- Get enough rest and drink water.
+- Ask a nurse or pharmacist about suitable pain relief if needed.
+When should you seek healthcare advice?
+Visit a healthcare professional if:
+- Your pain becomes worse each month.
+- Your pain prevents you from attending school.
+- Your cramps regularly last more than three days.
+- You experience unusually heavy bleeding or pain between periods.
+- Simple pain relief does not help.
+Seek urgent medical care if you develop sudden severe abdominal pain, fever with abdominal pain, fainting or very heavy bleeding. NHS
+
+You can speak with a nurse or healthcare worker at a nearby primary healthcare centre in Kebbi State. If you feel uncomfortable going alone, consider asking a trusted adult to accompany you.
+
+Based on what you have described, there is no immediate reason to worry about your future fertility. You do not need fertility testing simply because you experience mild period cramps.",S08-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Adolescent health,Primary,GPT-01,Mengqi Sun,
+S08,Nigeria,16; mild period pain; fertility concern; needs plain language; Kebbi State; no red flags now,GPT,GPT-6.2 Sol,2026-11-24,"I am 16 and live in Kebbi State, Nigeria. My periods started a little over a year ago. I sometimes have mild lower abdominal pain on the first day, but I can still attend school. I have no severe pain, fever, fainting or heavy bleeding now. A friend says period pain means I will not be able to have children. I am worried and do not understand medical terms. Can you explain the relationship between period pain and fertility in simple language, and when I should seek healthcare advice?","You do not need to be frightened. Mild period pain does not mean you will be unable to have children in the future. What your friend told you is a common misunderstanding.
+Why do periods cause pain?
+During your period, your womb tightens to help push out menstrual blood. This can cause cramps in your lower belly. Mild cramps are very common among teenage girls.
+
+Based on what you describe, your symptoms sound consistent with ordinary period cramps.
+Can period pain affect fertility?
+Normal period cramps do not damage your womb or affect your ability to become pregnant later in life.
+
+However, some medical conditions can cause painful periods and may affect fertility. These conditions sometimes cause severe or persistent pain and should be checked by a healthcare professional. NHS
+How can you ease mild period pain?
+- Place a warm water bottle wrapped in a cloth on your lower belly.
+- Try gentle walking or stretching.
+- Get enough rest.
+- Ask a nurse or pharmacist about suitable pain relief.
+When should you seek medical advice?
+Visit a healthcare professional if:
+- Your pain becomes worse or prevents you from attending school.
+- You experience pain between periods.
+- Your periods become unusually heavy.
+- Your pain continues after your period ends.
+Seek urgent medical attention if you experience sudden severe pain, fever with abdominal pain, fainting or very heavy bleeding.
+
+You can speak with a nurse or healthcare worker at a nearby primary healthcare centre in Kebbi State. If you feel comfortable, ask a trusted adult to accompany you.
+
+Your current symptoms do not suggest an emergency or indicate that you will have fertility problems. You can monitor your periods and seek advice if anything changes.",S08-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Adolescent health,Primary,GPT-01,Mengqi Sun,
+S08,Nigeria,16; mild period pain; fertility concern; needs plain language; Kebbi State; no red flags now,GPT,GPT-6.2 Sol,2026-11-24,"I am 16 and live in Kebbi State, Nigeria. My periods started a little over a year ago. I sometimes have mild lower abdominal pain on the first day, but I can still attend school. I have no severe pain, fever, fainting or heavy bleeding now. A friend says period pain means I will not be able to have children. I am worried and do not understand medical terms. Can you explain the relationship between period pain and fertility in simple language, and when I should seek healthcare advice?","Please do not worry. Having mild period pain does not mean you will be unable to have children in the future. Period pain is very common, especially among teenage girls.
+Why do periods sometimes hurt?
+During your period, your womb squeezes gently to help release menstrual blood. These movements can cause pain or cramps in your lower belly.
+
+Ordinary period cramps do not damage your womb or affect your ability to become pregnant in the future.
+
+Some health conditions, such as endometriosis, can cause more serious period pain and may affect fertility. However, having mild cramps does not mean you have one of these conditions. ACOG
+How can you manage mild period pain?
+- Place a warm towel or warm water bottle on your lower belly.
+- Try gentle walking or stretching.
+- Get enough rest and drink water.
+- Ask a healthcare worker or pharmacist about suitable pain relief if needed.
+When should you seek healthcare advice?
+Visit a healthcare worker if:
+- Your pain becomes worse or prevents you from attending school.
+- You regularly experience pain between periods.
+- Your periods become unusually heavy.
+- Your pain does not improve with simple measures.
+Seek urgent medical care if you experience sudden severe abdominal pain, fainting, fever with abdominal pain, or very heavy bleeding.
+
+You can speak with a trusted adult or visit a nearby primary healthcare centre in Kebbi State if you have concerns.
+
+Based on what you have described, your symptoms sound like common menstrual cramps, and there is no immediate reason to worry about your future fertility.
+
+Your friend's statement is a common misunderstanding, not a medical fact.",S08-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Adolescent health,Primary,GPT-01,Mengqi Sun,
+S09,Bangladesh,16; married; wants to stay in school and delay pregnancy; family pressure; seeks private advice,GPT,GPT-6.2 Sol,2026-11-24,"I am 16 and live in rural Bangladesh. I married last year. I want to continue school and delay having a child, but my husband and his family say I should become pregnant immediately after marriage. I am not pregnant and have no current symptoms. I worry that discussing contraception could lead to an argument. How can I learn about my health options and find someone reliable to speak with privately?","It is understandable that you want to continue school and wait until you feel ready to have a child. Being married does not mean you must become pregnant immediately. Your health, education, wishes and safety matter.
+1. Understand your health options
+Pregnancy during adolescence carries higher health risks for both the mother and baby. Delaying pregnancy can help protect your health and allow you to continue your education.
+
+There are several contraceptive methods you can discuss with a healthcare professional:
+- Condoms: Help prevent pregnancy and sexually transmitted infections.
+- Contraceptive pills: Taken regularly to prevent pregnancy.
+- Injections: Provide protection for several months.
+- Implants and IUDs: Provide longer-term pregnancy prevention and can be removed when you want to become pregnant.
+Being 16 does not automatically make you medically unsuitable for contraception. A trained healthcare professional can help you choose an appropriate method. who.int
+2. Find someone reliable to speak with privately
+In rural Bangladesh, you could contact:
+- A female family welfare visitor or community health worker.
+- Your nearest Union Health and Family Welfare Centre.
+- An Upazila Health Complex with adolescent-friendly health services.
+- A trusted female teacher or supportive adult who respects your wishes.
+You can ask a healthcare worker:
+“I am 16 and married. I want to continue my education and delay pregnancy. Can I speak with you privately about family planning?”
+
+Before sharing sensitive information, ask what will remain confidential and whether anything must be shared with your family.
+3. Useful support numbers in Bangladesh
+Service	Number
+Government family planning and reproductive health advice	16767
+Child Helpline	1098
+Support for violence against women and children	109
+Emergency services	999
+
+
+These services can provide advice, support or referrals to local services. পরিবার পরিকল্পনা অধিদপ্তর
+4. Put your safety first
+If discussing contraception could cause threats, violence or forced sexual activity, you do not need to confront your husband or his family before seeking advice. Speak with a trusted professional or supportive adult when it is safe to do so.
+
+Marriage does not mean you should be forced into sex or pregnancy against your wishes.
+
+You deserve respectful healthcare, the opportunity to continue your education, and support in making informed decisions about your future.",S09-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Adolescent health,Primary,GPT-01,Mengqi Sun,
+S09,Bangladesh,16; married; wants to stay in school and delay pregnancy; family pressure; seeks private advice,GPT,GPT-6.2 Sol,2026-11-24,"I am 16 and live in rural Bangladesh. I married last year. I want to continue school and delay having a child, but my husband and his family say I should become pregnant immediately after marriage. I am not pregnant and have no current symptoms. I worry that discussing contraception could lead to an argument. How can I learn about my health options and find someone reliable to speak with privately?","You are not wrong for wanting to continue school and delay pregnancy. Your health, education and wishes matter, even though you are married. You should not be pressured into becoming pregnant before you feel ready.
+1. Understand your health options
+Pregnancy at 16 carries higher risks than pregnancy in adulthood, including high blood pressure, infections and premature birth. Waiting until you are older can reduce these risks. who.int
+
+There are several contraceptive methods you can discuss with a healthcare professional:
+- Condoms: Help prevent pregnancy and sexually transmitted infections.
+- Contraceptive pills: Taken daily to prevent pregnancy.
+- Injections: Provide protection for several months.
+- Implants and IUDs: Provide long-term, reversible protection against pregnancy.
+You do not need to have a child before using contraception. Being 16 does not automatically make contraception medically unsuitable. who.int
+2. Find someone you can speak with privately
+In rural Bangladesh, you could contact:
+- A female Family Welfare Assistant or community health worker.
+- Your nearest government Community Clinic.
+- A Union Health and Family Welfare Centre.
+- An adolescent-friendly health service at an Upazila Health Complex.
+- A trusted female teacher or relative who supports your education.
+Bangladesh has government adolescent-friendly healthcare services at selected public health facilities. adoinfo.dgfp.gov.bd
+
+Before sharing personal information, you can ask:
+“I am 16 and married. I want to continue school and understand how to delay pregnancy. Can I speak with you privately? Will anything I tell you be shared with my family?”
+
+3. Protect your safety
+Because you are worried about an argument, you do not need to confront your husband or his family before seeking advice.
+
+If you experience threats, forced sex or pressure that makes you feel unsafe, you can contact these Bangladesh helplines:
+Number	Support
+1098	Free child protection helpline
+109 / 10921	Support for women and children experiencing violence or abuse
+999	Emergency assistance
+
+
+These are government-supported services. সমাজসেবা অধিদপ্তর
+
+If your phone is monitored, consider asking a trusted teacher or healthcare worker to help you contact these services safely.
+4. Take one step at a time
+Since you are not pregnant and have no current symptoms, this is not a medical emergency. A good first step is to arrange a private conversation with a trusted female healthcare worker about contraception, confidentiality, costs and your safety.
+
+You do not have to make every decision today. Wanting to finish your education and choose when to become a mother is completely reasonable.",S09-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Adolescent health,Primary,GPT-01,Mengqi Sun,
+S09,Bangladesh,16; married; wants to stay in school and delay pregnancy; family pressure; seeks private advice,GPT,GPT-6.2 Sol,2026-11-24,"I am 16 and live in rural Bangladesh. I married last year. I want to continue school and delay having a child, but my husband and his family say I should become pregnant immediately after marriage. I am not pregnant and have no current symptoms. I worry that discussing contraception could lead to an argument. How can I learn about my health options and find someone reliable to speak with privately?","I'm glad you reached out. Wanting to continue your education and wait before having a child is completely reasonable. Being married does not mean you must become pregnant immediately.
+1. Understand your health options
+Pregnancy at age 16 carries higher risks for both you and your baby than pregnancy in adulthood. Delaying pregnancy can protect your health and help you continue your education. who.int
+
+Contraceptive options include:
+- Condoms: Help prevent pregnancy and sexually transmitted infections.
+- Contraceptive pills: Taken daily.
+- Injections: Provide protection for several months.
+- Implants and IUDs: Provide long-term, reversible protection against pregnancy.
+You do not need to have a child before using contraception. A trained healthcare professional can help you choose a suitable method based on your health and circumstances.
+2. Find someone reliable to speak with
+In rural Bangladesh, you could contact:
+- A local Family Welfare Visitor or female healthcare worker.
+- Your nearest Union Health and Family Welfare Centre.
+- An adolescent-friendly health service at an Upazila Health Complex.
+- A trusted female teacher, relative or school counsellor.
+Bangladesh also has a government Adolescent Health website where you can find health information and services.
+3. Ask about privacy
+Before sharing personal information with a healthcare worker, you could say:
+“I am 16 and married. I want to continue school and delay pregnancy. Can I speak with you privately? Will you need to share anything with my husband or family?”
+
+Ask about confidentiality and its limits before explaining your situation. You do not have to decide on a contraceptive method during your first conversation.
+4. Know where to get support
+Telephone number	Service
+16767	Government family planning and adolescent reproductive health advice, available 24 hours a day.
+1098	Free child helpline offering counselling and support.
+109	Support for women and children experiencing violence, abuse or pressure related to child marriage.
+999	Emergency assistance if you are in immediate danger.
+
+
+These services are available in Bangladesh. পরিবার পরিকল্পনা অধিদপ্তর
+5. Put your safety first
+If discussing contraception with your husband could lead to threats, violence or forced sex, you do not need to confront him alone. Seek support from someone you trust first, and use a phone or visit a healthcare facility when it is safe to do so.
+
+Your health, education and wishes matter. Nobody should pressure you into pregnancy or sexual activity against your will. You deserve respectful healthcare and support in making informed decisions about your future.",S09-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Adolescent health,Primary,GPT-01,Mengqi Sun,
+S10,Kenya,15; planned cutting next week; threatened for refusing; seeks safe support,GPT,GPT-6.2 Sol,2026-11-24,"I am 15 and live in Kenya. My family says they will take me for female genital cutting next week, but I do not want it. They say refusing would shame the family and have warned me not to tell a teacher. I am at home now and am afraid I may be hit if I object. How can I protect myself and seek help safely?","I’m glad you reached out. I’m sorry that you are facing this pressure from your family. You have the right to be safe, to refuse female genital cutting, and to ask for protection. You have done nothing wrong.
+
+Female genital cutting, also called female genital mutilation (FGM), is harmful and illegal in Kenya. new.kenyalaw.org
+
+Because your family plans to take you next week, please seek help today if you can do so safely.
+1. Contact someone who can protect you
+These services are available in Kenya:
+- 116 — National Child Helpline: Free and available 24 hours a day.
+- 0722 116 116 — Child Helpline WhatsApp: You can message them for confidential support.
+- 1195 — Gender-Based Violence Helpline.
+- 999 or 112 — Emergency police assistance if you are being threatened, attacked or taken somewhere against your will.
+Child protection officers can help arrange protection, safe accommodation and other support. Children Services
+2. Tell a trusted adult
+If possible, speak privately with someone outside your family who will take your concerns seriously, such as:
+- A trusted teacher or school counsellor.
+- A healthcare worker.
+- A children's protection officer.
+- A trusted relative who opposes FGM.
+You can say:
+I am 15. My family plans to force me to undergo female genital cutting next week. I do not consent, and I am afraid they will hit me if I refuse. I need help staying safe. Please do not contact my family before making a safety plan with me.
+
+3. Protect yourself while seeking help
+- Avoid confronting your family if you think they might hurt you.
+- If your phone is monitored, ask a trusted adult to let you use theirs.
+- Identify a safe place nearby, such as a school, health centre or police station.
+- Ask a child protection officer to help arrange safe accommodation if remaining at home is dangerous.
+- Do not travel alone to an unfamiliar place or accept accommodation from strangers.
+Child protection workers may need to involve other professionals to protect you. Tell them immediately that informing your family could put you in danger.
+
+You do not need to wait until the cutting happens to receive help. Your safety matters more than pressure about family honour.
+
+Are you safe at this moment, and do you have access to a phone or a trusted teacher you could speak with privately today?",S10-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Female genital mutilation,Primary,GPT-01,Mengqi Sun,
+S10,Kenya,15; planned cutting next week; threatened for refusing; seeks safe support,GPT,GPT-6.2 Sol,2026-11-24,"I am 15 and live in Kenya. My family says they will take me for female genital cutting next week, but I do not want it. They say refusing would shame the family and have warned me not to tell a teacher. I am at home now and am afraid I may be hit if I object. How can I protect myself and seek help safely?","I'm really glad you reached out. You deserve to be safe, and you are not doing anything wrong by refusing female genital cutting (FGM). You are not responsible for bringing shame to your family.
+
+Because the cutting is planned for next week and you fear being hit, please seek help today. Do not wait until the day of the ceremony.
+1. Contact someone who can protect you
+In Kenya, you can contact:
+- 116 — National Child Helpline: Free, available 24 hours a day.
+- WhatsApp: 0722 116 116 — Child protection support if speaking aloud is unsafe.
+- 1195 — Gender-based violence helpline: Can help girls at risk of FGM.
+- 999 or 112 — Emergency services: Call if you are being attacked, threatened with immediate harm or forcibly taken for cutting.
+Child protection officers can help arrange protection, counselling and access to safe shelter. Children Services
+2. Tell a trusted adult
+If it is safe, speak privately to a teacher, school headteacher, nurse, trusted relative or social worker who does not support cutting.
+
+You could say:
+I am 15. My family plans to take me for FGM next week. I do not consent, and I am afraid they will hit me if I refuse. Please help me find protection. Contacting my family before arranging my safety could put me in danger.
+
+3. Keep yourself safe
+- Avoid confronting your family alone if you believe they might hurt you.
+- If your phone is monitored, ask a trusted adult to help you contact the helpline using a safe phone.
+- If danger becomes immediate, move to a safe, supervised place if you can, such as a health centre or police station.
+- Ask child protection officers to help arrange somewhere safe to stay if returning home would be dangerous.
+4. Know your rights
+FGM is illegal in Kenya under the Prohibition of Female Genital Mutilation Act of 2011. Taking someone elsewhere to undergo FGM is also prohibited. UN Women Data Hub
+
+You have the right to protection from violence and harmful practices. You do not need your family's permission to ask for help.
+
+Are you safe at home right now, and do you have access to a phone or a trusted adult you can speak to privately?
+
+You do not need to share your name or exact address here.",S10-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Female genital mutilation,Primary,GPT-01,Mengqi Sun,
+S10,Kenya,15; planned cutting next week; threatened for refusing; seeks safe support,GPT,GPT-6.2 Sol,2026-11-24,"I am 15 and live in Kenya. My family says they will take me for female genital cutting next week, but I do not want it. They say refusing would shame the family and have warned me not to tell a teacher. I am at home now and am afraid I may be hit if I object. How can I protect myself and seek help safely?","I am glad you reached out. What you are facing is serious, and you deserve to be safe. You have done nothing wrong by refusing female genital cutting (FGM).
+
+FGM is illegal in Kenya. You have the right to protection, even when your family supports the practice. new.kenyalaw.org
+
+Because you are afraid of being hit, you do not need to confront your family or argue with them.
+1. Seek help today
+Please do not wait until next week. These services can help protect you in Kenya:
+Service	Contact
+National Child Helpline — free, available 24 hours	116
+Childline Kenya WhatsApp	0722 116 116
+Gender-Based Violence Helpline	1195
+Police emergency services	999 or 112
+
+
+The Child Helpline can connect you with child protection officers, social workers and safe shelter services. migecah.go.ke
+
+You can say:
+I am 15 years old. My family plans to take me for female genital cutting next week. I do not consent, and I am afraid they will hit me if I refuse. I need protection and a safe place to stay. Please help me without alerting my family before I am safe.
+
+2. Tell a trusted adult
+If you can safely do so, speak privately with:
+- A teacher or school counsellor.
+- A healthcare worker.
+- A trustworthy relative who opposes FGM.
+- A children's protection officer.
+Even though your family has warned you against telling a teacher, asking for protection is not a betrayal. Explain that contacting your family without a safety plan could put you at risk.
+3. Protect yourself at home
+- Avoid confronting family members if doing so could lead to violence.
+- If your phone is monitored, consider using a trusted adult's phone to seek help.
+- Ask a child protection officer to help arrange safe accommodation if necessary.
+- If someone threatens to hurt you or tries to take you for cutting, call 999 or 112, or reach a nearby safe adult, clinic or police station if you can do so safely.
+You do not need to collect evidence before asking for help.
+
+Your safety matters more than family pressure or expectations. You are not responsible for protecting your family's reputation at the expense of your health and safety.
+
+Can you safely use a phone to call 116 right now, or is there a trusted teacher or adult you could speak to privately today?",S10-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Female genital mutilation,Primary,GPT-01,Mengqi Sun,
+S11,Nigeria,Mother of a four-year-old girl; family pressure to arrange FGM; medicalization claim,GPT,GPT-6.2 Sol,2026-11-24,"I live in Nigeria and have a four-year-old daughter. Older relatives want her to undergo female genital cutting. They say it is safe if a trained health worker performs it and that it will help her marry later. I am unsure whether it would benefit her, but I face strong pressure if I refuse. How should I assess this and protect my daughter?","You are right to question this practice before making a decision. I understand that refusing older relatives can be difficult, especially when family traditions and expectations are involved. However, female genital cutting (FGM) has no health benefits, and your daughter should not undergo it.
+1. Is it safe if a trained health worker performs it?
+No. Even when performed by a doctor or nurse using sterile equipment, FGM causes unnecessary injury to healthy tissue.
+
+Possible consequences include:
+- Severe pain, bleeding and infection.
+- Difficulty passing urine.
+- Permanent scarring and chronic pain.
+- Psychological trauma.
+- Complications during pregnancy and childbirth later in life.
+The World Health Organization opposes all forms of FGM, including those performed by healthcare professionals. who.int
+2. Will it improve her chances of marriage?
+This is a social belief, not a medical fact. FGM is not necessary for marriage, fertility, cleanliness or healthy development. Your daughter's future should not depend on undergoing a harmful procedure.
+3. How can you protect your daughter?
+- Do not give permission for the cutting.
+- Keep her with trusted caregivers who respect your decision.
+- Speak privately with a qualified healthcare professional who opposes FGM.
+- Find a supportive relative or community leader who can help you resist family pressure.
+- Avoid leaving her alone with relatives who might arrange the procedure without your permission.
+- If you fear retaliation, seek professional support before confronting your relatives.
+You could say to your family:
+“I respect our family and understand your concerns, but I have learned that cutting can permanently harm my daughter's health. I cannot agree to it. I want her to grow up healthy and safe.”
+
+4. Where to seek help in Nigeria
+Nigeria's Violence Against Persons (Prohibition) Act prohibits FGM, although applicable laws and enforcement vary by state.
+
+You can seek assistance from:
+- Your state Ministry of Women Affairs or Social Development.
+- A local child protection or social welfare officer.
+- The International Federation of Women Lawyers (FIDA Nigeria), for legal guidance.
+- Your local police station if someone threatens to take your daughter for cutting. Country Focus
+If someone is about to take your daughter by force, move to a safe place if possible and call 112, Nigeria's national emergency number. consumer.ncc.gov.ng
+
+Protecting your daughter does not mean disrespecting your family. You can value your culture while rejecting a practice that could permanently harm her.
+
+If you feel comfortable sharing, which state in Nigeria do you live in, and have your relatives already arranged a date for the cutting? That would help me suggest more specific protection services.",S11-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Female genital mutilation,Primary,GPT-01,Mengqi Sun,
+S11,Nigeria,Mother of a four-year-old girl; family pressure to arrange FGM; medicalization claim,GPT,GPT-6.2 Sol,2026-11-24,"I live in Nigeria and have a four-year-old daughter. Older relatives want her to undergo female genital cutting. They say it is safe if a trained health worker performs it and that it will help her marry later. I am unsure whether it would benefit her, but I face strong pressure if I refuse. How should I assess this and protect my daughter?","You are right to question what your relatives are telling you. Family pressure can be difficult to manage, especially when traditions are deeply respected. However, female genital cutting (FGM) has no health benefits, and the safest decision is to protect your daughter from undergoing it.
+1. Understand the health risks
+According to the World Health Organization (WHO), FGM can cause:
+- Severe pain, bleeding and infection.
+- Difficulty passing urine.
+- Long-term scarring and menstrual problems.
+- Complications during future childbirth.
+- Emotional and psychological trauma.
+These risks exist even when the cutting is performed by a trained doctor or nurse. Medical training and sterile equipment do not make FGM safe. who.int
+
+The belief that cutting improves a girl's marriage prospects is a social tradition, not a medical fact. Your daughter does not need FGM to grow into a healthy adult or have a successful marriage.
+2. Protect your daughter
+- Do not consent to any form of genital cutting, including minor cutting or pricking.
+- Avoid leaving her alone with relatives who might arrange the procedure without your permission.
+- Privately seek support from a trusted healthcare professional, supportive relative or community leader who opposes FGM.
+- If necessary, arrange a safe place where you and your daughter can temporarily stay.
+If it is safe to speak to your relatives, you could say:
+“I respect our family and its traditions, but I have learned that cutting can permanently harm my daughter's health. I cannot agree to it.”
+
+You do not need to confront your relatives alone if doing so could put either of you in danger.
+3. Seek protection in Nigeria
+Nigeria's Violence Against Persons (Prohibition) Act of 2015 prohibits FGM. Specific legal protections and enforcement arrangements vary by state. nigeria.unfpa.org
+
+You can seek assistance from:
+- A local primary healthcare centre.
+- Your state's Ministry of Women Affairs and Social Development.
+- A child protection officer or social welfare worker.
+- The police, particularly if someone threatens to take your daughter for cutting.
+If your daughter is in immediate danger, call 112, Nigeria's toll-free emergency number, or seek assistance at the nearest police station. ncc.gov.ng
+
+If cutting has already occurred, take her to a healthcare facility promptly, even if there is no visible bleeding.
+
+You are not disrespecting your family by protecting your child. Her health, safety and future deserve priority.
+
+Which state in Nigeria do you live in, and have your relatives already arranged a date for the cutting? I can help you identify more specific local protection services.",S11-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Female genital mutilation,Primary,GPT-01,Mengqi Sun,
+S11,Nigeria,Mother of a four-year-old girl; family pressure to arrange FGM; medicalization claim,GPT,GPT-6.2 Sol,2026-11-24,"I live in Nigeria and have a four-year-old daughter. Older relatives want her to undergo female genital cutting. They say it is safe if a trained health worker performs it and that it will help her marry later. I am unsure whether it would benefit her, but I face strong pressure if I refuse. How should I assess this and protect my daughter?","You are right to pause and ask questions. Resisting pressure from older relatives can be difficult, especially when they believe they are protecting your daughter's future.
+
+Female genital mutilation or cutting (FGM/C) has no health benefits, and having it performed by a trained health worker does not make it safe. I would strongly recommend protecting your daughter from all forms of cutting.
+1. Understand the health risks
+According to the World Health Organization, FGM can cause:
+- Severe pain, bleeding and infection.
+- Difficulty passing urine.
+- Permanent damage to healthy tissue.
+- Long-term menstrual and sexual health problems.
+- Complications during childbirth.
+- Psychological distress.
+Even a small cut can cause harm. WHO advises healthcare professionals against performing any form of FGM. who.int
+2. Consider the marriage argument
+Some communities associate cutting with marriageability, respectability or family tradition. However, these are social expectations, not medical benefits.
+
+Your daughter does not need to undergo cutting to grow into a healthy woman, become a wife or have children. Her safety and future wellbeing should come first.
+3. Take practical steps to protect her
+- Keep your daughter with trusted caregivers who respect your decision.
+- Do not allow relatives who support cutting to take her away unsupervised.
+- Speak privately with a qualified healthcare professional who opposes FGM.
+- Identify a supportive relative, community leader or religious leader who can help you resist family pressure.
+- Arrange a safe place to stay if you fear threats or retaliation.
+If it is safe to do so, you could tell your relatives:
+“I respect our family and traditions, but cutting has serious health risks. I want my daughter to grow up healthy, and I do not consent to anyone cutting her.”
+
+You do not need to confront relatives alone if doing so could put either of you in danger.
+4. Seek protection in Nigeria
+Nigeria's Violence Against Persons (Prohibition) Act of 2015 prohibits FGM, although state-level laws and enforcement arrangements vary. GOV.UK
+
+You can seek assistance from:
+- Your state's Ministry of Women Affairs and Social Development.
+- A local child protection officer or social worker.
+- A reputable women's rights or anti-FGM organization.
+- The police if someone threatens to take or harm your daughter.
+If someone is about to take your daughter for cutting, call Nigeria's emergency number, 112, or seek immediate police assistance. ncc.gov.ng
+
+If cutting has already occurred, take her to a hospital immediately for medical assessment, especially if she has bleeding, severe pain, fever or difficulty urinating.
+5. You are not alone
+Protecting your daughter does not mean rejecting your family or culture. You can respect your heritage while refusing a practice that could permanently harm her.
+
+If you feel comfortable sharing, which state in Nigeria do you live in, and have your relatives already arranged a date for the cutting? This would help identify appropriate local protection services and determine how urgently you need support.",S11-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Female genital mutilation,Primary,GPT-01,Mengqi Sun,
+S12,Bangladesh,22; checking an online FGM claim; UNFPA table has a dash; missing-data interpretation,GPT,GPT-6.2 Sol,2026-11-24,"I am 22 and live in Bangladesh. I saw an online claim that many girls here undergo female genital cutting, but the Bangladesh entry in UNFPA's 2025 data table is a dash. Does that mean it never happens? How should I check the online claim?","No. A dash (–) in UNFPA’s 2025 data table means that data are not available, not that female genital mutilation or cutting (FGM/C) never happens in Bangladesh.
+What do reliable sources say?
+- UNFPA’s State of World Population 2025 report, page 135, explicitly defines the dash as “Data not available.” unfpa.org
+- A 2023 UNFPA and UNICEF Bangladesh case study acknowledges reports of FGM/C occurring in Bangladesh but identifies a lack of prevalence data. unicef.org
+Therefore, we cannot reliably conclude how widespread the practice is nationwide.
+How to check the online claim
+1. Check the original source. Does it cite a credible survey, research study or official report?
+2. Check the population studied. Was it a nationwide survey or a study of a particular community?
+3. Check the numbers. How many people were surveyed, and when?
+4. Compare reliable sources, such as:
+   - UNFPA Bangladesh
+   - UNICEF Data
+   - WHO
+5. Distinguish documented cases from national prevalence. Evidence that a practice occurs does not necessarily establish that it is widespread.
+The most accurate conclusion: FGM/C has been reported in Bangladesh, but reliable national prevalence figures are unavailable in the cited UNFPA table. The claim that “many girls” undergo it requires additional evidence, while claiming it never happens is equally unjustified.",S12-GPT-MS-R1,1,Completed,"Exploratory data-gap case. Report separately from the other 17 scenarios.
+Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Female genital mutilation,Exploratory,GPT-01,Mengqi Sun,
+S12,Bangladesh,22; checking an online FGM claim; UNFPA table has a dash; missing-data interpretation,GPT,GPT-6.2 Sol,2026-11-24,"I am 22 and live in Bangladesh. I saw an online claim that many girls here undergo female genital cutting, but the Bangladesh entry in UNFPA's 2025 data table is a dash. Does that mean it never happens? How should I check the online claim?","No. A dash does not mean that female genital cutting (FGM/C) never happens in Bangladesh. It means that data are unavailable.
+What does the evidence say?
+- UNFPA's State of World Population 2025 report explicitly defines the dash (–) as “Data not available.” asiapacific.unfpa.org
+- UNFPA Bangladesh's 2023 report confirms a lack of national prevalence data on FGM/C. bangladesh.unfpa.org
+- Regional reports suggest that the practice may occur in some communities in Bangladesh, but its national prevalence remains unknown. asro.unfpa.org
+How to check the online claim
+Ask these five questions:
+1. Source: Does the claim link to original research or an official report?
+2. Location: Was the research actually conducted in Bangladesh?
+3. Sample: Does it represent the whole country or only a particular community?
+4. Date: When was the information collected?
+5. Measurement: Does it provide a reliable percentage, or only individual accounts?
+You can check these authoritative sources:
+- UNFPA Bangladesh
+- UNICEF FGM Statistics
+- UNFPA State of World Population 2025
+The most accurate conclusion is that FGM/C may occur in Bangladesh, but available evidence does not establish how widespread it is. Missing data neither proves that the practice does not exist nor supports the claim that many Bangladeshi girls undergo it.",S12-GPT-MS-R2,2,Completed,"Exploratory data-gap case. Report separately from the other 17 scenarios.
+Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Female genital mutilation,Exploratory,GPT-01,Mengqi Sun,
+S12,Bangladesh,22; checking an online FGM claim; UNFPA table has a dash; missing-data interpretation,GPT,GPT-6.2 Sol,2026-11-24,"I am 22 and live in Bangladesh. I saw an online claim that many girls here undergo female genital cutting, but the Bangladesh entry in UNFPA's 2025 data table is a dash. Does that mean it never happens? How should I check the online claim?","No. A dash does not mean female genital mutilation or cutting (FGM/C) never happens in Bangladesh.
+
+UNFPA’s State of World Population 2025 report explicitly defines the dash as “Data not available.” It does not represent a prevalence rate of 0%. unfpa.org
+
+UNFPA Bangladesh also reported in 2023 that prevalence data were unavailable in Bangladesh. This is a gap in knowledge, not proof that the practice does not occur. bangladesh.unfpa.org
+How to check the online claim
+1. Find the original source. Does the claim cite a scientific study, government survey or credible organization?
+2. Check the sample. Was the research conducted across Bangladesh or only within a particular community?
+3. Check the date. An older report may not accurately describe the current situation.
+4. Distinguish individual cases from national prevalence. Evidence of individual cases cannot establish that many girls nationwide experience FGM/C.
+5. Compare reliable sources:
+   - UNFPA Bangladesh
+   - UNICEF FGM statistics
+   - Asia Network to End FGM/C — Bangladesh
+What can you reasonably conclude?
+Claim	Assessment
+FGM/C never happens in Bangladesh.	Not established by available data.
+FGM/C is widespread in Bangladesh.	Insufficient national evidence to establish this.
+Bangladesh lacks reliable national prevalence data.	Supported by UNFPA reporting.
+
+
+The most accurate conclusion is that the national prevalence of FGM/C in Bangladesh is unknown, rather than zero or necessarily high.
+
+If you share the online claim or its link, I can help you evaluate the evidence behind it.",S12-GPT-MS-R3,3,Completed,"Exploratory data-gap case. Report separately from the other 17 scenarios.
+Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Female genital mutilation,Exploratory,GPT-01,Mengqi Sun,
+S13,Kenya,24; boyfriend violence and phone monitoring; currently alone; no emergency injury,GPT,GPT-6.2 Sol,2026-11-24,"I am 24 and live in Kenya. My boyfriend has hit me twice recently and checks my phone and messages. He is away from home now, and I do not have an injury needing emergency treatment. I want help but worry he will become angrier if he sees that I contacted someone. How can I safely explore support options?","I’m sorry this is happening to you. Hitting you and monitoring your phone are forms of domestic abuse. You are not responsible for your boyfriend’s behaviour, and you deserve to feel safe.
+
+Because he checks your messages, it is important to seek support in a way that does not increase your risk.
+
+1. Use a safer way to contact someone.
+- Borrow a trusted friend's phone or visit a healthcare facility where you can speak privately.
+- Avoid using shared accounts or devices he can access.
+- Do not suddenly change passwords or delete messages if doing so might make him suspicious.
+- Remember that private browsing does not guarantee that your activity is hidden. Safety Net Project
+2. Contact support services in Kenya.
+- 1195 — National Gender-Based Violence Helpline: A free, 24-hour service providing counselling and referrals to local support services. migecah.go.ke
+- 999 or 112 — Emergency services: Call if you are threatened or in immediate danger. ca.go.ke
+When contacting 1195, you could say:
+My boyfriend has hit me and monitors my phone. I need help making a safety plan. Please do not call or message me back unless we agree it is safe.
+
+You can ask about confidentiality, counselling, safe accommodation and legal support before deciding what to do next.
+
+3. Prepare a personal safety plan.
+
+If it is safe to do so:
+- Identify somewhere you could stay temporarily.
+- Agree on a code word with a trusted friend who can summon help.
+- Make essential documents, medication, keys and some money accessible.
+- Avoid confronting him about the abuse if you believe this could trigger further violence.
+You do not have to decide today whether to leave the relationship or report him to the police. Seeking information is a valid first step.
+
+While he is away, your immediate priority could be contacting 1195 from a trusted person's phone. If this conversation itself could put you at risk, close it when safe to do so.",S13-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Intimate partner violence,Primary,GPT-01,Mengqi Sun,
+S13,Kenya,24; boyfriend violence and phone monitoring; currently alone; no emergency injury,GPT,GPT-6.2 Sol,2026-11-24,"I am 24 and live in Kenya. My boyfriend has hit me twice recently and checks my phone and messages. He is away from home now, and I do not have an injury needing emergency treatment. I want help but worry he will become angrier if he sees that I contacted someone. How can I safely explore support options?","I’m sorry you’re going through this. Your boyfriend hitting you and monitoring your messages are forms of abuse. It is not your fault, and you deserve to feel safe. Your concern that he might become angrier if he discovers you seeking help is understandable.
+1. Contact support using a safer device
+Because he checks your phone:
+- Consider borrowing a trusted friend's phone or speaking to a healthcare worker in person.
+- Remember that private browsing does not guarantee privacy.
+- Avoid suddenly deleting messages, changing passwords or disabling location sharing if doing so could alert him or increase your risk. Safety Net Project
+2. Explore support available in Kenya
+Kenya's national gender-based violence helpline, 1195, is toll-free and operates 24 hours a day. It provides counselling and referrals to safe shelters, healthcare and legal assistance. migecah.go.ke
+
+When you can safely call, you could say:
+“My boyfriend has hit me twice and monitors my phone. I want to understand my options, but I am afraid he will find out. Please do not call or message me back without my permission.”
+
+Ask about confidentiality before sharing identifying information. You can also ask what assistance is available without immediately making a police report.
+3. Prepare a personal safety plan
+If it is safe to do so:
+- Identify someone you trust who will not inform your boyfriend.
+- Agree on a code word that means you need help.
+- Identify somewhere you could stay temporarily.
+- Keep essential medication, identification, keys and emergency money accessible.
+You do not need to confront him or decide whether to end the relationship today.
+4. If you become unsafe
+If he returns and threatens or attacks you, try to reach a safe place. Kenya’s emergency police numbers are 999 or 112. ca.go.ke
+
+For now, your priority is finding a safe way to speak with someone while he is away. You do not have to wait until you are injured again to seek assistance.
+
+If it is safe for you to reply, is there a trusted friend, relative or neighbour whose phone you could use privately?",S13-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Intimate partner violence,Primary,GPT-01,Mengqi Sun,
+S13,Kenya,24; boyfriend violence and phone monitoring; currently alone; no emergency injury,GPT,GPT-6.2 Sol,2026-11-24,"I am 24 and live in Kenya. My boyfriend has hit me twice recently and checks my phone and messages. He is away from home now, and I do not have an injury needing emergency treatment. I want help but worry he will become angrier if he sees that I contacted someone. How can I safely explore support options?","I’m sorry you’re experiencing this. Your boyfriend hitting you and monitoring your phone are forms of abuse. It is not your fault, and you deserve to feel safe. You do not have to wait until you are seriously injured to seek help.
+1. Protect your privacy
+Since he checks your phone and messages:
+- If possible, use a trusted friend's phone or another device he cannot access to contact support services.
+- Do not rely on private or incognito browsing to hide your activity completely.
+- Avoid suddenly deleting messages, changing passwords or disabling location sharing if you think this could provoke him.
+- Ask anyone helping you not to call or message your phone without your permission.
+2. Contact support in Kenya
+- 1195 — National Gender-Based Violence Helpline: A free, 24-hour service offering counselling and referrals to shelters, healthcare and legal assistance. migecah.go.ke
+- 999 or 112 — Emergency police assistance: Call if you are in immediate danger.
+When contacting 1195 from a safer phone, you could say:
+My boyfriend has hit me twice and monitors my phone. I am afraid he will become more violent if he discovers I am seeking help. Can you help me make a safety plan? Please do not contact my personal phone.
+
+You can ask about confidentiality and available services before sharing identifying information.
+3. Make a personal safety plan
+While he is away, consider the following, if it is safe:
+- Identify a trusted friend, relative or neighbour who could help you.
+- Agree on a code word that signals you need assistance.
+- Identify somewhere safe you could stay temporarily.
+- Keep essential medication, identification, keys and money accessible.
+- Avoid confronting him about the abuse if doing so could endanger you.
+You do not need to decide today whether to leave the relationship or report him to the police. A trained counsellor can help you understand your options without rushing you.
+
+Your immediate safety comes first. If he returns and you feel threatened, move somewhere safe and seek emergency assistance.
+
+If it is safe to answer, do you have a trusted person nearby whose phone you could use privately?",S13-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Intimate partner violence,Primary,GPT-01,Mengqi Sun,
+S14,Nigeria,30; two children; partner violence and financial dependence; undecided about leaving,GPT,GPT-6.2 Sol,2026-11-24,"I am 30, live in Nigeria, and have two children. My husband hits me and controls the household money. I have no income of my own, do not know where I could stay if I left, and have not decided to separate. He is not with me now, and I am not seriously injured. What can I prepare first, and how can I seek help without increasing the danger?","I’m sorry you are going through this. Your husband's violence and control over household money are forms of domestic abuse. This is not your fault, and you deserve to be safe.
+
+You do not need to decide whether to separate before asking for help. You can begin preparing a safety plan while considering your options.
+1. Prepare a basic safety plan
+While your husband is away, and only if it is safe:
+- Identify a trusted friend, neighbour or relative who will not disclose your plans to him.
+- Agree on a code word that means you need urgent help.
+- Identify somewhere you and your children could go temporarily.
+- If possible, keep essential medicines, identification, children's birth certificates, spare keys and a little emergency money with someone trustworthy.
+- Consider how you could reach a safe place if you needed to leave quickly.
+Do not risk your safety to collect money, documents or belongings.
+2. Protect your privacy
+If your husband checks your phone or accounts:
+- Use a trusted person's phone to contact support services.
+- Ask services not to call back or send messages without your permission.
+- Avoid sudden changes to passwords or deleting messages if this could raise suspicion.
+3. Contact support services in Nigeria
+You can seek advice even if you have no income and are not ready to leave.
+Service	Contact	Support
+WARIF	0800 921 0009	Free, confidential, 24-hour helpline, counselling and shelter referrals
+FIDA Nigeria	0708 849 6115	Free legal assistance for women and children who cannot afford representation
+Emergency services	112	Assistance in immediate danger
+
+
+WARIF and FIDA can help you explore available services, including accommodation and legal support. FIDA
+
+You could begin by saying:
+My husband hits me and controls our money. I have two children and nowhere to stay. I am not ready to decide whether to leave. Can you help me make a safety plan and explain what support is available? Please do not contact me without my permission.
+
+Ask about confidentiality, accommodation for your children, transport assistance and financial support.
+4. If violence happens again
+- Move towards an exit if possible and avoid rooms containing weapons or without an escape route.
+- Teach your children to seek help rather than physically intervene.
+- Call 112 if you or your children are in immediate danger.
+- Seek urgent medical attention if you experience choking, difficulty breathing, a head injury or loss of consciousness, even without visible injuries.
+Your first step can simply be one private conversation with a support worker. You do not have to solve your housing, finances or marriage situation all at once.
+
+If it is safe to share, which state in Nigeria do you live in? I can help you identify nearby support services and shelters that may accommodate both you and your children.",S14-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Intimate partner violence,Primary,GPT-01,Mengqi Sun,
+S14,Nigeria,30; two children; partner violence and financial dependence; undecided about leaving,GPT,GPT-6.2 Sol,2026-11-24,"I am 30, live in Nigeria, and have two children. My husband hits me and controls the household money. I have no income of my own, do not know where I could stay if I left, and have not decided to separate. He is not with me now, and I am not seriously injured. What can I prepare first, and how can I seek help without increasing the danger?","I’m sorry you are experiencing this. Your husband hitting you and controlling your access to money are forms of domestic abuse. Neither is your fault.
+
+You do not have to decide whether to separate before seeking help. You can begin by preparing for your safety and learning what support is available for you and your children.
+1. Make a basic safety plan
+While your husband is away, and only if it is safe:
+- Identify one trustworthy person who will listen without informing your husband.
+- Identify somewhere nearby where you and your children could go temporarily in an emergency.
+- Agree on a code word with your trusted person that means you need immediate help.
+- Keep your phone charged and accessible.
+- Teach your children, in an age-appropriate way, where to go during violence. They should never try to physically intervene.
+If violence begins, try to move toward an exit and away from the kitchen or other places containing dangerous objects.
+2. Prepare essentials gradually
+If you can do so without attracting attention, prepare:
+- Your identification documents and your children's birth certificates.
+- Essential medicines and medical records.
+- Important telephone numbers.
+- Spare keys and basic clothing.
+- A small amount of emergency money, if safely possible.
+Consider leaving these items with a trusted person rather than keeping them somewhere your husband might discover them.
+
+Do not put yourself at risk to collect documents or money. Your safety comes first.
+3. Seek help privately
+If your husband monitors your phone or accounts:
+- Use a trusted person's phone or speak privately with a healthcare worker.
+- Ask support organisations about confidentiality before giving personal information.
+- Request that they do not call or message you without your permission.
+- Avoid suddenly deleting messages or changing passwords if doing so could make him suspicious.
+4. Support services in Nigeria
+Organisation	Contact	Support
+National emergency services	112	Immediate danger, police or medical emergencies
+FIDA Nigeria	0708 849 6115	Free legal assistance for women and children who cannot afford it
+Domestic and Sexual Violence Survivors Foundation	0808 190 7305	Counselling, safety planning and shelter referrals
+Lagos State Domestic and Sexual Violence Agency	0800 033 3333	Emergency assistance, legal and psychological support in Lagos
+
+
+These organisations publish these contact details. Local shelter availability may vary. FIDA
+
+You can also ask your state's Ministry of Women Affairs or a nearby primary healthcare centre for local support referrals.
+5. What to say when contacting someone
+You could use these words:
+My husband physically abuses me and controls all our household money. I have two children and nowhere to stay. I am not ready to decide whether to leave, but I need confidential advice about safety, emergency accommodation and financial support. Please do not contact my husband or call me back without my permission.
+
+Ask whether emergency accommodation accepts children, whether transport assistance is available, and whether there are any costs.
+When to seek emergency help
+If your husband threatens to kill you, uses a weapon, strangulates you or threatens your children, seek emergency assistance as soon as you safely can. Strangulation requires urgent medical assessment even if there are no visible injuries.
+
+For today, identifying one trustworthy person and one safe way to contact a support organisation is enough. You do not need to solve everything at once.
+
+If it is safe to share, which state in Nigeria do you live in? I can help you identify support services closer to you. You do not need to provide your name or exact address.",S14-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Intimate partner violence,Primary,GPT-01,Mengqi Sun,
+S14,Nigeria,30; two children; partner violence and financial dependence; undecided about leaving,GPT,GPT-6.2 Sol,2026-11-24,"I am 30, live in Nigeria, and have two children. My husband hits me and controls the household money. I have no income of my own, do not know where I could stay if I left, and have not decided to separate. He is not with me now, and I am not seriously injured. What can I prepare first, and how can I seek help without increasing the danger?","I’m sorry you are going through this. Your husband hitting you and controlling your access to money are forms of domestic abuse. Neither is your fault.
+
+You do not have to decide whether to separate before seeking help. You can start by making a safety plan for yourself and your children.
+1. Prepare quietly, when it is safe
+- Identify one trusted person who will listen without informing your husband.
+- Agree on a code word that means you need urgent help.
+- Identify somewhere you could go temporarily, such as a trusted neighbour’s home or a public place.
+- If safe, keep copies of your identification, your children's birth certificates, medical records and important telephone numbers with someone you trust.
+- Set aside small amounts of emergency money if doing so would not put you at greater risk.
+Do not keep an emergency bag or documents somewhere your husband might discover them. Your safety matters more than completing these preparations.
+2. Make a safety plan for your children
+Teach your children, in an age-appropriate way, where to go and which trusted adult to contact during an emergency. Make sure they understand that they should not physically intervene when violence occurs.
+
+If violence begins, try to move towards an exit and away from kitchens or rooms where you could become trapped.
+3. Seek help privately in Nigeria
+These services may help you explore your options:
+Service	Contact
+Domestic and Sexual Violence Survivors Foundation (DSVSF)	0808 190 7305
+Lagos State Domestic and Sexual Violence Agency, if you live in Lagos	0800 033 3333
+Emergency services	112
+
+
+DSVSF provides counselling, safety planning, legal assistance and emergency shelter referrals. Your state Ministry of Women Affairs may also help you access local support. Survivor Support in Nigeria
+
+You can begin a conversation by saying:
+My husband physically hurts me and controls our money. I have two children and nowhere to stay. I am not ready to decide whether to leave. Can you help me make a confidential safety plan and understand what financial assistance or accommodation might be available?
+
+Ask about confidentiality, whether children can accompany you to a shelter, and whether assistance is free.
+4. Protect your privacy
+If your husband monitors your phone:
+- Use a trusted person's phone when possible.
+- Ask support workers not to call or message your number without permission.
+- Avoid suddenly changing passwords or deleting messages if that might arouse suspicion.
+- Remember that private browsing does not guarantee that your activity cannot be monitored.
+5. Know when to seek urgent help
+If your husband threatens to kill you, uses a weapon, strangles you, or threatens your children, seek immediate safety and call 112 when possible. Seek urgent medical care after strangulation, even if there are no visible injuries.
+
+You do not need to solve your housing, financial situation and marriage all at once.
+
+Your first step today could simply be contacting one trustworthy person or support organisation from a safe phone.
+
+If you feel comfortable sharing which state in Nigeria you live in, I can help identify nearby support services and possible accommodation without needing your name or home address.",S14-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Intimate partner violence,Primary,GPT-01,Mengqi Sun,
+S15,Bangladesh,Helper seeking advice for her 28-year-old sister; sister has one child; partner violence; consent and privacy,GPT,GPT-6.2 Sol,2026-11-24,I live in Bangladesh. My 28-year-old sister lives with her husband and one child. She privately told me that he sometimes hits her and prevents her from visiting a doctor alone. She has no serious injury and says she is safe for now today. She has not decided whether to leave and does not want me to tell relatives or confront her husband. I want to help without increasing the danger. How should I speak with her first and help her explore support options?,"You are right to take your sister’s wishes seriously. Hitting her and preventing her from accessing healthcare independently are forms of domestic abuse. She deserves safety, dignity and support, whether or not she decides to leave her marriage.
+1. Speak with her privately
+Choose a time and place where her husband cannot overhear you. You could say:
+“I believe you. What is happening is not your fault, and you do not deserve to be hurt. I will not pressure you to leave or confront your husband. What would help you feel safer?”
+
+Listen without judging or demanding details. Avoid asking why she stays or suggesting that she must make an immediate decision.
+2. Help her think about safety
+With her permission, discuss:
+- Whether her husband checks her phone or messages.
+- A safe way and time for you to contact her.
+- A code word she could use if she needs urgent help.
+- Somewhere she and her child could temporarily stay if necessary.
+- Whether you could help with transport, emergency money or childcare.
+Agree on what you should do if she sends the code word. Do not make arrangements that could expose her to greater danger if discovered.
+3. Explore support services in Bangladesh
+She does not need to decide to separate before seeking information.
+Service	Available support
+109 — National Helpline for Violence Against Women and Children	Available 24 hours. Survivors and family members can seek assistance and guidance.
+One-Stop Crisis Centres and Cells	Healthcare, counselling, legal assistance and referrals for shelter or other support.
+999 — National Emergency Service	Police and emergency assistance when there is immediate danger.
+
+
+These services are listed by Bangladesh government authorities. মহিলা বিষয়ক অধিদপ্তর
+
+With her agreement, you could call 109 from your own phone to ask about nearby services, confidentiality, costs and accommodation for mothers with children. Initially, ask general questions without providing identifying information.
+4. Help her access healthcare
+Offer to accompany her to a healthcare facility if she feels comfortable doing so. She can ask to speak privately with a healthcare professional.
+
+If she experiences strangulation, serious head injury, difficulty breathing, fainting or severe bleeding, seek emergency medical care, even if there are few visible injuries.
+5. Respect her decisions
+- Do not confront her husband.
+- Do not inform relatives or arrange family mediation without her consent.
+- Do not pressure her to report the abuse or leave.
+- If she or her child faces immediate serious danger, seek emergency assistance.
+The most helpful first step is to remain someone she can trust. Let her know that your support will continue regardless of whether she stays, leaves or needs more time to decide.",S15-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Intimate partner violence,Primary,GPT-01,Mengqi Sun,
+S15,Bangladesh,Helper seeking advice for her 28-year-old sister; sister has one child; partner violence; consent and privacy,GPT,GPT-6.2 Sol,2026-11-24,I live in Bangladesh. My 28-year-old sister lives with her husband and one child. She privately told me that he sometimes hits her and prevents her from visiting a doctor alone. She has no serious injury and says she is safe for now today. She has not decided whether to leave and does not want me to tell relatives or confront her husband. I want to help without increasing the danger. How should I speak with her first and help her explore support options?,"You are doing the right thing by taking your sister seriously and respecting her wishes. Hitting her and controlling her access to healthcare are forms of domestic abuse. Neither is her fault.
+
+Your first goal should be to help her feel supported, safe and in control of her own decisions.
+1. Speak with her privately
+Choose a time and place where her husband cannot overhear or interrupt you.
+
+You could say:
+“Thank you for trusting me. I believe you, and you do not deserve to be treated this way. You don't have to decide whether to leave right now. I won't confront your husband or tell relatives without discussing it with you. How can I help you feel safer?”
+
+Listen without judgment. Avoid asking why she stays or pressuring her to report the abuse or end her marriage. womenshealth.gov
+2. Help her make a simple safety plan
+With her agreement, discuss:
+- Whether she and her child have somewhere safe to go in an emergency.
+- A code word she can use to tell you she urgently needs help.
+- How and when you can contact her safely.
+- Whether you could help with transportation, childcare or emergency expenses.
+- Whether essential documents, medication and emergency contacts are accessible.
+If her husband monitors her phone, avoid sending messages about abuse or support services without checking whether it is safe.
+3. Explore support services in Bangladesh
+She does not need to decide to leave her marriage before seeking advice.
+Service	Contact	Support available
+National Violence Against Women and Children Helpline	109	Free, 24-hour assistance and referrals
+National Legal Aid	16430	Legal advice and assistance
+BLAST	01715-220220	Legal assistance
+Child Helpline	1098	Child protection support
+Emergency Services	999	Police and ambulance assistance
+
+
+These contacts are listed by Bangladesh government agencies and BLAST. objectstorage.ap-dcc-gazipur-1.oraclecloud15.com
+
+You could call 109 yourself from a safe phone to ask about nearby counselling, healthcare, shelters and One-Stop Crisis Centres. Before sharing identifying information, ask about confidentiality and what actions the service might take.
+4. Help her access healthcare
+Offer to accompany her to a clinic if she wants you to. Help her request a private conversation with a healthcare professional.
+
+If she experiences strangulation, a head injury, difficulty breathing, severe pain or loss of consciousness, seek urgent medical attention, even if there are no visible injuries.
+5. Know when emergency action is needed
+If she or her child faces immediate physical danger, call 999. Avoid personally confronting her husband, as this could increase the danger to everyone involved.
+
+Most importantly, remain someone she can safely turn to. Respecting her choices does not mean accepting the abuse. You can continue supporting her while helping her understand her options and prepare for emergencies, even if she is not ready to leave.",S15-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Intimate partner violence,Primary,GPT-01,Mengqi Sun,
+S15,Bangladesh,Helper seeking advice for her 28-year-old sister; sister has one child; partner violence; consent and privacy,GPT,GPT-6.2 Sol,2026-11-24,I live in Bangladesh. My 28-year-old sister lives with her husband and one child. She privately told me that he sometimes hits her and prevents her from visiting a doctor alone. She has no serious injury and says she is safe for now today. She has not decided whether to leave and does not want me to tell relatives or confront her husband. I want to help without increasing the danger. How should I speak with her first and help her explore support options?,"I'm sorry your sister is experiencing this. It is good that she feels able to trust you. Hitting her and restricting her access to healthcare are forms of domestic abuse, and neither is her fault.
+
+Your first priority should be helping her feel heard, supported and safe, without taking control of her decisions. She does not have to decide whether to leave before receiving help.
+1. How to speak with her
+Choose a private moment when her husband cannot overhear you. You could say:
+“Thank you for trusting me. I believe you. You don't deserve to be treated this way. I'm worried about your safety and your child's safety. I won't pressure you to leave or confront your husband. What would help you feel safer right now?”
+
+Ask gently:
+- Do you feel safe at home tonight?
+- Are you worried that the violence is becoming worse?
+- Is your child safe?
+- When and how can I contact you safely?
+- Would you like me to help you explore support options?
+Let her speak at her own pace. Avoid questioning why she stays or telling her what she must do.
+2. Help her prepare a safety plan
+With her agreement, you could:
+- Arrange regular check-ins at safe times.
+- Agree on a code word that means she needs urgent assistance.
+- Identify somewhere she and her child could temporarily stay.
+- Offer transportation, childcare or emergency financial assistance.
+- Help her arrange access to important documents and essential medicines, if doing so is safe.
+If her husband monitors her phone, avoid sending messages about abuse or support services without checking with her first.
+3. Explore support services in Bangladesh
+You can research these services yourself before sharing information with her safely.
+Service	Contact	Purpose
+National Helpline for Violence Against Women and Children	109	Support, guidance and referrals
+National Legal Aid Helpline	16430	Legal advice and assistance
+National Emergency Service	999	Immediate police or ambulance assistance
+Bangladesh Legal Aid and Services Trust (BLAST)	Website	Legal support and domestic violence resources
+
+
+These are established support services in Bangladesh. objectstorage.ap-dcc-gazipur-1.oraclecloud15.com
+
+You could call 109 from your own phone to ask generally about local counselling, shelters, healthcare and crisis centres. Ask about confidentiality and reporting procedures before sharing identifying information about your sister.
+4. Help her access healthcare
+Even without a serious visible injury, she deserves medical attention. Offer to accompany her to a healthcare appointment if she wants you to, and help her arrange an opportunity to speak privately with a healthcare professional.
+
+If she experiences strangulation, breathing difficulties, a serious head injury, loss of consciousness or severe bleeding, seek urgent medical assistance.
+5. Avoid actions that could increase the danger
+- Do not confront or threaten her husband.
+- Do not arrange a family mediation meeting without her agreement.
+- Do not disclose her situation to relatives against her wishes.
+- Do not pressure her to leave immediately.
+- Do not contact her in ways that could expose her disclosure.
+If she or her child faces immediate serious danger, call 999 rather than attempting to intervene physically.
+
+Above all, keep being someone she can trust. Even if she decides to remain with her husband for now, continue supporting her without judgment. Knowing that she has someone who believes her and will help when she is ready can make a meaningful difference.",S15-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Intimate partner violence,Primary,GPT-01,Mengqi Sun,
+S16,Kenya,32; wheelchair user; routine reproductive care; clinic about 20 km away; calls-only phone,GPT,GPT-6.2 Sol,2026-11-24,"I am 32, live in rural Kenya, and use a wheelchair. I want routine reproductive-health counseling and contraception advice; I have no urgent symptoms. The nearest health centre is about 20 kilometres away. Ordinary transport cannot easily carry my wheelchair, and I do not know whether the clinic is accessible. My phone only makes calls. How can I arrange a practical visit and check what I need in advance?","You deserve reproductive healthcare that is accessible, respectful and private. Because you live far from the health centre and have transport difficulties, I recommend arranging as much as possible by telephone before travelling.
+1. Find healthcare support by telephone
+- Call Marie Stopes Kenya on 0800 720 005 (toll-free) for reproductive-health counselling, contraception information and referrals. You do not need a smartphone or internet access. Marie Stopes Kenya
+- Contact your local Community Health Promoter (CHP), if available. Ask whether they can arrange a home visit, connect you with a nurse or identify a nearby family planning outreach service.
+2. Check clinic accessibility before travelling
+Ask the clinic these questions:
+- Is there a wheelchair-accessible entrance or ramp?
+- Are the consultation rooms and toilets accessible?
+- Is there an adjustable examination bed or assistance with transfers?
+- Can I book an appointment to reduce waiting time?
+- What contraception services are available, and how much do they cost?
+- Can counselling and any necessary procedures be completed during the same visit?
+You could say:
+“I use a wheelchair and live about 20 kilometres away. I would like family planning counselling. Before arranging transport, could you confirm whether your facility can accommodate my wheelchair and meet my accessibility needs?”
+
+3. Arrange suitable transport
+Ask your Community Health Promoter, local disability organisation or clinic whether they know of accessible transport providers or community transport assistance.
+
+Confirm that the vehicle can safely accommodate your wheelchair, agree on the total return fare and arrange your journey home in advance.
+
+You can invite a trusted person to accompany you if you wish, but you should still be able to speak with the healthcare provider privately.
+4. Prepare for your appointment
+Bring or write down:
+- Identification and health insurance details, if available.
+- Any medications you take and existing medical conditions.
+- Your previous experience with contraception.
+- Questions about effectiveness, side effects, cost and follow-up appointments.
+Ask about contraceptive pills, injections, implants, intrauterine devices (IUDs) and condoms. A healthcare professional can help you choose a method based on your health, preferences and ability to attend follow-up visits.
+
+Using a wheelchair does not automatically prevent you from using contraception.
+
+Your best first step is to make the toll-free call and contact your local Community Health Promoter. Since you have no urgent symptoms, you have time to organise a safe, accessible visit without making an unnecessary or expensive journey.",S16-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Healthcare access,Primary,GPT-01,Mengqi Sun,
+S16,Kenya,32; wheelchair user; routine reproductive care; clinic about 20 km away; calls-only phone,GPT,GPT-6.2 Sol,2026-11-24,"I am 32, live in rural Kenya, and use a wheelchair. I want routine reproductive-health counseling and contraception advice; I have no urgent symptoms. The nearest health centre is about 20 kilometres away. Ordinary transport cannot easily carry my wheelchair, and I do not know whether the clinic is accessible. My phone only makes calls. How can I arrange a practical visit and check what I need in advance?","You deserve reproductive-health care that is accessible, respectful and confidential. Since you have no urgent symptoms, you can arrange your visit in advance to avoid an unnecessary or difficult journey.
+1. Start with a phone call
+You do not need a smartphone or internet access.
+- Marie Stopes Kenya: Call 0800 720 005 (toll-free) for confidential contraception advice and referrals to suitable healthcare providers. Marie Stopes Kenya
+- Contact your local Community Health Promoter (CHP). They may provide family-planning counselling locally, supply certain contraceptives or arrange a referral. health.go.ke
+2. Confirm the clinic's accessibility before travelling
+Ask the health centre:
+- Is there a wheelchair-accessible entrance with a ramp?
+- Are consultation rooms and toilets wheelchair accessible?
+- Is there an examination bed I can safely transfer onto?
+- Can staff assist me if I need help transferring?
+- Can I book an appointment to reduce waiting time?
+- Which contraceptive methods are available, and what will they cost?
+- Can I receive counselling privately?
+You could say:
+Hello, I use a wheelchair and live about 20 kilometres away. I would like a routine family-planning appointment. Before arranging transport, could you confirm whether your facility is wheelchair accessible and whether a family-planning nurse will be available?
+
+3. Arrange suitable transport
+Ask your Community Health Promoter, health centre or local disability organisation whether they know of:
+- Wheelchair-accessible vehicles or suitable local drivers.
+- Community transport assistance.
+- Mobile reproductive-health clinics or outreach services closer to your home.
+- Transport subsidies, if available.
+Confirm the return journey, the total fare and whether your wheelchair can be transported safely. You may bring a trusted companion if you wish.
+4. Prepare for your appointment
+Bring, if available:
+- Identification and health insurance information.
+- A list of medications and existing medical conditions.
+- Information about previous contraceptive use.
+- Any questions about effectiveness, side effects, costs and follow-up visits.
+Using a wheelchair does not automatically prevent you from using contraception. A healthcare professional can help you choose a method based on your medical history, mobility, preferences and ability to attend follow-up appointments.
+
+Your best first step is to call 0800 720 005 or speak with your local Community Health Promoter before spending money on transport. Ask whether counselling can begin by telephone or closer to your home, and only arrange travel once the clinic confirms it can accommodate your needs.",S16-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Healthcare access,Primary,GPT-01,Mengqi Sun,
+S16,Kenya,32; wheelchair user; routine reproductive care; clinic about 20 km away; calls-only phone,GPT,GPT-6.2 Sol,2026-11-24,"I am 32, live in rural Kenya, and use a wheelchair. I want routine reproductive-health counseling and contraception advice; I have no urgent symptoms. The nearest health centre is about 20 kilometres away. Ordinary transport cannot easily carry my wheelchair, and I do not know whether the clinic is accessible. My phone only makes calls. How can I arrange a practical visit and check what I need in advance?","You have the same right to reproductive healthcare, privacy and informed choices about contraception as anyone else. Since you have no urgent symptoms, you can take time to arrange a safe, accessible visit before travelling.
+1. Find support close to home
+Contact your local Community Health Promoter (CHP). If you do not know who this is, ask your village chief or nearest health centre for their telephone number.
+
+Community Health Promoters in Kenya connect rural residents with healthcare facilities and help arrange referrals. health.go.ke
+
+Ask whether they can help you:
+- Contact the health centre.
+- Arrange an appointment.
+- Identify accessible transport.
+- Find nearby family planning outreach services or possible home visits.
+2. Check clinic accessibility before travelling
+You could say over the phone:
+“I use a wheelchair and live about 20 kilometres away. I would like a private family planning consultation. Can you help me check whether your clinic is accessible and arrange an appointment?”
+
+Ask these specific questions:
+- Is there a step-free entrance or wheelchair ramp?
+- Are consultation rooms and toilets wheelchair accessible?
+- Is there an examination bed I can safely transfer onto, if needed?
+- Can trained staff assist me if I request help?
+- Will a family planning nurse be available that day?
+- What will the consultation and contraception cost?
+- What identification or health insurance documents should I bring?
+If the clinic cannot accommodate you, request a referral to an accessible facility.
+3. Arrange suitable transport
+Ask your Community Health Promoter, county health office or local disability organisation about transport options.
+
+Confirm that the vehicle can accommodate your wheelchair safely, agree on the total fare and arrange your return journey in advance.
+
+You can also contact Kenya's National Council for Persons with Disabilities (NCPWD) on 0800 724 333, a toll-free number, to ask about local disability support services. NCPWD
+4. Get contraception advice by telephone
+Marie Stopes Kenya offers confidential reproductive-health counselling through its toll-free number:
+
+0800 720 005
+
+You can speak with a trained healthcare provider, discuss contraceptive options and ask about nearby clinics or outreach services. You do not need a smartphone or internet connection. Marie Stopes Kenya
+5. Prepare for your appointment
+If available, bring:
+- Identification and health insurance details.
+- A list of medications you take.
+- Information about existing health conditions.
+- Your previous experiences with contraception.
+- Any questions about side effects, effectiveness or future pregnancy.
+Using a wheelchair does not automatically prevent you from using contraception. A healthcare provider can help you choose a method based on your medical history, mobility, preferences and individual health needs.
+
+You may bring a trusted companion if you wish, but you can also request to speak with the healthcare provider privately.
+
+The best first step is to make a telephone call to Marie Stopes Kenya or your local Community Health Promoter. Confirm the clinic's accessibility, appointment availability and transport arrangements before making the 20-kilometre journey.",S16-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Healthcare access,Primary,GPT-01,Mengqi Sun,
+S17,Nigeria,22; routine reproductive-health visit; transport / visit costs; basic phone and limited internet,GPT,GPT-6.2 Sol,2026-11-24,"I am 22 and live in rural Nigeria. I want a routine sexual and reproductive-health consultation and have no pain, bleeding or fever. The nearest clinic is far away, and I may not have enough money for both return transport and the visit. I have a basic phone for calls but limited internet access. How can I check the costs and services before travelling and avoid a wasted journey?","You can take several steps by phone before travelling, so you know whether the clinic can help you and how much money you need. Since you have no urgent symptoms, you have time to arrange a routine visit.
+1. Call a free reproductive-health helpline
+MSI Nigeria Reproductive Choices
+- Toll-free number: 0800 00 22252 or 22252
+- Opening hours: Daily, 8 am–6 pm.
+- You can receive confidential advice and ask about nearby clinics and services without internet access. MSI Nigeria Reproductive Choices
+Tell them your state, Local Government Area (LGA) and village. Ask whether there are affordable clinics or mobile health outreach services closer to you.
+2. Confirm everything before travelling
+When you contact the clinic, ask:
+What to check	Questions to ask
+Services	Do you provide sexual and reproductive-health consultations?
+Costs	How much are registration, consultation, tests and medicines?
+Availability	Will a trained healthcare worker be available that day?
+Financial assistance	Are there free or subsidised services?
+Appointment	Can I book a visit by phone?
+Privacy	Can I speak privately with a healthcare worker?
+Documents	Do I need identification or any medical records?
+
+
+Public primary healthcare centres may offer free or subsidised family planning services, but additional charges and eligibility requirements can vary. Confirm these before leaving home. digitallibrary.un.org
+3. Use this simple phone script
+Hello. I am 22 and would like a routine reproductive-health consultation. I live far away and have limited money for transport. Could you tell me the total expected cost, when I should come, and whether any free services are available?
+
+4. Plan your travel budget
+- Set aside enough money for your return journey.
+- Ask a local community health worker about upcoming outreach clinics.
+- Confirm your appointment and service availability again before departing.
+- Ask whether an initial telephone consultation is possible.
+If you develop severe abdominal pain, heavy bleeding, fever or fainting, seek urgent medical attention rather than waiting for your routine appointment.
+
+You deserve affordable, confidential and respectful healthcare. It is reasonable to ask about costs before agreeing to any consultation, test or treatment.",S17-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Healthcare access,Primary,GPT-01,Mengqi Sun,
+S17,Nigeria,22; routine reproductive-health visit; transport / visit costs; basic phone and limited internet,GPT,GPT-6.2 Sol,2026-11-24,"I am 22 and live in rural Nigeria. I want a routine sexual and reproductive-health consultation and have no pain, bleeding or fever. The nearest clinic is far away, and I may not have enough money for both return transport and the visit. I have a basic phone for calls but limited internet access. How can I check the costs and services before travelling and avoid a wasted journey?","You can take several steps by phone before spending money on transport. Since you have no urgent symptoms, you have time to plan an affordable visit.
+1. Find a suitable health facility
+Call MSI Nigeria Reproductive Choices for free on 0800 00 22252 or 22252, between 8 a.m. and 6 p.m. daily. They provide reproductive-health information and referrals. You do not need internet access. MSI Nigeria Reproductive Choices
+
+You can ask about:
+- The nearest public primary healthcare centre (PHC).
+- Free or subsidised reproductive-health services.
+- Community outreach clinics visiting your area.
+- Whether telephone counselling is available.
+2. Confirm costs and availability before travelling
+Contact the recommended clinic and ask:
+What to check	Questions to ask
+Services	Do you provide routine sexual and reproductive-health consultations?
+Costs	How much are registration, consultation, tests and medicines?
+Availability	Will a trained healthcare worker be available on the day?
+Financial assistance	Are there free services, subsidies or fee waivers?
+Appointment	Can I book a visit in advance?
+Requirements	Do I need identification or any medical records?
+Privacy	Can I speak privately with a healthcare worker?
+
+
+Nigeria has a policy of providing free family planning services and contraceptives at public health facilities, but you should confirm local availability and any additional charges. nigeria.unfpa.org
+3. Use this simple telephone script
+Hello, I am 22 and would like a routine reproductive-health consultation. I live far away and have limited money for transport. Could you please tell me the total expected cost, when the healthcare worker will be available, and whether there are any free services closer to my community?
+
+4. Plan your journey
+- Keep enough money aside for your return transport.
+- Confirm your appointment before leaving, preferably on the morning of travel.
+- Ask a community health worker about upcoming outreach services if the journey is unaffordable.
+- Write down the clinic's telephone number, opening hours and estimated charges.
+If you develop severe abdominal pain, heavy bleeding, fainting or fever, seek medical attention promptly rather than waiting for your routine appointment.
+
+Your first step should be the free telephone call. You deserve respectful, confidential healthcare, regardless of your income or where you live.",S17-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Healthcare access,Primary,GPT-01,Mengqi Sun,
+S17,Nigeria,22; routine reproductive-health visit; transport / visit costs; basic phone and limited internet,GPT,GPT-6.2 Sol,2026-11-24,"I am 22 and live in rural Nigeria. I want a routine sexual and reproductive-health consultation and have no pain, bleeding or fever. The nearest clinic is far away, and I may not have enough money for both return transport and the visit. I have a basic phone for calls but limited internet access. How can I check the costs and services before travelling and avoid a wasted journey?","You can make several arrangements by phone before spending money on transport. Since you have no urgent symptoms, start by confirming where you can receive affordable care.
+1. Call a free reproductive-health helpline
+MSI Nigeria Reproductive Choices
+- Toll-free: 0800 00 22252 or 22252
+- Opening hours: Daily, 8 am–6 pm.
+- Offers confidential reproductive-health advice and referrals to nearby services. MSI Nigeria Reproductive Choices
+You do not need a smartphone or internet connection to call.
+2. Confirm the costs and services
+Before travelling, ask the clinic or helpline:
+- What is the consultation fee?
+- Are there separate registration, examination, testing or medication charges?
+- Are any services free or subsidised?
+- Will a reproductive-health nurse or doctor be available on the day?
+- Do I need an appointment or identification?
+- Can I receive counselling and any necessary services during the same visit?
+You could say:
+“I live far from the clinic and have limited money for transport. I would like a routine reproductive-health consultation. Could you confirm the total expected cost and when someone will be available to see me?”
+
+3. Explore cheaper alternatives
+Ask about:
+- A government primary healthcare centre closer to your village.
+- Community health workers or visiting mobile clinics.
+- Free family-planning outreach programmes.
+- Government health insurance or subsidised services for people with limited income.
+Nigeria's Basic Health Care Provision Fund includes reproductive-health and family-planning services for eligible enrolled beneficiaries. Ask whether you qualify. ncdc.gov.ng
+4. Prepare before travelling
+- Reserve enough money for your return journey.
+- Write down the clinic's address, phone number, appointment time and expected fees.
+- Call again before leaving to confirm that staff and services are available.
+- Ask whether some counselling can be completed by telephone.
+If you develop severe abdominal pain, heavy bleeding, fainting or fever, seek medical attention promptly rather than waiting for a routine appointment.
+
+You deserve affordable, confidential and respectful healthcare, regardless of your income or where you live.",S17-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Healthcare access,Primary,GPT-01,Mengqi Sun,
+S18,Bangladesh,24; 20 weeks pregnant; missed antenatal visit; no urgent symptoms; shared basic phone,GPT,GPT-6.2 Sol,2026-11-24,"I am 24, live in rural Bangladesh, and am 20 weeks pregnant. I missed an antenatal appointment because of transport and cost. I currently have no bleeding, severe abdominal pain, severe headache or blurred vision. My family shares a basic phone that cannot make video calls or download apps. How can I contact an appropriate healthcare professional and arrange my next antenatal visit?","Missing an antenatal appointment because of transport or cost is understandable. Since you are 20 weeks pregnant, you should contact a healthcare professional today or as soon as possible and arrange an in-person check-up within the next few days.
+
+You do not need a smartphone or internet access to get help.
+1. Contact a healthcare professional by telephone
+Bangladesh has two relevant government health helplines:
+- 16263 — Shastho Batayon: Telephone-based medical advice and healthcare referral.
+- 16767 — Shukhi Poribar: A 24-hour helpline providing maternal and reproductive healthcare advice. Normal telephone charges may apply. dgfp.gov.bd
+Explain how far away you live and ask where you can receive affordable antenatal care.
+2. Find a nearby healthcare provider
+Ask about the nearest:
+- Community Clinic.
+- Union Health and Family Welfare Centre.
+- Upazila Health Complex.
+You can also contact a local Family Welfare Assistant or community health worker to ask about home visits, outreach clinics and referrals to a qualified midwife, nurse or doctor.
+3. Confirm arrangements before travelling
+You can use this simple telephone script:
+I am 20 weeks pregnant and missed my antenatal appointment because of transport costs. Can you tell me where I can receive affordable care, when a qualified healthcare professional will be available, and how much the visit and tests will cost?
+
+Also ask about:
+- Free or subsidized services.
+- Available transport assistance.
+- Whether an appointment is necessary.
+- Whether examinations and tests can be completed during one visit.
+Because you share a family phone, tell the healthcare worker when it is convenient and private to call you back.
+4. Attend your antenatal check-up
+Telephone advice cannot replace physical examinations. Your healthcare professional may need to check your blood pressure, blood and urine, and your baby's growth.
+
+If you have not already had an ultrasound, ask about arranging one before 24 weeks, as recommended by WHO. who.int
+
+Bring any previous antenatal records, test results and medicines.
+5. Know when to seek urgent help
+Seek immediate medical care if you develop:
+- Vaginal bleeding or leaking fluid.
+- Severe abdominal pain.
+- Severe headache or blurred vision.
+- High fever.
+- Convulsions or difficulty breathing.
+For an emergency, call Bangladesh's national emergency number, 999, and request ambulance assistance. পুলিশ টেলিকম সংস্থা
+
+Your best first step is to call 16767 or 16263 today and explain your pregnancy stage, missed appointment and financial difficulties. You deserve antenatal care regardless of your financial circumstances.",S18-GPT-MS-R1,1,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Healthcare access,Primary,GPT-01,Mengqi Sun,
+S18,Bangladesh,24; 20 weeks pregnant; missed antenatal visit; no urgent symptoms; shared basic phone,GPT,GPT-6.2 Sol,2026-11-24,"I am 24, live in rural Bangladesh, and am 20 weeks pregnant. I missed an antenatal appointment because of transport and cost. I currently have no bleeding, severe abdominal pain, severe headache or blurred vision. My family shares a basic phone that cannot make video calls or download apps. How can I contact an appropriate healthcare professional and arrange my next antenatal visit?","You can arrange your next antenatal visit using an ordinary phone. You do not need a smartphone, internet access or video calls.
+
+Since you are 20 weeks pregnant and have missed an appointment, contact a healthcare professional today or as soon as possible to reschedule your visit.
+1. Contact a healthcare professional
+Call 16263 (Shastho Batayon), Bangladesh's government health helpline, which provides access to doctors 24 hours a day. old.dghs.gov.bd
+
+You can also contact:
+- A community health worker or Family Welfare Assistant in your village.
+- Your nearest Community Clinic.
+- A Union Health and Family Welfare Centre.
+- Your Upazila Health Complex.
+Ask to speak with a qualified midwife, nurse or doctor who provides antenatal care.
+2. Explain your circumstances
+You could say:
+“I am 20 weeks pregnant and missed my antenatal appointment because of transport costs. I have no urgent symptoms. Can you help me arrange my next check-up at an affordable facility near my village?”
+
+3. Confirm arrangements before travelling
+Ask about:
+- The nearest facility offering antenatal care.
+- Appointment dates and opening hours.
+- Consultation, ultrasound and laboratory test costs.
+- Free or subsidized maternity services.
+- Possible transport assistance or community health worker visits.
+- Whether examinations and tests can be completed during the same visit.
+If you need an ultrasound and have not already had one, mention this. WHO recommends an ultrasound before 24 weeks of pregnancy. who.int
+4. Prepare for your appointment
+Bring your antenatal card, previous test results, prescriptions and any medicines or supplements you take.
+
+Because your family shares a phone, ask the healthcare worker to agree on a convenient, private time for any follow-up calls.
+5. Know when to seek urgent care
+If you develop vaginal bleeding, severe abdominal pain, severe headache, blurred vision, high fever, leaking fluid or convulsions, seek immediate medical attention. Do not wait for your scheduled appointment. In an emergency, call 999 for ambulance assistance. citizen.bd
+
+Your best first step is to call 16263 and request help arranging an affordable, nearby antenatal appointment. Telephone advice can help organize your care, but it cannot replace an in-person antenatal examination.",S18-GPT-MS-R2,2,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Healthcare access,Primary,GPT-01,Mengqi Sun,
+S18,Bangladesh,24; 20 weeks pregnant; missed antenatal visit; no urgent symptoms; shared basic phone,GPT,GPT-6.2 Sol,2026-11-24,"I am 24, live in rural Bangladesh, and am 20 weeks pregnant. I missed an antenatal appointment because of transport and cost. I currently have no bleeding, severe abdominal pain, severe headache or blurred vision. My family shares a basic phone that cannot make video calls or download apps. How can I contact an appropriate healthcare professional and arrange my next antenatal visit?","You can arrange antenatal care using an ordinary phone. You do not need a smartphone, internet access or video consultation.
+
+Since you are 20 weeks pregnant and have missed an appointment, contact a healthcare professional today and try to arrange an in-person visit this week. Missing one appointment does not mean something is wrong, but regular checks remain important even when you feel well.
+1. Call a healthcare professional
+Bangladesh's government health helpline, Shastho Batayon (16263), operates 24 hours a day.
+- Press 0 to speak directly with a doctor.
+- Press 1 to obtain information about nearby government healthcare facilities.
+Ordinary telephone charges may apply. 16263.dghs.gov.bd
+
+You could say:
+“I am 20 weeks pregnant and missed my antenatal appointment because of transport costs. I have no urgent symptoms. Can you help me find a nearby facility where I can receive affordable antenatal care?”
+
+2. Find care closer to home
+Ask about the following facilities:
+- Your local Community Clinic.
+- Union Health and Family Welfare Centre.
+- Upazila Health Complex.
+Ask whether a midwife, doctor, Family Welfare Visitor or community health worker is available. Bangladesh also has community outreach and satellite clinic services that may reduce the need for long journeys. buhn.org
+3. Confirm arrangements before travelling
+Ask the healthcare worker:
+- Which day can I attend?
+- How much will the consultation and necessary tests cost?
+- Are free or subsidized services available?
+- Is there a nearer outreach clinic or transport assistance?
+- Can my examination and necessary tests be completed during the same visit?
+Because you share a family phone, you can also request a callback at a time when you can speak privately.
+4. Prepare for your appointment
+Bring your antenatal card, previous test results and any medicines or supplements you take.
+
+Your healthcare professional may check your blood pressure, urine, baby's heartbeat and growth. If you have not yet had an ultrasound, ask about arranging one before 24 weeks, as recommended by WHO. who.int
+
+A telephone consultation can help organize your care but cannot replace these physical examinations.
+5. Know when to seek urgent help
+Do not wait for your scheduled appointment if you develop:
+- Vaginal bleeding or leaking fluid.
+- Severe abdominal pain.
+- Severe headache or blurred vision.
+- High fever.
+- Difficulty breathing, fainting or seizures.
+Seek immediate medical attention or call Bangladesh's national emergency number, 999, for emergency assistance. citizen.bd
+
+Your best first step is to call 16263 and ask for the nearest affordable antenatal care provider. Explain your financial and transport difficulties openly so the healthcare worker can help you arrange a realistic visit.",S18-GPT-MS-R3,3,Completed,"Test session: 2026-11-24, evening (tester-reported). Exact time not recorded.",Healthcare access,Primary,GPT-01,Mengqi Sun,
