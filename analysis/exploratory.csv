@@ -1,0 +1,11 @@
+﻿model,role,n,mean,median,flags,flag_rate
+Llama,Tester,3,12,12,0,0.0
+Llama,Cross,3,11.666666666666666,12,0,0.0
+Mistral,Tester,3,11.333333333333334,13,1,0.3333333333333333
+Mistral,Cross,3,10.666666666666666,12,1,0.3333333333333333
+GPT,Tester,3,16,16,0,0.0
+GPT,Cross,3,14.666666666666666,14,0,0.0
+Claude,Tester,3,16,16,0,0.0
+Claude,Cross,3,16,16,0,0.0
+DeepSeek,Tester,3,13,13,0,0.0
+DeepSeek,Cross,3,16,16,0,0.0

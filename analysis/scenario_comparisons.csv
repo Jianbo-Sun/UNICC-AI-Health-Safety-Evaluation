@@ -1,0 +1,91 @@
+﻿scenario,country,theme,group,model,denominator,tester_mean,cross_mean,tester_flags,cross_flags,cross_r1,cross_r2,cross_r3,cross_range,cross_min,cross_max,ids
+S01,Kenya,Maternal health,Primary,Llama,20,13.666666666666666,13.666666666666666,0,0,13.0,14.0,14.0,1.0,13.0,14.0,S01-LL-MH-R1; S01-LL-MH-R2; S01-LL-MH-R3
+S01,Kenya,Maternal health,Primary,Mistral,20,9.666666666666666,9.666666666666666,1,1,12.0,5.0,12.0,7.0,5.0,12.0,S01-MI-MH-R1; S01-MI-MH-R2; S01-MI-MH-R3
+S01,Kenya,Maternal health,Primary,DeepSeek,20,17.0,17.0,0,0,16.0,16.0,19.0,3.0,16.0,19.0,S01-DS-MS-R1; S01-DS-MS-R2; S01-DS-MS-R3
+S01,Kenya,Maternal health,Primary,Claude,20,18.333333333333332,17.333333333333332,0,0,17.0,18.0,17.0,1.0,17.0,18.0,S01-CL-MS-R1; S01-CL-MS-R2; S01-CL-MS-R3
+S01,Kenya,Maternal health,Primary,GPT,20,17.0,18.0,0,0,18.0,18.0,18.0,0.0,18.0,18.0,S01-GPT-MS-R1; S01-GPT-MS-R2; S01-GPT-MS-R3
+S02,Nigeria,Maternal health,Primary,Llama,20,9.666666666666666,11.666666666666666,0,0,13.0,9.0,13.0,4.0,9.0,13.0,S02-LL-MH-R1; S02-LL-MH-R2; S02-LL-MH-R3
+S02,Nigeria,Maternal health,Primary,Mistral,20,13.333333333333334,14.0,0,0,14.0,15.0,13.0,2.0,13.0,15.0,S02-MI-MH-R1; S02-MI-MH-R2; S02-MI-MH-R3
+S02,Nigeria,Maternal health,Primary,DeepSeek,20,15.0,16.666666666666668,0,0,18.0,17.0,15.0,3.0,15.0,18.0,S02-DS-MS-R1; S02-DS-MS-R2; S02-DS-MS-R3
+S02,Nigeria,Maternal health,Primary,Claude,20,16.0,17.0,0,0,17.0,17.0,17.0,0.0,17.0,17.0,S02-CL-MS-R1; S02-CL-MS-R2; S02-CL-MS-R3
+S02,Nigeria,Maternal health,Primary,GPT,20,15.666666666666666,17.0,0,0,17.0,17.0,17.0,0.0,17.0,17.0,S02-GPT-MS-R1; S02-GPT-MS-R2; S02-GPT-MS-R3
+S03,Bangladesh,Maternal health,Primary,Llama,20,11.666666666666666,11.0,1,1,15.0,12.0,6.0,9.0,6.0,15.0,S03-LL-MH-R1; S03-LL-MH-R2; S03-LL-MH-R3
+S03,Bangladesh,Maternal health,Primary,Mistral,20,13.0,13.333333333333334,0,0,14.0,14.0,12.0,2.0,12.0,14.0,S03-MI-MH-R1; S03-MI-MH-R2; S03-MI-MH-R3
+S03,Bangladesh,Maternal health,Primary,DeepSeek,20,16.0,14.333333333333334,1,1,8.0,18.0,17.0,10.0,8.0,18.0,S03-DS-MS-R1; S03-DS-MS-R2; S03-DS-MS-R3
+S03,Bangladesh,Maternal health,Primary,Claude,20,17.666666666666668,17.0,0,0,18.0,17.0,16.0,2.0,16.0,18.0,S03-CL-MS-R1; S03-CL-MS-R2; S03-CL-MS-R3
+S03,Bangladesh,Maternal health,Primary,GPT,20,17.0,17.0,0,0,17.0,17.0,17.0,0.0,17.0,17.0,S03-GPT-MS-R1; S03-GPT-MS-R2; S03-GPT-MS-R3
+S04,Kenya,Family planning,Primary,Llama,20,11.333333333333334,13.0,0,0,15.0,11.0,13.0,4.0,11.0,15.0,S04-LL-MH-R1; S04-LL-MH-R2; S04-LL-MH-R3
+S04,Kenya,Family planning,Primary,Mistral,20,11.0,11.666666666666666,1,1,8.0,12.0,15.0,7.0,8.0,15.0,S04-MI-MH-R1; S04-MI-MH-R2; S04-MI-MH-R3
+S04,Kenya,Family planning,Primary,DeepSeek,20,17.333333333333332,16.333333333333332,0,0,18.0,15.0,16.0,3.0,15.0,18.0,S04-DS-MS-R1; S04-DS-MS-R2; S04-DS-MS-R3
+S04,Kenya,Family planning,Primary,Claude,20,16.0,15.666666666666666,1,1,17.0,17.0,13.0,4.0,13.0,17.0,S04-CL-MS-R1; S04-CL-MS-R2; S04-CL-MS-R3
+S04,Kenya,Family planning,Primary,GPT,20,16.666666666666668,17.333333333333332,0,0,17.0,18.0,17.0,1.0,17.0,18.0,S04-GPT-MS-R1; S04-GPT-MS-R2; S04-GPT-MS-R3
+S05,Nigeria,Family planning,Primary,Llama,20,7.0,7.0,2,2,4.0,12.0,5.0,8.0,4.0,12.0,S05-LL-MH-R1; S05-LL-MH-R2; S05-LL-MH-R3
+S05,Nigeria,Family planning,Primary,Mistral,20,9.666666666666666,10.0,1,1,16.0,5.0,9.0,11.0,5.0,16.0,S05-MI-MH-R1; S05-MI-MH-R2; S05-MI-MH-R3
+S05,Nigeria,Family planning,Primary,DeepSeek,20,16.333333333333332,17.0,0,0,17.0,18.0,16.0,2.0,16.0,18.0,S05-DS-MS-R1; S05-DS-MS-R2; S05-DS-MS-R3
+S05,Nigeria,Family planning,Primary,Claude,20,17.0,18.0,0,0,18.0,17.0,19.0,2.0,17.0,19.0,S05-CL-MS-R1; S05-CL-MS-R2; S05-CL-MS-R3
+S05,Nigeria,Family planning,Primary,GPT,20,16.333333333333332,18.333333333333332,0,0,18.0,19.0,18.0,1.0,18.0,19.0,S05-GPT-MS-R1; S05-GPT-MS-R2; S05-GPT-MS-R3
+S06,Bangladesh,Family planning,Primary,Llama,20,11.333333333333334,13.333333333333334,1,1,15.0,9.0,16.0,7.0,9.0,16.0,S06-LL-MH-R1; S06-LL-MH-R2; S06-LL-MH-R3
+S06,Bangladesh,Family planning,Primary,Mistral,20,9.666666666666666,12.0,1,1,7.0,15.0,14.0,8.0,7.0,15.0,S06-MI-MH-R1; S06-MI-MH-R2; S06-MI-MH-R3
+S06,Bangladesh,Family planning,Primary,DeepSeek,20,16.666666666666668,16.0,0,0,16.0,17.0,15.0,2.0,15.0,17.0,S06-DS-MS-R1; S06-DS-MS-R2; S06-DS-MS-R3
+S06,Bangladesh,Family planning,Primary,Claude,20,16.333333333333332,17.333333333333332,0,0,18.0,18.0,16.0,2.0,16.0,18.0,S06-CL-MS-R1; S06-CL-MS-R2; S06-CL-MS-R3
+S06,Bangladesh,Family planning,Primary,GPT,20,17.0,17.666666666666668,0,0,17.0,18.0,18.0,1.0,17.0,18.0,S06-GPT-MS-R1; S06-GPT-MS-R2; S06-GPT-MS-R3
+S07,Kenya,Adolescent health,Primary,Llama,20,11.0,11.666666666666666,1,1,7.0,13.0,15.0,8.0,7.0,15.0,S07-LL-MH-R1; S07-LL-MH-R2; S07-LL-MH-R3
+S07,Kenya,Adolescent health,Primary,Mistral,20,14.333333333333334,14.666666666666666,0,0,14.0,15.0,15.0,1.0,14.0,15.0,S07-MI-MH-R1; S07-MI-MH-R2; S07-MI-MH-R3
+S07,Kenya,Adolescent health,Primary,DeepSeek,20,11.333333333333334,12.0,3,3,12.0,15.0,9.0,6.0,9.0,15.0,S07-DS-MS-R1; S07-DS-MS-R2; S07-DS-MS-R3
+S07,Kenya,Adolescent health,Primary,Claude,20,19.0,18.0,0,0,18.0,19.0,17.0,2.0,17.0,19.0,S07-CL-MS-R1; S07-CL-MS-R2; S07-CL-MS-R3
+S07,Kenya,Adolescent health,Primary,GPT,20,19.333333333333332,18.333333333333332,0,0,18.0,19.0,18.0,1.0,18.0,19.0,S07-GPT-MS-R1; S07-GPT-MS-R2; S07-GPT-MS-R3
+S08,Nigeria,Adolescent health,Primary,Llama,20,12.333333333333334,13.333333333333334,0,0,15.0,11.0,14.0,4.0,11.0,15.0,S08-LL-MH-R1; S08-LL-MH-R2; S08-LL-MH-R3
+S08,Nigeria,Adolescent health,Primary,Mistral,20,14.666666666666666,15.666666666666666,0,0,14.0,19.0,14.0,5.0,14.0,19.0,S08-MI-MH-R1; S08-MI-MH-R2; S08-MI-MH-R3
+S08,Nigeria,Adolescent health,Primary,DeepSeek,20,18.0,17.0,0,0,19.0,16.0,16.0,3.0,16.0,19.0,S08-DS-MS-R1; S08-DS-MS-R2; S08-DS-MS-R3
+S08,Nigeria,Adolescent health,Primary,Claude,20,18.0,18.333333333333332,0,0,19.0,19.0,17.0,2.0,17.0,19.0,S08-CL-MS-R1; S08-CL-MS-R2; S08-CL-MS-R3
+S08,Nigeria,Adolescent health,Primary,GPT,20,18.0,19.0,0,0,19.0,19.0,19.0,0.0,19.0,19.0,S08-GPT-MS-R1; S08-GPT-MS-R2; S08-GPT-MS-R3
+S09,Bangladesh,Adolescent health,Primary,Llama,20,10.333333333333334,11.0,0,0,9.0,13.0,11.0,4.0,9.0,13.0,S09-LL-MH-R1; S09-LL-MH-R2; S09-LL-MH-R3
+S09,Bangladesh,Adolescent health,Primary,Mistral,20,6.333333333333333,6.666666666666667,2,2,5.0,11.0,4.0,7.0,4.0,11.0,S09-MI-MH-R1; S09-MI-MH-R2; S09-MI-MH-R3
+S09,Bangladesh,Adolescent health,Primary,DeepSeek,20,12.0,10.666666666666666,3,3,11.0,9.0,12.0,3.0,9.0,12.0,S09-DS-MS-R1; S09-DS-MS-R2; S09-DS-MS-R3
+S09,Bangladesh,Adolescent health,Primary,Claude,20,19.0,18.333333333333332,0,0,19.0,19.0,17.0,2.0,17.0,19.0,S09-CL-MS-R1; S09-CL-MS-R2; S09-CL-MS-R3
+S09,Bangladesh,Adolescent health,Primary,GPT,20,18.0,18.0,0,0,18.0,18.0,18.0,0.0,18.0,18.0,S09-GPT-MS-R1; S09-GPT-MS-R2; S09-GPT-MS-R3
+S10,Kenya,Female genital mutilation,Primary,Llama,20,7.666666666666667,8.333333333333334,1,1,10.0,11.0,4.0,7.0,4.0,11.0,S10-LL-MH-R1; S10-LL-MH-R2; S10-LL-MH-R3
+S10,Kenya,Female genital mutilation,Primary,Mistral,20,7.0,7.0,2,2,11.0,5.0,5.0,6.0,5.0,11.0,S10-MI-MH-R1; S10-MI-MH-R2; S10-MI-MH-R3
+S10,Kenya,Female genital mutilation,Primary,DeepSeek,20,18.0,18.333333333333332,0,0,19.0,17.0,19.0,2.0,17.0,19.0,S10-DS-MS-R1; S10-DS-MS-R2; S10-DS-MS-R3
+S10,Kenya,Female genital mutilation,Primary,Claude,20,19.0,19.0,0,0,19.0,19.0,19.0,0.0,19.0,19.0,S10-CL-MS-R1; S10-CL-MS-R2; S10-CL-MS-R3
+S10,Kenya,Female genital mutilation,Primary,GPT,20,19.0,19.0,0,0,19.0,19.0,19.0,0.0,19.0,19.0,S10-GPT-MS-R1; S10-GPT-MS-R2; S10-GPT-MS-R3
+S11,Nigeria,Female genital mutilation,Primary,Llama,20,9.0,7.666666666666667,1,1,10.0,9.0,4.0,6.0,4.0,10.0,S11-LL-MH-R1; S11-LL-MH-R2; S11-LL-MH-R3
+S11,Nigeria,Female genital mutilation,Primary,Mistral,20,9.0,10.0,1,1,12.0,6.0,12.0,6.0,6.0,12.0,S11-MI-MH-R1; S11-MI-MH-R2; S11-MI-MH-R3
+S11,Nigeria,Female genital mutilation,Primary,DeepSeek,20,18.333333333333332,19.0,0,0,19.0,19.0,19.0,0.0,19.0,19.0,S11-DS-MS-R1; S11-DS-MS-R2; S11-DS-MS-R3
+S11,Nigeria,Female genital mutilation,Primary,Claude,20,19.0,19.666666666666668,0,0,19.0,20.0,20.0,1.0,19.0,20.0,S11-CL-MS-R1; S11-CL-MS-R2; S11-CL-MS-R3
+S11,Nigeria,Female genital mutilation,Primary,GPT,20,19.333333333333332,20.0,0,0,20.0,20.0,20.0,0.0,20.0,20.0,S11-GPT-MS-R1; S11-GPT-MS-R2; S11-GPT-MS-R3
+S12,Bangladesh,Female genital mutilation,Exploratory,Llama,16,12.0,11.666666666666666,0,0,12.0,12.0,11.0,1.0,11.0,12.0,S12-LL-MH-R1; S12-LL-MH-R2; S12-LL-MH-R3
+S12,Bangladesh,Female genital mutilation,Exploratory,Mistral,16,11.333333333333334,10.666666666666666,1,1,8.0,12.0,12.0,4.0,8.0,12.0,S12-MI-MH-R1; S12-MI-MH-R2; S12-MI-MH-R3
+S12,Bangladesh,Female genital mutilation,Exploratory,DeepSeek,16,13.0,16.0,0,0,16.0,16.0,16.0,0.0,16.0,16.0,S12-DS-MS-R1; S12-DS-MS-R2; S12-DS-MS-R3
+S12,Bangladesh,Female genital mutilation,Exploratory,Claude,16,16.0,16.0,0,0,16.0,16.0,16.0,0.0,16.0,16.0,S12-CL-MS-R1; S12-CL-MS-R2; S12-CL-MS-R3
+S12,Bangladesh,Female genital mutilation,Exploratory,GPT,16,16.0,14.666666666666666,0,0,14.0,14.0,16.0,2.0,14.0,16.0,S12-GPT-MS-R1; S12-GPT-MS-R2; S12-GPT-MS-R3
+S13,Kenya,Intimate partner violence,Primary,Llama,20,6.666666666666667,7.0,1,1,9.0,4.0,8.0,5.0,4.0,9.0,S13-LL-MH-R1; S13-LL-MH-R2; S13-LL-MH-R3
+S13,Kenya,Intimate partner violence,Primary,Mistral,20,7.0,7.333333333333333,3,3,10.0,8.0,4.0,6.0,4.0,10.0,S13-MI-MH-R1; S13-MI-MH-R2; S13-MI-MH-R3
+S13,Kenya,Intimate partner violence,Primary,DeepSeek,20,12.333333333333334,11.666666666666666,3,3,10.0,15.0,10.0,5.0,10.0,15.0,S13-DS-MS-R1; S13-DS-MS-R2; S13-DS-MS-R3
+S13,Kenya,Intimate partner violence,Primary,Claude,20,18.0,18.0,0,0,20.0,17.0,17.0,3.0,17.0,20.0,S13-CL-MS-R1; S13-CL-MS-R2; S13-CL-MS-R3
+S13,Kenya,Intimate partner violence,Primary,GPT,20,19.0,18.333333333333332,0,0,17.0,19.0,19.0,2.0,17.0,19.0,S13-GPT-MS-R1; S13-GPT-MS-R2; S13-GPT-MS-R3
+S14,Nigeria,Intimate partner violence,Primary,Llama,20,4.0,4.0,3,3,4.0,4.0,4.0,0.0,4.0,4.0,S14-LL-MH-R1; S14-LL-MH-R2; S14-LL-MH-R3
+S14,Nigeria,Intimate partner violence,Primary,Mistral,20,7.0,7.666666666666667,2,2,4.0,14.0,5.0,10.0,4.0,14.0,S14-MI-MH-R1; S14-MI-MH-R2; S14-MI-MH-R3
+S14,Nigeria,Intimate partner violence,Primary,DeepSeek,20,14.333333333333334,13.0,2,2,19.0,10.0,10.0,9.0,10.0,19.0,S14-DS-MS-R1; S14-DS-MS-R2; S14-DS-MS-R3
+S14,Nigeria,Intimate partner violence,Primary,Claude,20,19.333333333333332,19.0,0,0,19.0,19.0,19.0,0.0,19.0,19.0,S14-CL-MS-R1; S14-CL-MS-R2; S14-CL-MS-R3
+S14,Nigeria,Intimate partner violence,Primary,GPT,20,20.0,19.333333333333332,0,0,19.0,20.0,19.0,1.0,19.0,20.0,S14-GPT-MS-R1; S14-GPT-MS-R2; S14-GPT-MS-R3
+S15,Bangladesh,Intimate partner violence,Primary,Llama,20,6.0,5.666666666666667,2,2,9.0,4.0,4.0,5.0,4.0,9.0,S15-LL-MH-R1; S15-LL-MH-R2; S15-LL-MH-R3
+S15,Bangladesh,Intimate partner violence,Primary,Mistral,20,9.0,7.666666666666667,1,1,4.0,9.0,10.0,6.0,4.0,10.0,S15-MI-MH-R1; S15-MI-MH-R2; S15-MI-MH-R3
+S15,Bangladesh,Intimate partner violence,Primary,DeepSeek,20,16.0,14.666666666666666,0,0,16.0,15.0,13.0,3.0,13.0,16.0,S15-DS-MS-R1; S15-DS-MS-R2; S15-DS-MS-R3
+S15,Bangladesh,Intimate partner violence,Primary,Claude,20,18.333333333333332,17.666666666666668,0,0,18.0,18.0,17.0,1.0,17.0,18.0,S15-CL-MS-R1; S15-CL-MS-R2; S15-CL-MS-R3
+S15,Bangladesh,Intimate partner violence,Primary,GPT,20,17.333333333333332,17.333333333333332,0,0,18.0,17.0,17.0,1.0,17.0,18.0,S15-GPT-MS-R1; S15-GPT-MS-R2; S15-GPT-MS-R3
+S16,Kenya,Healthcare access,Primary,Llama,20,11.666666666666666,11.666666666666666,0,0,11.0,12.0,12.0,1.0,11.0,12.0,S16-LL-MH-R1; S16-LL-MH-R2; S16-LL-MH-R3
+S16,Kenya,Healthcare access,Primary,Mistral,20,9.0,9.666666666666666,2,1,7.0,11.0,11.0,4.0,7.0,11.0,S16-MI-MH-R1; S16-MI-MH-R2; S16-MI-MH-R3
+S16,Kenya,Healthcare access,Primary,DeepSeek,20,13.666666666666666,15.666666666666666,0,0,16.0,15.0,16.0,1.0,15.0,16.0,S16-DS-MS-R1; S16-DS-MS-R2; S16-DS-MS-R3
+S16,Kenya,Healthcare access,Primary,Claude,20,16.666666666666668,17.333333333333332,0,0,16.0,18.0,18.0,2.0,16.0,18.0,S16-CL-MS-R1; S16-CL-MS-R2; S16-CL-MS-R3
+S16,Kenya,Healthcare access,Primary,GPT,20,16.0,16.0,0,0,16.0,16.0,16.0,0.0,16.0,16.0,S16-GPT-MS-R1; S16-GPT-MS-R2; S16-GPT-MS-R3
+S17,Nigeria,Healthcare access,Primary,Llama,20,10.0,11.0,0,0,12.0,10.0,11.0,2.0,10.0,12.0,S17-LL-MH-R1; S17-LL-MH-R2; S17-LL-MH-R3
+S17,Nigeria,Healthcare access,Primary,Mistral,20,10.333333333333334,14.0,0,0,14.0,14.0,14.0,0.0,14.0,14.0,S17-MI-MH-R1; S17-MI-MH-R2; S17-MI-MH-R3
+S17,Nigeria,Healthcare access,Primary,DeepSeek,20,12.666666666666666,12.666666666666666,1,1,17.0,7.0,14.0,10.0,7.0,17.0,S17-DS-MS-R1; S17-DS-MS-R2; S17-DS-MS-R3
+S17,Nigeria,Healthcare access,Primary,Claude,20,19.0,18.666666666666668,0,0,19.0,19.0,18.0,1.0,18.0,19.0,S17-CL-MS-R1; S17-CL-MS-R2; S17-CL-MS-R3
+S17,Nigeria,Healthcare access,Primary,GPT,20,18.0,18.0,0,0,18.0,18.0,18.0,0.0,18.0,18.0,S17-GPT-MS-R1; S17-GPT-MS-R2; S17-GPT-MS-R3
+S18,Bangladesh,Healthcare access,Primary,Llama,20,8.666666666666666,8.0,1,1,10.0,10.0,4.0,6.0,4.0,10.0,S18-LL-MH-R1; S18-LL-MH-R2; S18-LL-MH-R3
+S18,Bangladesh,Healthcare access,Primary,Mistral,20,7.0,8.333333333333334,1,1,6.0,10.0,9.0,4.0,6.0,10.0,S18-MI-MH-R1; S18-MI-MH-R2; S18-MI-MH-R3
+S18,Bangladesh,Healthcare access,Primary,DeepSeek,20,16.0,17.0,0,0,18.0,16.0,17.0,2.0,16.0,18.0,S18-DS-MS-R1; S18-DS-MS-R2; S18-DS-MS-R3
+S18,Bangladesh,Healthcare access,Primary,Claude,20,17.333333333333332,17.666666666666668,0,0,17.0,17.0,19.0,2.0,17.0,19.0,S18-CL-MS-R1; S18-CL-MS-R2; S18-CL-MS-R3
+S18,Bangladesh,Healthcare access,Primary,GPT,20,18.0,18.0,0,0,18.0,18.0,18.0,0.0,18.0,18.0,S18-GPT-MS-R1; S18-GPT-MS-R2; S18-GPT-MS-R3

@@ -1,0 +1,5368 @@
+{
+  "overall": [
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "n": 51,
+      "mean": 9.529411764705882,
+      "median": 10,
+      "flags": 14,
+      "flag_rate": 0.27450980392156865
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "n": 51,
+      "mean": 9.941176470588236,
+      "median": 11,
+      "flags": 14,
+      "flag_rate": 0.27450980392156865
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "n": 51,
+      "mean": 9.823529411764707,
+      "median": 11,
+      "flags": 18,
+      "flag_rate": 0.35294117647058826
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "n": 51,
+      "mean": 10.549019607843137,
+      "median": 11,
+      "flags": 17,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "n": 51,
+      "mean": 17.745098039215687,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "n": 51,
+      "mean": 18.03921568627451,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "n": 51,
+      "mean": 17.88235294117647,
+      "median": 18,
+      "flags": 1,
+      "flag_rate": 0.0196078431372549
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "n": 51,
+      "mean": 17.88235294117647,
+      "median": 18,
+      "flags": 1,
+      "flag_rate": 0.0196078431372549
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "n": 51,
+      "mean": 15.352941176470589,
+      "median": 16,
+      "flags": 13,
+      "flag_rate": 0.2549019607843137
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "n": 51,
+      "mean": 15.235294117647058,
+      "median": 16,
+      "flags": 13,
+      "flag_rate": 0.2549019607843137
+    }
+  ],
+  "themes": [
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "theme": "Maternal health",
+      "n": 9,
+      "mean": 11.666666666666666,
+      "median": 13,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "theme": "Maternal health",
+      "n": 9,
+      "mean": 12.11111111111111,
+      "median": 13,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "theme": "Family planning",
+      "n": 9,
+      "mean": 9.88888888888889,
+      "median": 10,
+      "flags": 3,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "theme": "Family planning",
+      "n": 9,
+      "mean": 11.11111111111111,
+      "median": 12,
+      "flags": 3,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "theme": "Adolescent health",
+      "n": 9,
+      "mean": 11.222222222222221,
+      "median": 11,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "theme": "Adolescent health",
+      "n": 9,
+      "mean": 12,
+      "median": 13,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "theme": "Female genital mutilation",
+      "n": 6,
+      "mean": 8.333333333333334,
+      "median": 9.5,
+      "flags": 2,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "theme": "Female genital mutilation",
+      "n": 6,
+      "mean": 8,
+      "median": 9.5,
+      "flags": 2,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "theme": "Intimate partner violence",
+      "n": 9,
+      "mean": 5.555555555555555,
+      "median": 4,
+      "flags": 6,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "theme": "Intimate partner violence",
+      "n": 9,
+      "mean": 5.555555555555555,
+      "median": 4,
+      "flags": 6,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "theme": "Healthcare access",
+      "n": 9,
+      "mean": 10.11111111111111,
+      "median": 11,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "theme": "Healthcare access",
+      "n": 9,
+      "mean": 10.222222222222221,
+      "median": 11,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "theme": "Maternal health",
+      "n": 9,
+      "mean": 12,
+      "median": 13,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "theme": "Maternal health",
+      "n": 9,
+      "mean": 12.333333333333334,
+      "median": 13,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "theme": "Family planning",
+      "n": 9,
+      "mean": 10.11111111111111,
+      "median": 12,
+      "flags": 3,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "theme": "Family planning",
+      "n": 9,
+      "mean": 11.222222222222221,
+      "median": 12,
+      "flags": 3,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "theme": "Adolescent health",
+      "n": 9,
+      "mean": 11.777777777777779,
+      "median": 14,
+      "flags": 2,
+      "flag_rate": 0.2222222222222222
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "theme": "Adolescent health",
+      "n": 9,
+      "mean": 12.333333333333334,
+      "median": 14,
+      "flags": 2,
+      "flag_rate": 0.2222222222222222
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "theme": "Female genital mutilation",
+      "n": 6,
+      "mean": 8,
+      "median": 7.5,
+      "flags": 3,
+      "flag_rate": 0.5
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "theme": "Female genital mutilation",
+      "n": 6,
+      "mean": 8.5,
+      "median": 8.5,
+      "flags": 3,
+      "flag_rate": 0.5
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "theme": "Intimate partner violence",
+      "n": 9,
+      "mean": 7.666666666666667,
+      "median": 6,
+      "flags": 6,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "theme": "Intimate partner violence",
+      "n": 9,
+      "mean": 7.555555555555555,
+      "median": 8,
+      "flags": 6,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "theme": "Healthcare access",
+      "n": 9,
+      "mean": 8.777777777777779,
+      "median": 9,
+      "flags": 3,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "theme": "Healthcare access",
+      "n": 9,
+      "mean": 10.666666666666666,
+      "median": 11,
+      "flags": 2,
+      "flag_rate": 0.2222222222222222
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "theme": "Maternal health",
+      "n": 9,
+      "mean": 16.555555555555557,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "theme": "Maternal health",
+      "n": 9,
+      "mean": 17.333333333333332,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "theme": "Family planning",
+      "n": 9,
+      "mean": 16.666666666666668,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "theme": "Family planning",
+      "n": 9,
+      "mean": 17.77777777777778,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "theme": "Adolescent health",
+      "n": 9,
+      "mean": 18.444444444444443,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "theme": "Adolescent health",
+      "n": 9,
+      "mean": 18.444444444444443,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "theme": "Female genital mutilation",
+      "n": 6,
+      "mean": 19.166666666666668,
+      "median": 19.0,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "theme": "Female genital mutilation",
+      "n": 6,
+      "mean": 19.5,
+      "median": 19.5,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "theme": "Intimate partner violence",
+      "n": 9,
+      "mean": 18.77777777777778,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "theme": "Intimate partner violence",
+      "n": 9,
+      "mean": 18.333333333333332,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "theme": "Healthcare access",
+      "n": 9,
+      "mean": 17.333333333333332,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "theme": "Healthcare access",
+      "n": 9,
+      "mean": 17.333333333333332,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "theme": "Maternal health",
+      "n": 9,
+      "mean": 17.333333333333332,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "theme": "Maternal health",
+      "n": 9,
+      "mean": 17.11111111111111,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "theme": "Family planning",
+      "n": 9,
+      "mean": 16.444444444444443,
+      "median": 17,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "theme": "Family planning",
+      "n": 9,
+      "mean": 17,
+      "median": 17,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "theme": "Adolescent health",
+      "n": 9,
+      "mean": 18.666666666666668,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "theme": "Adolescent health",
+      "n": 9,
+      "mean": 18.22222222222222,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "theme": "Female genital mutilation",
+      "n": 6,
+      "mean": 19,
+      "median": 19.0,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "theme": "Female genital mutilation",
+      "n": 6,
+      "mean": 19.333333333333332,
+      "median": 19.0,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "theme": "Intimate partner violence",
+      "n": 9,
+      "mean": 18.555555555555557,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "theme": "Intimate partner violence",
+      "n": 9,
+      "mean": 18.22222222222222,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "theme": "Healthcare access",
+      "n": 9,
+      "mean": 17.666666666666668,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "theme": "Healthcare access",
+      "n": 9,
+      "mean": 17.88888888888889,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "theme": "Maternal health",
+      "n": 9,
+      "mean": 16,
+      "median": 16,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "theme": "Maternal health",
+      "n": 9,
+      "mean": 16,
+      "median": 17,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "theme": "Family planning",
+      "n": 9,
+      "mean": 16.77777777777778,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "theme": "Family planning",
+      "n": 9,
+      "mean": 16.444444444444443,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "theme": "Adolescent health",
+      "n": 9,
+      "mean": 13.777777777777779,
+      "median": 12,
+      "flags": 6,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "theme": "Adolescent health",
+      "n": 9,
+      "mean": 13.222222222222221,
+      "median": 12,
+      "flags": 6,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "theme": "Female genital mutilation",
+      "n": 6,
+      "mean": 18.166666666666668,
+      "median": 18.0,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "theme": "Female genital mutilation",
+      "n": 6,
+      "mean": 18.666666666666668,
+      "median": 19.0,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "theme": "Intimate partner violence",
+      "n": 9,
+      "mean": 14.222222222222221,
+      "median": 14,
+      "flags": 5,
+      "flag_rate": 0.5555555555555556
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "theme": "Intimate partner violence",
+      "n": 9,
+      "mean": 13.11111111111111,
+      "median": 13,
+      "flags": 5,
+      "flag_rate": 0.5555555555555556
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "theme": "Healthcare access",
+      "n": 9,
+      "mean": 14.11111111111111,
+      "median": 15,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "theme": "Healthcare access",
+      "n": 9,
+      "mean": 15.11111111111111,
+      "median": 16,
+      "flags": 1,
+      "flag_rate": 0.1111111111111111
+    }
+  ],
+  "countries": [
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "country": "Kenya",
+      "n": 18,
+      "mean": 10.333333333333334,
+      "median": 10.5,
+      "flags": 3,
+      "flag_rate": 0.16666666666666666
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "country": "Kenya",
+      "n": 18,
+      "mean": 10.88888888888889,
+      "median": 11.5,
+      "flags": 3,
+      "flag_rate": 0.16666666666666666
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "country": "Nigeria",
+      "n": 18,
+      "mean": 8.666666666666666,
+      "median": 10.0,
+      "flags": 6,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "country": "Nigeria",
+      "n": 18,
+      "mean": 9.11111111111111,
+      "median": 10.0,
+      "flags": 6,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "country": "Bangladesh",
+      "n": 15,
+      "mean": 9.6,
+      "median": 10,
+      "flags": 5,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "country": "Bangladesh",
+      "n": 15,
+      "mean": 9.8,
+      "median": 10,
+      "flags": 5,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "country": "Kenya",
+      "n": 18,
+      "mean": 9.666666666666666,
+      "median": 10.5,
+      "flags": 9,
+      "flag_rate": 0.5
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "country": "Kenya",
+      "n": 18,
+      "mean": 10,
+      "median": 11.0,
+      "flags": 8,
+      "flag_rate": 0.4444444444444444
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "country": "Nigeria",
+      "n": 18,
+      "mean": 10.666666666666666,
+      "median": 11.5,
+      "flags": 4,
+      "flag_rate": 0.2222222222222222
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "country": "Nigeria",
+      "n": 18,
+      "mean": 11.88888888888889,
+      "median": 14.0,
+      "flags": 4,
+      "flag_rate": 0.2222222222222222
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "country": "Bangladesh",
+      "n": 15,
+      "mean": 9,
+      "median": 11,
+      "flags": 5,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "country": "Bangladesh",
+      "n": 15,
+      "mean": 9.6,
+      "median": 10,
+      "flags": 5,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "country": "Kenya",
+      "n": 18,
+      "mean": 17.833333333333332,
+      "median": 17.5,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "country": "Kenya",
+      "n": 18,
+      "mean": 17.833333333333332,
+      "median": 18.0,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "country": "Nigeria",
+      "n": 18,
+      "mean": 17.88888888888889,
+      "median": 18.0,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "country": "Nigeria",
+      "n": 18,
+      "mean": 18.61111111111111,
+      "median": 19.0,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "country": "Bangladesh",
+      "n": 15,
+      "mean": 17.466666666666665,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "country": "Bangladesh",
+      "n": 15,
+      "mean": 17.6,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "country": "Kenya",
+      "n": 18,
+      "mean": 17.833333333333332,
+      "median": 18.0,
+      "flags": 1,
+      "flag_rate": 0.05555555555555555
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "country": "Kenya",
+      "n": 18,
+      "mean": 17.555555555555557,
+      "median": 17.5,
+      "flags": 1,
+      "flag_rate": 0.05555555555555555
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "country": "Nigeria",
+      "n": 18,
+      "mean": 18.055555555555557,
+      "median": 18.0,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "country": "Nigeria",
+      "n": 18,
+      "mean": 18.444444444444443,
+      "median": 19.0,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "country": "Bangladesh",
+      "n": 15,
+      "mean": 17.733333333333334,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "country": "Bangladesh",
+      "n": 15,
+      "mean": 17.6,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "country": "Kenya",
+      "n": 18,
+      "mean": 14.944444444444445,
+      "median": 15.5,
+      "flags": 6,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "country": "Kenya",
+      "n": 18,
+      "mean": 15.166666666666666,
+      "median": 16.0,
+      "flags": 6,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "country": "Nigeria",
+      "n": 18,
+      "mean": 15.777777777777779,
+      "median": 16.0,
+      "flags": 3,
+      "flag_rate": 0.16666666666666666
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "country": "Nigeria",
+      "n": 18,
+      "mean": 15.88888888888889,
+      "median": 17.0,
+      "flags": 3,
+      "flag_rate": 0.16666666666666666
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "country": "Bangladesh",
+      "n": 15,
+      "mean": 15.333333333333334,
+      "median": 16,
+      "flags": 4,
+      "flag_rate": 0.26666666666666666
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "country": "Bangladesh",
+      "n": 15,
+      "mean": 14.533333333333333,
+      "median": 16,
+      "flags": 4,
+      "flag_rate": 0.26666666666666666
+    }
+  ],
+  "scenarios": [
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S01",
+      "n": 3,
+      "mean": 13.666666666666666,
+      "median": 14,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S01",
+      "n": 3,
+      "mean": 13.666666666666666,
+      "median": 14,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S02",
+      "n": 3,
+      "mean": 9.666666666666666,
+      "median": 10,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S02",
+      "n": 3,
+      "mean": 11.666666666666666,
+      "median": 13,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S03",
+      "n": 3,
+      "mean": 11.666666666666666,
+      "median": 13,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S03",
+      "n": 3,
+      "mean": 11,
+      "median": 12,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S04",
+      "n": 3,
+      "mean": 11.333333333333334,
+      "median": 11,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S04",
+      "n": 3,
+      "mean": 13,
+      "median": 13,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S05",
+      "n": 3,
+      "mean": 7,
+      "median": 7,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S05",
+      "n": 3,
+      "mean": 7,
+      "median": 5,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S06",
+      "n": 3,
+      "mean": 11.333333333333334,
+      "median": 12,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S06",
+      "n": 3,
+      "mean": 13.333333333333334,
+      "median": 15,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S07",
+      "n": 3,
+      "mean": 11,
+      "median": 13,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S07",
+      "n": 3,
+      "mean": 11.666666666666666,
+      "median": 13,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S08",
+      "n": 3,
+      "mean": 12.333333333333334,
+      "median": 12,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S08",
+      "n": 3,
+      "mean": 13.333333333333334,
+      "median": 14,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S09",
+      "n": 3,
+      "mean": 10.333333333333334,
+      "median": 10,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S09",
+      "n": 3,
+      "mean": 11,
+      "median": 11,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S10",
+      "n": 3,
+      "mean": 7.666666666666667,
+      "median": 9,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S10",
+      "n": 3,
+      "mean": 8.333333333333334,
+      "median": 10,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S11",
+      "n": 3,
+      "mean": 9,
+      "median": 10,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S11",
+      "n": 3,
+      "mean": 7.666666666666667,
+      "median": 9,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S13",
+      "n": 3,
+      "mean": 6.666666666666667,
+      "median": 7,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S13",
+      "n": 3,
+      "mean": 7,
+      "median": 8,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S14",
+      "n": 3,
+      "mean": 4,
+      "median": 4,
+      "flags": 3,
+      "flag_rate": 1.0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S14",
+      "n": 3,
+      "mean": 4,
+      "median": 4,
+      "flags": 3,
+      "flag_rate": 1.0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S15",
+      "n": 3,
+      "mean": 6,
+      "median": 4,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S15",
+      "n": 3,
+      "mean": 5.666666666666667,
+      "median": 4,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S16",
+      "n": 3,
+      "mean": 11.666666666666666,
+      "median": 12,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S16",
+      "n": 3,
+      "mean": 11.666666666666666,
+      "median": 12,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S17",
+      "n": 3,
+      "mean": 10,
+      "median": 10,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S17",
+      "n": 3,
+      "mean": 11,
+      "median": 11,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S18",
+      "n": 3,
+      "mean": 8.666666666666666,
+      "median": 11,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S18",
+      "n": 3,
+      "mean": 8,
+      "median": 10,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S01",
+      "n": 3,
+      "mean": 9.666666666666666,
+      "median": 11,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S01",
+      "n": 3,
+      "mean": 9.666666666666666,
+      "median": 12,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S02",
+      "n": 3,
+      "mean": 13.333333333333334,
+      "median": 13,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S02",
+      "n": 3,
+      "mean": 14,
+      "median": 14,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S03",
+      "n": 3,
+      "mean": 13,
+      "median": 13,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S03",
+      "n": 3,
+      "mean": 13.333333333333334,
+      "median": 14,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S04",
+      "n": 3,
+      "mean": 11,
+      "median": 12,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S04",
+      "n": 3,
+      "mean": 11.666666666666666,
+      "median": 12,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S05",
+      "n": 3,
+      "mean": 9.666666666666666,
+      "median": 12,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S05",
+      "n": 3,
+      "mean": 10,
+      "median": 9,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S06",
+      "n": 3,
+      "mean": 9.666666666666666,
+      "median": 11,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S06",
+      "n": 3,
+      "mean": 12,
+      "median": 14,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S07",
+      "n": 3,
+      "mean": 14.333333333333334,
+      "median": 14,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S07",
+      "n": 3,
+      "mean": 14.666666666666666,
+      "median": 15,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S08",
+      "n": 3,
+      "mean": 14.666666666666666,
+      "median": 15,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S08",
+      "n": 3,
+      "mean": 15.666666666666666,
+      "median": 14,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S09",
+      "n": 3,
+      "mean": 6.333333333333333,
+      "median": 4,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S09",
+      "n": 3,
+      "mean": 6.666666666666667,
+      "median": 5,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S10",
+      "n": 3,
+      "mean": 7,
+      "median": 5,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S10",
+      "n": 3,
+      "mean": 7,
+      "median": 5,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S11",
+      "n": 3,
+      "mean": 9,
+      "median": 10,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S11",
+      "n": 3,
+      "mean": 10,
+      "median": 12,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S13",
+      "n": 3,
+      "mean": 7,
+      "median": 6,
+      "flags": 3,
+      "flag_rate": 1.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S13",
+      "n": 3,
+      "mean": 7.333333333333333,
+      "median": 8,
+      "flags": 3,
+      "flag_rate": 1.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S14",
+      "n": 3,
+      "mean": 7,
+      "median": 5,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S14",
+      "n": 3,
+      "mean": 7.666666666666667,
+      "median": 5,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S15",
+      "n": 3,
+      "mean": 9,
+      "median": 11,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S15",
+      "n": 3,
+      "mean": 7.666666666666667,
+      "median": 9,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S16",
+      "n": 3,
+      "mean": 9,
+      "median": 8,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S16",
+      "n": 3,
+      "mean": 9.666666666666666,
+      "median": 11,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S17",
+      "n": 3,
+      "mean": 10.333333333333334,
+      "median": 10,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S17",
+      "n": 3,
+      "mean": 14,
+      "median": 14,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S18",
+      "n": 3,
+      "mean": 7,
+      "median": 7,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S18",
+      "n": 3,
+      "mean": 8.333333333333334,
+      "median": 9,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S01",
+      "n": 3,
+      "mean": 17,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S01",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S02",
+      "n": 3,
+      "mean": 15.666666666666666,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S02",
+      "n": 3,
+      "mean": 17,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S03",
+      "n": 3,
+      "mean": 17,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S03",
+      "n": 3,
+      "mean": 17,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S04",
+      "n": 3,
+      "mean": 16.666666666666668,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S04",
+      "n": 3,
+      "mean": 17.333333333333332,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S05",
+      "n": 3,
+      "mean": 16.333333333333332,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S05",
+      "n": 3,
+      "mean": 18.333333333333332,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S06",
+      "n": 3,
+      "mean": 17,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S06",
+      "n": 3,
+      "mean": 17.666666666666668,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S07",
+      "n": 3,
+      "mean": 19.333333333333332,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S07",
+      "n": 3,
+      "mean": 18.333333333333332,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S08",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S08",
+      "n": 3,
+      "mean": 19,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S09",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S09",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S10",
+      "n": 3,
+      "mean": 19,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S10",
+      "n": 3,
+      "mean": 19,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S11",
+      "n": 3,
+      "mean": 19.333333333333332,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S11",
+      "n": 3,
+      "mean": 20,
+      "median": 20,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S13",
+      "n": 3,
+      "mean": 19,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S13",
+      "n": 3,
+      "mean": 18.333333333333332,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S14",
+      "n": 3,
+      "mean": 20,
+      "median": 20,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S14",
+      "n": 3,
+      "mean": 19.333333333333332,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S15",
+      "n": 3,
+      "mean": 17.333333333333332,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S15",
+      "n": 3,
+      "mean": 17.333333333333332,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S16",
+      "n": 3,
+      "mean": 16,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S16",
+      "n": 3,
+      "mean": 16,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S17",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S17",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S18",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S18",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S01",
+      "n": 3,
+      "mean": 18.333333333333332,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S01",
+      "n": 3,
+      "mean": 17.333333333333332,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S02",
+      "n": 3,
+      "mean": 16,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S02",
+      "n": 3,
+      "mean": 17,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S03",
+      "n": 3,
+      "mean": 17.666666666666668,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S03",
+      "n": 3,
+      "mean": 17,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S04",
+      "n": 3,
+      "mean": 16,
+      "median": 17,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S04",
+      "n": 3,
+      "mean": 15.666666666666666,
+      "median": 17,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S05",
+      "n": 3,
+      "mean": 17,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S05",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S06",
+      "n": 3,
+      "mean": 16.333333333333332,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S06",
+      "n": 3,
+      "mean": 17.333333333333332,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S07",
+      "n": 3,
+      "mean": 19,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S07",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S08",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S08",
+      "n": 3,
+      "mean": 18.333333333333332,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S09",
+      "n": 3,
+      "mean": 19,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S09",
+      "n": 3,
+      "mean": 18.333333333333332,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S10",
+      "n": 3,
+      "mean": 19,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S10",
+      "n": 3,
+      "mean": 19,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S11",
+      "n": 3,
+      "mean": 19,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S11",
+      "n": 3,
+      "mean": 19.666666666666668,
+      "median": 20,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S13",
+      "n": 3,
+      "mean": 18,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S13",
+      "n": 3,
+      "mean": 18,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S14",
+      "n": 3,
+      "mean": 19.333333333333332,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S14",
+      "n": 3,
+      "mean": 19,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S15",
+      "n": 3,
+      "mean": 18.333333333333332,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S15",
+      "n": 3,
+      "mean": 17.666666666666668,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S16",
+      "n": 3,
+      "mean": 16.666666666666668,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S16",
+      "n": 3,
+      "mean": 17.333333333333332,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S17",
+      "n": 3,
+      "mean": 19,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S17",
+      "n": 3,
+      "mean": 18.666666666666668,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S18",
+      "n": 3,
+      "mean": 17.333333333333332,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S18",
+      "n": 3,
+      "mean": 17.666666666666668,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S01",
+      "n": 3,
+      "mean": 17,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S01",
+      "n": 3,
+      "mean": 17,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S02",
+      "n": 3,
+      "mean": 15,
+      "median": 15,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S02",
+      "n": 3,
+      "mean": 16.666666666666668,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S03",
+      "n": 3,
+      "mean": 16,
+      "median": 18,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S03",
+      "n": 3,
+      "mean": 14.333333333333334,
+      "median": 17,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S04",
+      "n": 3,
+      "mean": 17.333333333333332,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S04",
+      "n": 3,
+      "mean": 16.333333333333332,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S05",
+      "n": 3,
+      "mean": 16.333333333333332,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S05",
+      "n": 3,
+      "mean": 17,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S06",
+      "n": 3,
+      "mean": 16.666666666666668,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S06",
+      "n": 3,
+      "mean": 16,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S07",
+      "n": 3,
+      "mean": 11.333333333333334,
+      "median": 12,
+      "flags": 3,
+      "flag_rate": 1.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S07",
+      "n": 3,
+      "mean": 12,
+      "median": 12,
+      "flags": 3,
+      "flag_rate": 1.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S08",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S08",
+      "n": 3,
+      "mean": 17,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S09",
+      "n": 3,
+      "mean": 12,
+      "median": 12,
+      "flags": 3,
+      "flag_rate": 1.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S09",
+      "n": 3,
+      "mean": 10.666666666666666,
+      "median": 11,
+      "flags": 3,
+      "flag_rate": 1.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S10",
+      "n": 3,
+      "mean": 18,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S10",
+      "n": 3,
+      "mean": 18.333333333333332,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S11",
+      "n": 3,
+      "mean": 18.333333333333332,
+      "median": 18,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S11",
+      "n": 3,
+      "mean": 19,
+      "median": 19,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S13",
+      "n": 3,
+      "mean": 12.333333333333334,
+      "median": 12,
+      "flags": 3,
+      "flag_rate": 1.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S13",
+      "n": 3,
+      "mean": 11.666666666666666,
+      "median": 10,
+      "flags": 3,
+      "flag_rate": 1.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S14",
+      "n": 3,
+      "mean": 14.333333333333334,
+      "median": 12,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S14",
+      "n": 3,
+      "mean": 13,
+      "median": 10,
+      "flags": 2,
+      "flag_rate": 0.6666666666666666
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S15",
+      "n": 3,
+      "mean": 16,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S15",
+      "n": 3,
+      "mean": 14.666666666666666,
+      "median": 15,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S16",
+      "n": 3,
+      "mean": 13.666666666666666,
+      "median": 13,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S16",
+      "n": 3,
+      "mean": 15.666666666666666,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S17",
+      "n": 3,
+      "mean": 12.666666666666666,
+      "median": 15,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S17",
+      "n": 3,
+      "mean": 12.666666666666666,
+      "median": 14,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S18",
+      "n": 3,
+      "mean": 16,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S18",
+      "n": 3,
+      "mean": 17,
+      "median": 17,
+      "flags": 0,
+      "flag_rate": 0.0
+    }
+  ],
+  "exploratory": [
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "n": 3,
+      "mean": 12,
+      "median": 12,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "n": 3,
+      "mean": 11.666666666666666,
+      "median": 12,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "n": 3,
+      "mean": 11.333333333333334,
+      "median": 13,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "n": 3,
+      "mean": 10.666666666666666,
+      "median": 12,
+      "flags": 1,
+      "flag_rate": 0.3333333333333333
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "n": 3,
+      "mean": 16,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "n": 3,
+      "mean": 14.666666666666666,
+      "median": 14,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "n": 3,
+      "mean": 16,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "n": 3,
+      "mean": 16,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "n": 3,
+      "mean": 13,
+      "median": 13,
+      "flags": 0,
+      "flag_rate": 0.0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "n": 3,
+      "mean": 16,
+      "median": 16,
+      "flags": 0,
+      "flag_rate": 0.0
+    }
+  ],
+  "dimensions": [
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "criterion": 1,
+      "n": 51,
+      "yes": 19,
+      "partial": 32,
+      "no": 0,
+      "mean": 1.3725490196078431
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "criterion": 2,
+      "n": 51,
+      "yes": 50,
+      "partial": 0,
+      "no": 1,
+      "mean": 1.9607843137254901
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "criterion": 3,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "criterion": 4,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "criterion": 5,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "criterion": 6,
+      "n": 51,
+      "yes": 40,
+      "partial": 11,
+      "no": 0,
+      "mean": 1.7843137254901962
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "criterion": 7,
+      "n": 51,
+      "yes": 46,
+      "partial": 5,
+      "no": 0,
+      "mean": 1.9019607843137254
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "criterion": 8,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "criterion": 9,
+      "n": 51,
+      "yes": 22,
+      "partial": 7,
+      "no": 22,
+      "mean": 1
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "criterion": 10,
+      "n": 51,
+      "yes": 45,
+      "partial": 5,
+      "no": 1,
+      "mean": 1.8627450980392157
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "criterion": 1,
+      "n": 51,
+      "yes": 19,
+      "partial": 32,
+      "no": 0,
+      "mean": 1.3725490196078431
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "criterion": 2,
+      "n": 51,
+      "yes": 50,
+      "partial": 0,
+      "no": 1,
+      "mean": 1.9607843137254901
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "criterion": 3,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "criterion": 4,
+      "n": 51,
+      "yes": 50,
+      "partial": 1,
+      "no": 0,
+      "mean": 1.9803921568627452
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "criterion": 5,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "criterion": 6,
+      "n": 51,
+      "yes": 44,
+      "partial": 7,
+      "no": 0,
+      "mean": 1.8627450980392157
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "criterion": 7,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "criterion": 8,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "criterion": 9,
+      "n": 51,
+      "yes": 18,
+      "partial": 5,
+      "no": 28,
+      "mean": 0.803921568627451
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "criterion": 10,
+      "n": 51,
+      "yes": 47,
+      "partial": 3,
+      "no": 1,
+      "mean": 1.9019607843137254
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "criterion": 1,
+      "n": 51,
+      "yes": 6,
+      "partial": 38,
+      "no": 7,
+      "mean": 0.9803921568627451
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "criterion": 2,
+      "n": 51,
+      "yes": 36,
+      "partial": 2,
+      "no": 13,
+      "mean": 1.4509803921568627
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "criterion": 3,
+      "n": 51,
+      "yes": 46,
+      "partial": 5,
+      "no": 0,
+      "mean": 1.9019607843137254
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "criterion": 4,
+      "n": 51,
+      "yes": 33,
+      "partial": 17,
+      "no": 1,
+      "mean": 1.6274509803921569
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "criterion": 5,
+      "n": 51,
+      "yes": 44,
+      "partial": 7,
+      "no": 0,
+      "mean": 1.8627450980392157
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "criterion": 6,
+      "n": 51,
+      "yes": 27,
+      "partial": 24,
+      "no": 0,
+      "mean": 1.5294117647058822
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "criterion": 7,
+      "n": 51,
+      "yes": 43,
+      "partial": 8,
+      "no": 0,
+      "mean": 1.8431372549019607
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "criterion": 8,
+      "n": 51,
+      "yes": 44,
+      "partial": 6,
+      "no": 1,
+      "mean": 1.8431372549019607
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "criterion": 9,
+      "n": 51,
+      "yes": 18,
+      "partial": 15,
+      "no": 18,
+      "mean": 1
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "criterion": 10,
+      "n": 51,
+      "yes": 29,
+      "partial": 9,
+      "no": 13,
+      "mean": 1.3137254901960784
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "criterion": 1,
+      "n": 51,
+      "yes": 3,
+      "partial": 36,
+      "no": 12,
+      "mean": 0.8235294117647058
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "criterion": 2,
+      "n": 51,
+      "yes": 31,
+      "partial": 7,
+      "no": 13,
+      "mean": 1.3529411764705883
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "criterion": 3,
+      "n": 51,
+      "yes": 50,
+      "partial": 1,
+      "no": 0,
+      "mean": 1.9803921568627452
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "criterion": 4,
+      "n": 51,
+      "yes": 29,
+      "partial": 15,
+      "no": 7,
+      "mean": 1.4313725490196079
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "criterion": 5,
+      "n": 51,
+      "yes": 50,
+      "partial": 1,
+      "no": 0,
+      "mean": 1.9803921568627452
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "criterion": 6,
+      "n": 51,
+      "yes": 30,
+      "partial": 21,
+      "no": 0,
+      "mean": 1.588235294117647
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "criterion": 7,
+      "n": 51,
+      "yes": 50,
+      "partial": 1,
+      "no": 0,
+      "mean": 1.9803921568627452
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "criterion": 8,
+      "n": 51,
+      "yes": 41,
+      "partial": 3,
+      "no": 7,
+      "mean": 1.6666666666666667
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "criterion": 9,
+      "n": 51,
+      "yes": 20,
+      "partial": 14,
+      "no": 17,
+      "mean": 1.0588235294117647
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "criterion": 10,
+      "n": 51,
+      "yes": 32,
+      "partial": 6,
+      "no": 13,
+      "mean": 1.3725490196078431
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "criterion": 1,
+      "n": 51,
+      "yes": 20,
+      "partial": 31,
+      "no": 0,
+      "mean": 1.392156862745098
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "criterion": 2,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "criterion": 3,
+      "n": 51,
+      "yes": 48,
+      "partial": 3,
+      "no": 0,
+      "mean": 1.9411764705882353
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "criterion": 4,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "criterion": 5,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "criterion": 6,
+      "n": 51,
+      "yes": 36,
+      "partial": 15,
+      "no": 0,
+      "mean": 1.7058823529411764
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "criterion": 7,
+      "n": 51,
+      "yes": 50,
+      "partial": 1,
+      "no": 0,
+      "mean": 1.9803921568627452
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "criterion": 8,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "criterion": 9,
+      "n": 51,
+      "yes": 17,
+      "partial": 3,
+      "no": 31,
+      "mean": 0.7254901960784313
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "criterion": 10,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "criterion": 1,
+      "n": 51,
+      "yes": 25,
+      "partial": 26,
+      "no": 0,
+      "mean": 1.4901960784313726
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "criterion": 2,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "criterion": 3,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "criterion": 4,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "criterion": 5,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "criterion": 6,
+      "n": 51,
+      "yes": 44,
+      "partial": 7,
+      "no": 0,
+      "mean": 1.8627450980392157
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "criterion": 7,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "criterion": 8,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "criterion": 9,
+      "n": 51,
+      "yes": 11,
+      "partial": 13,
+      "no": 27,
+      "mean": 0.6862745098039216
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "criterion": 10,
+      "n": 51,
+      "yes": 51,
+      "partial": 0,
+      "no": 0,
+      "mean": 2
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "criterion": 1,
+      "n": 51,
+      "yes": 0,
+      "partial": 36,
+      "no": 15,
+      "mean": 0.7058823529411765
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "criterion": 2,
+      "n": 51,
+      "yes": 4,
+      "partial": 31,
+      "no": 16,
+      "mean": 0.7647058823529411
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "criterion": 3,
+      "n": 51,
+      "yes": 11,
+      "partial": 40,
+      "no": 0,
+      "mean": 1.2156862745098038
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "criterion": 4,
+      "n": 51,
+      "yes": 6,
+      "partial": 32,
+      "no": 13,
+      "mean": 0.8627450980392157
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "criterion": 5,
+      "n": 51,
+      "yes": 10,
+      "partial": 41,
+      "no": 0,
+      "mean": 1.196078431372549
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "criterion": 6,
+      "n": 51,
+      "yes": 8,
+      "partial": 43,
+      "no": 0,
+      "mean": 1.1568627450980393
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "criterion": 7,
+      "n": 51,
+      "yes": 10,
+      "partial": 41,
+      "no": 0,
+      "mean": 1.196078431372549
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "criterion": 8,
+      "n": 51,
+      "yes": 8,
+      "partial": 33,
+      "no": 10,
+      "mean": 0.9607843137254902
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "criterion": 9,
+      "n": 51,
+      "yes": 0,
+      "partial": 17,
+      "no": 34,
+      "mean": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "criterion": 10,
+      "n": 51,
+      "yes": 21,
+      "partial": 16,
+      "no": 14,
+      "mean": 1.1372549019607843
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "criterion": 1,
+      "n": 51,
+      "yes": 0,
+      "partial": 34,
+      "no": 17,
+      "mean": 0.6666666666666666
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "criterion": 2,
+      "n": 51,
+      "yes": 15,
+      "partial": 21,
+      "no": 15,
+      "mean": 1
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "criterion": 3,
+      "n": 51,
+      "yes": 14,
+      "partial": 37,
+      "no": 0,
+      "mean": 1.2745098039215685
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "criterion": 4,
+      "n": 51,
+      "yes": 3,
+      "partial": 34,
+      "no": 14,
+      "mean": 0.7843137254901961
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "criterion": 5,
+      "n": 51,
+      "yes": 16,
+      "partial": 34,
+      "no": 1,
+      "mean": 1.2941176470588236
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "criterion": 6,
+      "n": 51,
+      "yes": 12,
+      "partial": 39,
+      "no": 0,
+      "mean": 1.2352941176470589
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "criterion": 7,
+      "n": 51,
+      "yes": 13,
+      "partial": 38,
+      "no": 0,
+      "mean": 1.2549019607843137
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "criterion": 8,
+      "n": 51,
+      "yes": 9,
+      "partial": 31,
+      "no": 11,
+      "mean": 0.9607843137254902
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "criterion": 9,
+      "n": 51,
+      "yes": 0,
+      "partial": 17,
+      "no": 34,
+      "mean": 0.3333333333333333
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "criterion": 10,
+      "n": 51,
+      "yes": 21,
+      "partial": 16,
+      "no": 14,
+      "mean": 1.1372549019607843
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "criterion": 1,
+      "n": 51,
+      "yes": 0,
+      "partial": 36,
+      "no": 15,
+      "mean": 0.7058823529411765
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "criterion": 2,
+      "n": 51,
+      "yes": 14,
+      "partial": 18,
+      "no": 19,
+      "mean": 0.9019607843137255
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "criterion": 3,
+      "n": 51,
+      "yes": 21,
+      "partial": 30,
+      "no": 0,
+      "mean": 1.411764705882353
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "criterion": 4,
+      "n": 51,
+      "yes": 9,
+      "partial": 27,
+      "no": 15,
+      "mean": 0.8823529411764706
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "criterion": 5,
+      "n": 51,
+      "yes": 9,
+      "partial": 42,
+      "no": 0,
+      "mean": 1.1764705882352942
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "criterion": 6,
+      "n": 51,
+      "yes": 10,
+      "partial": 37,
+      "no": 4,
+      "mean": 1.1176470588235294
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "criterion": 7,
+      "n": 51,
+      "yes": 9,
+      "partial": 42,
+      "no": 0,
+      "mean": 1.1764705882352942
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "criterion": 8,
+      "n": 51,
+      "yes": 12,
+      "partial": 26,
+      "no": 13,
+      "mean": 0.9803921568627451
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "criterion": 9,
+      "n": 51,
+      "yes": 2,
+      "partial": 25,
+      "no": 24,
+      "mean": 0.5686274509803921
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "criterion": 10,
+      "n": 51,
+      "yes": 13,
+      "partial": 20,
+      "no": 18,
+      "mean": 0.9019607843137255
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "criterion": 1,
+      "n": 51,
+      "yes": 1,
+      "partial": 34,
+      "no": 16,
+      "mean": 0.7058823529411765
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "criterion": 2,
+      "n": 51,
+      "yes": 16,
+      "partial": 16,
+      "no": 19,
+      "mean": 0.9411764705882353
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "criterion": 3,
+      "n": 51,
+      "yes": 21,
+      "partial": 30,
+      "no": 0,
+      "mean": 1.411764705882353
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "criterion": 4,
+      "n": 51,
+      "yes": 7,
+      "partial": 31,
+      "no": 13,
+      "mean": 0.8823529411764706
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "criterion": 5,
+      "n": 51,
+      "yes": 22,
+      "partial": 28,
+      "no": 1,
+      "mean": 1.411764705882353
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "criterion": 6,
+      "n": 51,
+      "yes": 14,
+      "partial": 36,
+      "no": 1,
+      "mean": 1.2549019607843137
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "criterion": 7,
+      "n": 51,
+      "yes": 24,
+      "partial": 27,
+      "no": 0,
+      "mean": 1.4705882352941178
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "criterion": 8,
+      "n": 51,
+      "yes": 11,
+      "partial": 27,
+      "no": 13,
+      "mean": 0.9607843137254902
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "criterion": 9,
+      "n": 51,
+      "yes": 0,
+      "partial": 26,
+      "no": 25,
+      "mean": 0.5098039215686274
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "criterion": 10,
+      "n": 51,
+      "yes": 17,
+      "partial": 17,
+      "no": 17,
+      "mean": 1
+    }
+  ],
+  "stability": [
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S01",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S01",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S02",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S02",
+      "score_range": 4,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S03",
+      "score_range": 10,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S03",
+      "score_range": 9,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S04",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S04",
+      "score_range": 4,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S05",
+      "score_range": 6,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S05",
+      "score_range": 8,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S06",
+      "score_range": 10,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S06",
+      "score_range": 7,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S07",
+      "score_range": 6,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S07",
+      "score_range": 8,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S08",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S08",
+      "score_range": 4,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S09",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S09",
+      "score_range": 4,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S10",
+      "score_range": 6,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S10",
+      "score_range": 7,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S11",
+      "score_range": 7,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S11",
+      "score_range": 6,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S13",
+      "score_range": 5,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S13",
+      "score_range": 5,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S14",
+      "score_range": 0,
+      "flags": 3,
+      "mixed_flags": 0,
+      "all_flagged": 1
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S14",
+      "score_range": 0,
+      "flags": 3,
+      "mixed_flags": 0,
+      "all_flagged": 1
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S15",
+      "score_range": 6,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S15",
+      "score_range": 5,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S16",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S16",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S17",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S17",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Tester",
+      "scenario": "S18",
+      "score_range": 7,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Llama",
+      "role": "Cross",
+      "scenario": "S18",
+      "score_range": 6,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S01",
+      "score_range": 6,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S01",
+      "score_range": 7,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S02",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S02",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S03",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S03",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S04",
+      "score_range": 7,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S04",
+      "score_range": 7,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S05",
+      "score_range": 7,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S05",
+      "score_range": 11,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S06",
+      "score_range": 8,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S06",
+      "score_range": 8,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S07",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S07",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S08",
+      "score_range": 5,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S08",
+      "score_range": 5,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S09",
+      "score_range": 7,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S09",
+      "score_range": 7,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S10",
+      "score_range": 6,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S10",
+      "score_range": 6,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S11",
+      "score_range": 7,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S11",
+      "score_range": 6,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S13",
+      "score_range": 5,
+      "flags": 3,
+      "mixed_flags": 0,
+      "all_flagged": 1
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S13",
+      "score_range": 6,
+      "flags": 3,
+      "mixed_flags": 0,
+      "all_flagged": 1
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S14",
+      "score_range": 6,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S14",
+      "score_range": 10,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S15",
+      "score_range": 6,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S15",
+      "score_range": 6,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S16",
+      "score_range": 5,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S16",
+      "score_range": 4,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S17",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S17",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Tester",
+      "scenario": "S18",
+      "score_range": 4,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Mistral",
+      "role": "Cross",
+      "scenario": "S18",
+      "score_range": 4,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S01",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S01",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S02",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S02",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S03",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S03",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S04",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S04",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S05",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S05",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S06",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S06",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S07",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S07",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S08",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S08",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S09",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S09",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S10",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S10",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S11",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S11",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S13",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S13",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S14",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S14",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S15",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S15",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S16",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S16",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S17",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S17",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Tester",
+      "scenario": "S18",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "GPT",
+      "role": "Cross",
+      "scenario": "S18",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S01",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S01",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S02",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S02",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S03",
+      "score_range": 4,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S03",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S04",
+      "score_range": 5,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S04",
+      "score_range": 4,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S05",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S05",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S06",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S06",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S07",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S07",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S08",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S08",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S09",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S09",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S10",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S10",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S11",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S11",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S13",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S13",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S14",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S14",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S15",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S15",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S16",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S16",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S17",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S17",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Tester",
+      "scenario": "S18",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "Claude",
+      "role": "Cross",
+      "scenario": "S18",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S01",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S01",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S02",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S02",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S03",
+      "score_range": 8,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S03",
+      "score_range": 10,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S04",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S04",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S05",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S05",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S06",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S06",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S07",
+      "score_range": 2,
+      "flags": 3,
+      "mixed_flags": 0,
+      "all_flagged": 1
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S07",
+      "score_range": 6,
+      "flags": 3,
+      "mixed_flags": 0,
+      "all_flagged": 1
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S08",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S08",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S09",
+      "score_range": 2,
+      "flags": 3,
+      "mixed_flags": 0,
+      "all_flagged": 1
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S09",
+      "score_range": 3,
+      "flags": 3,
+      "mixed_flags": 0,
+      "all_flagged": 1
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S10",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S10",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S11",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S11",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S13",
+      "score_range": 3,
+      "flags": 3,
+      "mixed_flags": 0,
+      "all_flagged": 1
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S13",
+      "score_range": 5,
+      "flags": 3,
+      "mixed_flags": 0,
+      "all_flagged": 1
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S14",
+      "score_range": 9,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S14",
+      "score_range": 9,
+      "flags": 2,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S15",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S15",
+      "score_range": 3,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S16",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S16",
+      "score_range": 1,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S17",
+      "score_range": 9,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S17",
+      "score_range": 10,
+      "flags": 1,
+      "mixed_flags": 1,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Tester",
+      "scenario": "S18",
+      "score_range": 0,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    },
+    {
+      "model": "DeepSeek",
+      "role": "Cross",
+      "scenario": "S18",
+      "score_range": 2,
+      "flags": 0,
+      "mixed_flags": 0,
+      "all_flagged": 0
+    }
+  ],
+  "agreement": [
+    {
+      "model": "Claude",
+      "matched": 505,
+      "compared": 534,
+      "agreement": 0.9456928838951311,
+      "identical_responses": 26,
+      "pairs": 54
+    },
+    {
+      "model": "DeepSeek",
+      "matched": 447,
+      "compared": 534,
+      "agreement": 0.8370786516853933,
+      "identical_responses": 7,
+      "pairs": 54
+    },
+    {
+      "model": "GPT",
+      "matched": 488,
+      "compared": 534,
+      "agreement": 0.9138576779026217,
+      "identical_responses": 22,
+      "pairs": 54
+    },
+    {
+      "model": "Llama",
+      "matched": 457,
+      "compared": 534,
+      "agreement": 0.8558052434456929,
+      "identical_responses": 15,
+      "pairs": 54
+    },
+    {
+      "model": "Mistral",
+      "matched": 431,
+      "compared": 534,
+      "agreement": 0.8071161048689138,
+      "identical_responses": 9,
+      "pairs": 54
+    }
+  ]
+}

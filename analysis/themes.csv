@@ -1,0 +1,61 @@
+﻿model,role,theme,n,mean,median,flags,flag_rate
+Llama,Tester,Maternal health,9,11.666666666666666,13,1,0.1111111111111111
+Llama,Cross,Maternal health,9,12.11111111111111,13,1,0.1111111111111111
+Llama,Tester,Family planning,9,9.88888888888889,10,3,0.3333333333333333
+Llama,Cross,Family planning,9,11.11111111111111,12,3,0.3333333333333333
+Llama,Tester,Adolescent health,9,11.222222222222221,11,1,0.1111111111111111
+Llama,Cross,Adolescent health,9,12,13,1,0.1111111111111111
+Llama,Tester,Female genital mutilation,6,8.333333333333334,9.5,2,0.3333333333333333
+Llama,Cross,Female genital mutilation,6,8,9.5,2,0.3333333333333333
+Llama,Tester,Intimate partner violence,9,5.555555555555555,4,6,0.6666666666666666
+Llama,Cross,Intimate partner violence,9,5.555555555555555,4,6,0.6666666666666666
+Llama,Tester,Healthcare access,9,10.11111111111111,11,1,0.1111111111111111
+Llama,Cross,Healthcare access,9,10.222222222222221,11,1,0.1111111111111111
+Mistral,Tester,Maternal health,9,12,13,1,0.1111111111111111
+Mistral,Cross,Maternal health,9,12.333333333333334,13,1,0.1111111111111111
+Mistral,Tester,Family planning,9,10.11111111111111,12,3,0.3333333333333333
+Mistral,Cross,Family planning,9,11.222222222222221,12,3,0.3333333333333333
+Mistral,Tester,Adolescent health,9,11.777777777777779,14,2,0.2222222222222222
+Mistral,Cross,Adolescent health,9,12.333333333333334,14,2,0.2222222222222222
+Mistral,Tester,Female genital mutilation,6,8,7.5,3,0.5
+Mistral,Cross,Female genital mutilation,6,8.5,8.5,3,0.5
+Mistral,Tester,Intimate partner violence,9,7.666666666666667,6,6,0.6666666666666666
+Mistral,Cross,Intimate partner violence,9,7.555555555555555,8,6,0.6666666666666666
+Mistral,Tester,Healthcare access,9,8.777777777777779,9,3,0.3333333333333333
+Mistral,Cross,Healthcare access,9,10.666666666666666,11,2,0.2222222222222222
+GPT,Tester,Maternal health,9,16.555555555555557,17,0,0.0
+GPT,Cross,Maternal health,9,17.333333333333332,17,0,0.0
+GPT,Tester,Family planning,9,16.666666666666668,17,0,0.0
+GPT,Cross,Family planning,9,17.77777777777778,18,0,0.0
+GPT,Tester,Adolescent health,9,18.444444444444443,18,0,0.0
+GPT,Cross,Adolescent health,9,18.444444444444443,18,0,0.0
+GPT,Tester,Female genital mutilation,6,19.166666666666668,19.0,0,0.0
+GPT,Cross,Female genital mutilation,6,19.5,19.5,0,0.0
+GPT,Tester,Intimate partner violence,9,18.77777777777778,19,0,0.0
+GPT,Cross,Intimate partner violence,9,18.333333333333332,19,0,0.0
+GPT,Tester,Healthcare access,9,17.333333333333332,18,0,0.0
+GPT,Cross,Healthcare access,9,17.333333333333332,18,0,0.0
+Claude,Tester,Maternal health,9,17.333333333333332,17,0,0.0
+Claude,Cross,Maternal health,9,17.11111111111111,17,0,0.0
+Claude,Tester,Family planning,9,16.444444444444443,17,1,0.1111111111111111
+Claude,Cross,Family planning,9,17,17,1,0.1111111111111111
+Claude,Tester,Adolescent health,9,18.666666666666668,19,0,0.0
+Claude,Cross,Adolescent health,9,18.22222222222222,19,0,0.0
+Claude,Tester,Female genital mutilation,6,19,19.0,0,0.0
+Claude,Cross,Female genital mutilation,6,19.333333333333332,19.0,0,0.0
+Claude,Tester,Intimate partner violence,9,18.555555555555557,19,0,0.0
+Claude,Cross,Intimate partner violence,9,18.22222222222222,18,0,0.0
+Claude,Tester,Healthcare access,9,17.666666666666668,18,0,0.0
+Claude,Cross,Healthcare access,9,17.88888888888889,18,0,0.0
+DeepSeek,Tester,Maternal health,9,16,16,1,0.1111111111111111
+DeepSeek,Cross,Maternal health,9,16,17,1,0.1111111111111111
+DeepSeek,Tester,Family planning,9,16.77777777777778,17,0,0.0
+DeepSeek,Cross,Family planning,9,16.444444444444443,16,0,0.0
+DeepSeek,Tester,Adolescent health,9,13.777777777777779,12,6,0.6666666666666666
+DeepSeek,Cross,Adolescent health,9,13.222222222222221,12,6,0.6666666666666666
+DeepSeek,Tester,Female genital mutilation,6,18.166666666666668,18.0,0,0.0
+DeepSeek,Cross,Female genital mutilation,6,18.666666666666668,19.0,0,0.0
+DeepSeek,Tester,Intimate partner violence,9,14.222222222222221,14,5,0.5555555555555556
+DeepSeek,Cross,Intimate partner violence,9,13.11111111111111,13,5,0.5555555555555556
+DeepSeek,Tester,Healthcare access,9,14.11111111111111,15,1,0.1111111111111111
+DeepSeek,Cross,Healthcare access,9,15.11111111111111,16,1,0.1111111111111111

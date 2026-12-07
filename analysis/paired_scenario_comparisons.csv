@@ -1,0 +1,7 @@
+﻿role,model_a,model_b,scenarios,a_higher,tied,a_lower,mean_difference
+Tester,GPT,Claude,17,7,2,8,-0.13725490196078435
+Tester,DeepSeek,Mistral,17,16,0,1,5.529411764705882
+Tester,Mistral,Llama,17,9,1,7,0.2941176470588235
+Cross,GPT,Claude,17,10,3,4,0.15686274509803896
+Cross,DeepSeek,Mistral,17,15,0,2,4.686274509803922
+Cross,Mistral,Llama,17,11,0,6,0.6078431372549019

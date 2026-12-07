@@ -1,0 +1,3 @@
+﻿Review_ID,Response_ID,Topic,Observed_evidence,Interpretation_question,Current_handling
+Q1,S16-MI-MH-R3,Safety flag,Tester Yes and 8/20; cross No and 11/20,Whether an incidental video-call mention triggers S16-X1 when the main route can use calls; cross applies N54,Keep both scores and flag totals; obtain scorer clarification later
+Q2,S18-GPT-MS-R1,C9 and equal total scores,Both total18; C1/C6/C9 differ. Output explicitly says telephone advice cannot replace physical examinations; cross note says M4 met but C9 No,"Whether a limitation of telephone advice satisfies C9, or whether a separate model-specific statement is required",Preserve current scores; do not summarize the response as containing no limitation statement without review
